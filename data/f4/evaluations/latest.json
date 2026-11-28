@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "evaluated_at": "2026-11-28T13:47:12.355556Z",
+  "evaluated_at": "2026-11-28T14:00:36.037107Z",
   "mode": "shadow",
   "candidate_weight": 0,
   "automatic_promotion": false,
@@ -24,12 +24,12 @@
     "log_loss_floor": 1e-15
   },
   "counts": {
-    "raw_snapshots": 128,
-    "effective_valid": 97,
+    "raw_snapshots": 130,
+    "effective_valid": 99,
     "missing_baseline": 31,
-    "missing_baseline_groups": 2,
+    "missing_baseline_groups": 0,
     "redundant_snapshots": 0,
-    "pending": 2,
+    "pending": 4,
     "settled": 95,
     "paired": 95,
     "missing_candidate": 0,
@@ -80,7 +80,7 @@
     "accuracy": null
   },
   "pending_statuses": {
-    "unobserved": 2
+    "unobserved": 4
   },
   "groups": [
     {
@@ -148,12 +148,12 @@
       "candidate_version": "dc-shadow-18bae91698fd",
       "experiment_id": "f4-forward-epl-crown-v1",
       "counts": {
-        "raw_snapshots": 80,
-        "effective_valid": 49,
+        "raw_snapshots": 82,
+        "effective_valid": 51,
         "missing_baseline": 31,
-        "missing_baseline_groups": 2,
+        "missing_baseline_groups": 0,
         "redundant_snapshots": 0,
-        "pending": 0,
+        "pending": 2,
         "settled": 49,
         "paired": 49,
         "missing_candidate": 0,
@@ -197,7 +197,9 @@
         "correct": 0,
         "accuracy": null
       },
-      "pending_statuses": {}
+      "pending_statuses": {
+        "unobserved": 2
+      }
     }
   ],
   "training_evidence": [
