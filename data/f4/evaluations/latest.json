@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "evaluated_at": "2026-11-28T14:00:36.037107Z",
+  "evaluated_at": "2026-11-28T14:30:13.709612Z",
   "mode": "shadow",
   "candidate_weight": 0,
   "automatic_promotion": false,
@@ -24,12 +24,12 @@
     "log_loss_floor": 1e-15
   },
   "counts": {
-    "raw_snapshots": 130,
-    "effective_valid": 99,
+    "raw_snapshots": 131,
+    "effective_valid": 100,
     "missing_baseline": 31,
     "missing_baseline_groups": 0,
     "redundant_snapshots": 0,
-    "pending": 4,
+    "pending": 5,
     "settled": 95,
     "paired": 95,
     "missing_candidate": 0,
@@ -38,10 +38,10 @@
     "excluded_postponed": 0,
     "excluded_identity": 0,
     "excluded_future": 0,
-    "distinct_match_count": 51,
+    "distinct_match_count": 52,
     "known_tracked_fixtures": 96,
-    "closed_windows": 124,
-    "covered_windows": 97,
+    "closed_windows": 126,
+    "covered_windows": 99,
     "missing_windows": 27,
     "late_discovered_windows": 18
   },
@@ -80,7 +80,7 @@
     "accuracy": null
   },
   "pending_statuses": {
-    "unobserved": 4
+    "unobserved": 5
   },
   "groups": [
     {
@@ -89,12 +89,12 @@
       "candidate_version": "dc-shadow-18bae91698fd",
       "experiment_id": "f4-forward-epl-crown-v1",
       "counts": {
-        "raw_snapshots": 48,
-        "effective_valid": 48,
+        "raw_snapshots": 49,
+        "effective_valid": 49,
         "missing_baseline": 0,
         "missing_baseline_groups": 0,
         "redundant_snapshots": 0,
-        "pending": 2,
+        "pending": 3,
         "settled": 46,
         "paired": 46,
         "missing_candidate": 0,
@@ -139,7 +139,7 @@
         "accuracy": null
       },
       "pending_statuses": {
-        "unobserved": 2
+        "unobserved": 3
       }
     },
     {
@@ -209,8 +209,8 @@
     "scope": "locally discovered target fixtures only; source completeness is not established",
     "known_tracked_fixtures": 96,
     "unresolved_fixtures": 0,
-    "closed_windows": 124,
-    "covered_windows": 97,
+    "closed_windows": 126,
+    "covered_windows": 99,
     "missing_windows": 27,
     "missing_baseline_windows": 0,
     "late_discovered_windows": 18,
