@@ -1,0 +1,463 @@
+{
+  "match_id": "espn:401879226",
+  "provider": "espn",
+  "source_event_id": "401879226",
+  "home_id": "man-united",
+  "away_id": "brentford",
+  "home": "Manchester United",
+  "away": "Brentford",
+  "kickoff_at": "2026-11-28T15:00:00Z",
+  "league": "england-premier",
+  "schema_version": 1,
+  "experiment_id": "f4-epl-ah-research-v1",
+  "observed_at": "2026-11-28T14:45:03.859817Z",
+  "horizon": "T-15m",
+  "actual_minutes": 14.935669716666666,
+  "quote": {
+    "home_handicap": -0.25,
+    "odds": [
+      2.0,
+      1.89
+    ],
+    "published_at": "2026-11-28T14:44:26Z",
+    "bookmaker": "crown",
+    "market": "90min_asian_handicap",
+    "captured_at": "2026-11-28T14:45:02.390736Z",
+    "snapshot_at": "2026-11-28T14:44:52Z",
+    "source": "infersports-crown",
+    "url": "https://api.infersports.dev/v1/events/evt_5KC31ATH/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+    "content_sha256": "c1ac63d0c3e8d6181a25b940ad865ec4c6ae5d0d1db3d812463334e48b207587",
+    "provider_event_id": "evt_5KC31ATH",
+    "provider_kickoff_at": "2026-11-28T15:00:00Z",
+    "market_status": "provider_reports_open",
+    "lines": [
+      {
+        "home_handicap": -0.5,
+        "odds": [
+          2.28,
+          1.67
+        ],
+        "published_at": "2026-11-28T14:36:09Z"
+      },
+      {
+        "home_handicap": -0.25,
+        "odds": [
+          2.0,
+          1.89
+        ],
+        "published_at": "2026-11-28T14:44:26Z"
+      },
+      {
+        "home_handicap": 0.0,
+        "odds": [
+          1.71,
+          2.21
+        ],
+        "published_at": "2026-11-28T14:40:28Z"
+      },
+      {
+        "home_handicap": 0.25,
+        "odds": [
+          1.56,
+          2.51
+        ],
+        "published_at": "2026-11-28T14:04:41Z"
+      }
+    ],
+    "opening_lines": [
+      {
+        "home_handicap": -0.25,
+        "odds": [
+          1.87,
+          2.01
+        ],
+        "published_at": "2026-11-10T04:03:56Z",
+        "captured_at": "2026-11-28T14:45:02.862057Z",
+        "provenance": "provider-reported opening; not independently certified"
+      }
+    ],
+    "line_selection": "closest_price_balance_not_provider_main",
+    "market_1x2": {
+      "bookmaker": "crown",
+      "market": "90min_1x2",
+      "odds": [
+        2.28,
+        3.75,
+        2.95
+      ],
+      "captured_at": "2026-11-28T14:45:02.390736Z",
+      "published_at": "2026-11-28T14:36:09Z",
+      "source": "infersports-crown",
+      "url": "https://api.infersports.dev/v1/events/evt_5KC31ATH/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "provider_event_id": "evt_5KC31ATH",
+      "snapshot_at": "2026-11-28T14:44:52Z",
+      "content_sha256": "c1ac63d0c3e8d6181a25b940ad865ec4c6ae5d0d1db3d812463334e48b207587",
+      "provider_kickoff_at": "2026-11-28T15:00:00Z"
+    },
+    "source_delay_seconds": 90,
+    "snapshot_age_seconds": 10.390736,
+    "freshness_evidence": "provider stale=false and fresh global feed health",
+    "provenance": "Third-party bookmaker attribution; unchanged prices not independently polled at bookmaker",
+    "bookmaker_priority": [
+      "crown",
+      "macau",
+      "hkjc",
+      "sbobet"
+    ],
+    "earlier_bookmaker_rejections": []
+  },
+  "bookmaker": "crown",
+  "p_1x2": [
+    0.4200125291873114,
+    0.2553676177458853,
+    0.32461985306680335
+  ],
+  "quote_1x2": {
+    "bookmaker": "crown",
+    "market": "90min_1x2",
+    "odds": [
+      2.28,
+      3.75,
+      2.95
+    ],
+    "captured_at": "2026-11-28T14:45:02.390736Z",
+    "published_at": "2026-11-28T14:36:09Z",
+    "source": "infersports-crown",
+    "url": "https://api.infersports.dev/v1/events/evt_5KC31ATH/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+    "provider_event_id": "evt_5KC31ATH",
+    "snapshot_at": "2026-11-28T14:44:52Z",
+    "content_sha256": "c1ac63d0c3e8d6181a25b940ad865ec4c6ae5d0d1db3d812463334e48b207587",
+    "provider_kickoff_at": "2026-11-28T15:00:00Z"
+  },
+  "ratings": {
+    "home": 1465.248446725772,
+    "away": 1516.2031874557458,
+    "observed_at": "2026-11-28T01:56:01.760187Z",
+    "retrieved_at": "2026-11-28T01:56:01.760187Z",
+    "source": "verified-espn-season-results-elo-k20-ha60-v1",
+    "prior_games": [
+      11,
+      11
+    ],
+    "snapshot_sha256": "23b5db3656bcf31a6691bc2acd0bfdecd7363ad4ad5f0128291d66ec29da5719",
+    "season_year": 2026,
+    "result_count": 111,
+    "availability": "genuinely_retrieved_before_future_decision_only",
+    "latest_result_kickoff_at": "2026-11-27T20:00:00Z"
+  },
+  "context": {
+    "schema": "f4-prematch-context-observed-v1",
+    "observed_at": "2026-11-28T01:56:04.426126Z",
+    "snapshot_sha256": "31b1009d121b8dbcc26f957074e0b085b8c29dbd5b4c30520fe4070372ac568d",
+    "season_year": 2026,
+    "model_feature_status": "context_only_not_used_in_current_M1_M2_M3",
+    "home": {
+      "availability": {
+        "confirmed_absences": null,
+        "flag_counts": {
+          "a": 25,
+          "d": 1,
+          "i": 4,
+          "u": 4
+        },
+        "flagged_players": [
+          {
+            "category": "injury_reported",
+            "chance_of_playing_next_round": 0,
+            "chance_of_playing_this_round": 0,
+            "news_added": "2026-11-03T22:00:07.995956Z",
+            "player_id": "131",
+            "status": "i"
+          },
+          {
+            "category": "unavailable_not_necessarily_injured",
+            "chance_of_playing_next_round": 0,
+            "chance_of_playing_this_round": 0,
+            "news_added": "2026-08-10T14:02:28.608415Z",
+            "player_id": "413",
+            "status": "u"
+          },
+          {
+            "category": "unavailable_not_necessarily_injured",
+            "chance_of_playing_next_round": 0,
+            "chance_of_playing_this_round": 0,
+            "news_added": "2026-08-18T14:12:31.904433Z",
+            "player_id": "425",
+            "status": "u"
+          },
+          {
+            "category": "doubtful",
+            "chance_of_playing_next_round": 75,
+            "chance_of_playing_this_round": 75,
+            "news_added": "2026-11-27T13:00:06.141043Z",
+            "player_id": "426",
+            "status": "d"
+          },
+          {
+            "category": "injury_reported",
+            "chance_of_playing_next_round": 0,
+            "chance_of_playing_this_round": 0,
+            "news_added": "2026-10-20T20:00:09.925594Z",
+            "player_id": "429",
+            "status": "i"
+          },
+          {
+            "category": "injury_reported",
+            "chance_of_playing_next_round": 0,
+            "chance_of_playing_this_round": 0,
+            "news_added": "2026-07-23T12:01:23.706702Z",
+            "player_id": "433",
+            "status": "i"
+          },
+          {
+            "category": "unavailable_not_necessarily_injured",
+            "chance_of_playing_next_round": 0,
+            "chance_of_playing_this_round": 0,
+            "news_added": "2026-09-01T13:16:48.584385Z",
+            "player_id": "436",
+            "status": "u"
+          },
+          {
+            "category": "injury_reported",
+            "chance_of_playing_next_round": 0,
+            "chance_of_playing_this_round": 0,
+            "news_added": "2026-09-20T19:30:08.505755Z",
+            "player_id": "439",
+            "status": "i"
+          },
+          {
+            "category": "unavailable_not_necessarily_injured",
+            "chance_of_playing_next_round": 0,
+            "chance_of_playing_this_round": 0,
+            "news_added": "2026-09-14T16:12:42.090874Z",
+            "player_id": "441",
+            "status": "u"
+          }
+        ],
+        "interpretation": "availability_flags_are_not_confirmed_absences",
+        "observed_at": "2026-11-28T01:56:01.969980Z",
+        "roster_count": 34,
+        "source": "fpl-reported",
+        "status": "reported_flags"
+      },
+      "club_schedule": {
+        "coverage": "reported_formal_club_matches_only_not_individual_or_international_rest",
+        "last_formal_games": [
+          {
+            "competition": "eng.1",
+            "kickoff_at": "2026-10-31T12:30:00Z",
+            "match_id": "espn:401879248"
+          },
+          {
+            "competition": "uefa.champions",
+            "kickoff_at": "2026-11-03T20:00:00Z",
+            "match_id": "espn:401915308"
+          },
+          {
+            "competition": "eng.1",
+            "kickoff_at": "2026-11-08T16:30:00Z",
+            "match_id": "espn:401879240"
+          },
+          {
+            "competition": "eng.1",
+            "kickoff_at": "2026-11-22T16:30:00Z",
+            "match_id": "espn:401878755"
+          },
+          {
+            "competition": "uefa.champions",
+            "kickoff_at": "2026-11-25T20:00:00Z",
+            "match_id": "espn:401915373"
+          }
+        ],
+        "observed_at": "2026-11-28T01:56:03.126387Z",
+        "provider_team_id": "360",
+        "source": "espn-all-team-schedule",
+        "status": "available",
+        "previous_formal_kickoff_at": "2026-11-25T20:00:00Z",
+        "kickoff_gap_hours": 67.0,
+        "interpretation": "club_kickoff_gap_not_confirmed_player_rest"
+      },
+      "xg_history": {
+        "status": "unknown_no_prior_xg"
+      }
+    },
+    "away": {
+      "availability": {
+        "confirmed_absences": null,
+        "flag_counts": {
+          "a": 22,
+          "i": 6,
+          "s": 1
+        },
+        "flagged_players": [
+          {
+            "category": "injury_reported",
+            "chance_of_playing_next_round": 0,
+            "chance_of_playing_this_round": 0,
+            "news_added": "2026-11-16T19:00:05.204970Z",
+            "player_id": "84",
+            "status": "i"
+          },
+          {
+            "category": "injury_reported",
+            "chance_of_playing_next_round": 0,
+            "chance_of_playing_this_round": 0,
+            "news_added": "2026-10-27T16:30:09.444144Z",
+            "player_id": "89",
+            "status": "i"
+          },
+          {
+            "category": "injury_reported",
+            "chance_of_playing_next_round": 0,
+            "chance_of_playing_this_round": 0,
+            "news_added": "2026-11-17T11:00:05.107723Z",
+            "player_id": "90",
+            "status": "i"
+          },
+          {
+            "category": "injury_reported",
+            "chance_of_playing_next_round": 0,
+            "chance_of_playing_this_round": 0,
+            "news_added": "2026-07-23T12:01:23.384798Z",
+            "player_id": "99",
+            "status": "i"
+          },
+          {
+            "category": "injury_reported",
+            "chance_of_playing_next_round": 0,
+            "chance_of_playing_this_round": 0,
+            "news_added": "2026-09-04T13:30:08.371955Z",
+            "player_id": "103",
+            "status": "i"
+          },
+          {
+            "category": "suspension_reported",
+            "chance_of_playing_next_round": 0,
+            "chance_of_playing_this_round": 0,
+            "news_added": "2026-11-08T14:30:09.097484Z",
+            "player_id": "106",
+            "status": "s"
+          },
+          {
+            "category": "injury_reported",
+            "chance_of_playing_next_round": 0,
+            "chance_of_playing_this_round": 0,
+            "news_added": "2026-09-14T14:00:09.985723Z",
+            "player_id": "107",
+            "status": "i"
+          }
+        ],
+        "interpretation": "availability_flags_are_not_confirmed_absences",
+        "observed_at": "2026-11-28T01:56:01.969980Z",
+        "roster_count": 29,
+        "source": "fpl-reported",
+        "status": "reported_flags"
+      },
+      "club_schedule": {
+        "coverage": "reported_formal_club_matches_only_not_individual_or_international_rest",
+        "last_formal_games": [
+          {
+            "competition": "eng.1",
+            "kickoff_at": "2026-10-25T14:00:00Z",
+            "match_id": "espn:401878766"
+          },
+          {
+            "competition": "eng.league_cup",
+            "kickoff_at": "2026-10-28T19:45:00Z",
+            "match_id": "espn:401921843"
+          },
+          {
+            "competition": "eng.1",
+            "kickoff_at": "2026-10-31T15:00:00Z",
+            "match_id": "espn:401879249"
+          },
+          {
+            "competition": "eng.1",
+            "kickoff_at": "2026-11-08T14:00:00Z",
+            "match_id": "espn:401879244"
+          },
+          {
+            "competition": "eng.1",
+            "kickoff_at": "2026-11-23T20:00:00Z",
+            "match_id": "espn:401879237"
+          }
+        ],
+        "observed_at": "2026-11-28T01:56:02.762381Z",
+        "provider_team_id": "337",
+        "source": "espn-all-team-schedule",
+        "status": "available",
+        "previous_formal_kickoff_at": "2026-11-23T20:00:00Z",
+        "kickoff_gap_hours": 115.0,
+        "interpretation": "club_kickoff_gap_not_confirmed_player_rest"
+      },
+      "xg_history": {
+        "status": "unknown_no_prior_xg"
+      }
+    }
+  },
+  "context_feature_policy": "stored_for_future_protocol_not_used_by_v2",
+  "early_quote": {
+    "observed_at": "2026-11-28T11:46:54.390494Z",
+    "home_handicap": -0.25,
+    "odds": [
+      2.01,
+      1.88
+    ],
+    "fixed_line_home_handicap": -0.25,
+    "fixed_line_odds": [
+      2.01,
+      1.88
+    ],
+    "bookmaker": "crown",
+    "source": "infersports-crown",
+    "url": "https://api.infersports.dev/v1/events/evt_5KC31ATH/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+    "line_selection": "closest_price_balance_not_provider_main",
+    "provider_main": false,
+    "provenance": {
+      "kind": "prospective_capture",
+      "market": "90min_asian_handicap",
+      "source": "https://api.infersports.dev/v1/events/evt_5KC31ATH/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal"
+    },
+    "main_handicap_change": null,
+    "main_handicap_change_available": false,
+    "captured_at": "2026-11-28T11:46:52.857525Z",
+    "published_at": "2026-11-28T11:37:09Z",
+    "snapshot_at": "2026-11-28T11:46:37Z",
+    "provider_event_id": "evt_5KC31ATH",
+    "content_sha256": "d15d7b681867c5f654f68a887e0756ab5c2c128598e0fd41e6f39178151be0cd"
+  },
+  "main_line_movement": null,
+  "main_line_movement_feature_policy": "stored_for_future_protocol_not_used_by_v2",
+  "reason": null,
+  "selected": false,
+  "candidate_weight": 0,
+  "provenance": {
+    "kind": "prospective_capture",
+    "market": "90min_asian_handicap",
+    "source": "https://api.infersports.dev/v1/events/evt_5KC31ATH/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal"
+  },
+  "candidates": {},
+  "titan_opening": {
+    "eligibility_policy": "titan-native-opening-asof-v1",
+    "canonical_match_id": "espn:401879226",
+    "home_id": "man-united",
+    "away_id": "brentford",
+    "kickoff_at": "2026-11-28T15:00:00Z",
+    "captured_at_utc": "2026-11-22T07:20:52.482237+00:00",
+    "event_id": "3003966",
+    "company_id": "3",
+    "source": "https://vip.titan007.com/changeDetail/handicap.aspx?id=3003966&companyID=3&l=0",
+    "archive_path": "data/f4/titan-history/observations/3003966/20261122T071932-9437c9393a80533a8af9.json",
+    "archive_sha256": "3976204ecb661e44d510455b377d27e8db99109370c1dd26fc5ea9611a242ecb",
+    "opening_home_handicap": -0.25,
+    "opening_home_water_raw": 0.87,
+    "opening_away_water_raw": 1.01,
+    "water_scale": "provider_native_unconverted",
+    "opening_displayed_datetime": "2026-11-10 05:00",
+    "quote_time_utc": null,
+    "bookmaker_original_opening_certified": false
+  },
+  "titan_opening_availability": "available",
+  "generated_at": "2026-11-28T14:45:03.904910Z",
+  "observation_id": "ffd20db8ce54f134e1065f96143cd0afdbdc1f224c28b4c55663468d7981ab74"
+}

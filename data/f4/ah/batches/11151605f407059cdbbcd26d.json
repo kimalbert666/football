@@ -1,13 +1,13 @@
 {
   "kickoff_at": "2026-11-28T15:00:00Z",
-  "updated_at": "2026-11-28T14:30:02.850455Z",
+  "updated_at": "2026-11-28T14:45:03.955585Z",
   "fixtures": [
     {
       "match_id": "espn:401879226",
       "home": "Manchester United",
       "away": "Brentford",
-      "status": "awaiting_window",
-      "observation_id": null,
+      "status": "recorded_research_only",
+      "observation_id": "ffd20db8ce54f134e1065f96143cd0afdbdc1f224c28b4c55663468d7981ab74",
       "windows": {
         "T-180m": {
           "status": "recorded_research_only",
@@ -26,12 +26,12 @@
           "same_bookmaker_1x2_available": true
         },
         "T-15m": {
-          "status": "awaiting_window",
+          "status": "recorded_research_only",
           "expected_at": "2026-11-28T14:45:00Z",
           "closes_at": "2026-11-28T14:50:00Z",
-          "attempts": 0,
-          "observation_id": null,
-          "same_bookmaker_1x2_available": false
+          "attempts": 1,
+          "observation_id": "ffd20db8ce54f134e1065f96143cd0afdbdc1f224c28b4c55663468d7981ab74",
+          "same_bookmaker_1x2_available": true
         }
       }
     },
@@ -39,8 +39,8 @@
       "match_id": "espn:401879227",
       "home": "Leeds United",
       "away": "Coventry City",
-      "status": "awaiting_window",
-      "observation_id": null,
+      "status": "recorded_research_only",
+      "observation_id": "8aabb5b377114845859d1b90e15fafe2cbce9e94d80fd328ba3fbc768fd3772e",
       "windows": {
         "T-180m": {
           "status": "recorded_research_only",
@@ -59,12 +59,12 @@
           "same_bookmaker_1x2_available": true
         },
         "T-15m": {
-          "status": "awaiting_window",
+          "status": "recorded_research_only",
           "expected_at": "2026-11-28T14:45:00Z",
           "closes_at": "2026-11-28T14:50:00Z",
-          "attempts": 0,
-          "observation_id": null,
-          "same_bookmaker_1x2_available": false
+          "attempts": 1,
+          "observation_id": "8aabb5b377114845859d1b90e15fafe2cbce9e94d80fd328ba3fbc768fd3772e",
+          "same_bookmaker_1x2_available": true
         }
       }
     }
