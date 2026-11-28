@@ -1,8 +1,8 @@
 {
-  "evaluated_at": "2026-11-28T13:47:06.452283Z",
-  "new_valid": 0,
-  "new_attempts": 0,
-  "valid_observations": 147,
+  "evaluated_at": "2026-11-28T14:00:04.085046Z",
+  "new_valid": 2,
+  "new_attempts": 2,
+  "valid_observations": 149,
   "distinct_matches": 52,
   "paired_matches": 50,
   "pairing_issues": {},
@@ -6548,49 +6548,49 @@
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/bookmakers",
       "status": "ok",
-      "captured_at": "2026-11-28T11:46:51.379061Z",
+      "captured_at": "2026-11-28T14:00:00.845652Z",
       "content_sha256": "fc8e1504c438752e17d383cd25144da69e6631b05dc6bd6ba5350ca0c57bd394"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/health",
       "status": "ok",
-      "captured_at": "2026-11-28T11:46:51.876753Z",
-      "content_sha256": "4fc4b0f9ee0968376ff67c395cba32e6abb45eceeb65111cd12126462d899d9f"
+      "captured_at": "2026-11-28T14:00:01.372218Z",
+      "content_sha256": "c25bc5f4a6975bb917d964025a3828a99d9d0ec81fc5499ba05c98eec77f5ea9"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/events?sport=football&league=lg_T9268DXK&status=scheduled&date=2026-11-28&limit=100",
       "status": "ok",
-      "captured_at": "2026-11-28T11:46:52.367605Z",
+      "captured_at": "2026-11-28T14:00:01.867822Z",
       "content_sha256": "c91417c56f18e39a997139bd222f6667e0cc2dd81df6fe244618789e11d4a3cb"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/events/evt_5KC31ATH/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
       "status": "ok",
-      "captured_at": "2026-11-28T11:46:52.857525Z",
-      "content_sha256": "d15d7b681867c5f654f68a887e0756ab5c2c128598e0fd41e6f39178151be0cd"
+      "captured_at": "2026-11-28T14:00:02.362710Z",
+      "content_sha256": "8576791268ddccf5ba2ee91cdbf00ff8d483f950826eaca7c31e82ffe0b32bf0"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/events/evt_5KC31ATH/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
       "status": "ok",
-      "captured_at": "2026-11-28T11:46:53.371379Z",
+      "captured_at": "2026-11-28T14:00:02.848778Z",
       "content_sha256": "ae889ce4dcb6d33fc67483fb82c7e4b6692a71f2fcd949296cba9de483a4b98e"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/events/evt_H8BWRZ26/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
       "status": "ok",
-      "captured_at": "2026-11-28T11:46:53.856225Z",
-      "content_sha256": "d73154062ec32e06fccc076d395209d87859e68dca2037eadfd2ac4c8c858752"
+      "captured_at": "2026-11-28T14:00:03.354994Z",
+      "content_sha256": "7de2befb95102589ed50937d169d7e1c84cb9db13440eb91253d79debdc7ef2f"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/events/evt_H8BWRZ26/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
       "status": "ok",
-      "captured_at": "2026-11-28T11:46:54.353251Z",
+      "captured_at": "2026-11-28T14:00:03.928837Z",
       "content_sha256": "a977aa98676183746e7580a719484d0560731e7ff8f396e3705771eaa0b09bae"
     }
   ],
@@ -6601,9 +6601,9 @@
   "primary_provider_health": {
     "status": "ok",
     "feed_live": true,
-    "as_of": "2026-11-28T11:46:43Z",
+    "as_of": "2026-11-28T13:59:52Z",
     "as_of_stale": false,
-    "checked_at": "2026-11-28T11:46:51.876753Z"
+    "checked_at": "2026-11-28T14:00:01.372218Z"
   },
   "fallback_matches": [],
   "quote_availability": "complete",
@@ -6617,7 +6617,9 @@
         "awaiting_window": 7
       },
       "T-60m": {
-        "awaiting_window": 9
+        "recorded_research_only": 2,
+        "complete_joint_market": 2,
+        "awaiting_window": 7
       },
       "T-15m": {
         "awaiting_window": 9
