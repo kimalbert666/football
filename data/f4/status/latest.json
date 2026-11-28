@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T17:00:19.994554Z",
+  "checked_at": "2026-11-28T17:15:04.821072Z",
   "command": "capture",
   "mode": "shadow",
   "new_predictions": 0,
@@ -246,15 +246,15 @@
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261128",
-        "captured_at": "2026-11-28T17:00:19.870719Z",
-        "content_sha256": "0dca9a37b71f39e32ba8ba173ca2746266188f681217ce0882f707c852c858f3"
+        "captured_at": "2026-11-28T17:15:00.137128Z",
+        "content_sha256": "717b49327abcc05562d9a5f6b8b9f0199f6bb5b8e846a7ee22ae1d23a9650c40"
       },
       {
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
-        "captured_at": "2026-11-28T17:00:19.919588Z",
-        "content_sha256": "ef04df5eca014d6f03fc9da8fdd15619b891544df31e2f4e51f90e4b35ee4564"
+        "captured_at": "2026-11-28T17:15:00.194685Z",
+        "content_sha256": "43e539d6df2e8b0c69badf18094bfdde658de1cd60b73af58d7cae87b0a169aa"
       }
     ]
   },
@@ -262,8 +262,8 @@
   "automatic_promotion": false,
   "automatic_wagering": false,
   "asian_handicap": {
-    "new_valid": 0,
-    "new_attempts": 0,
+    "new_valid": 1,
+    "new_attempts": 1,
     "distinct_matches": 53,
     "paired_matches": 50,
     "problems": [],
