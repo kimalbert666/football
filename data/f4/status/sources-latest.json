@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-28T16:30:00.213445Z",
+  "captured_at": "2026-11-28T16:30:15.812772Z",
   "sources": [
     {
       "name": "espn-calendar",
@@ -14,6 +14,34 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
       "captured_at": "2026-11-28T16:30:00.212021Z",
       "content_sha256": "aed83ebbbd08dbef15fbde0aeeeede38b5225e822803272d8d3c7b610ca83cb9"
+    },
+    {
+      "name": "titan007-crown",
+      "url": "https://1x2.titan007.com/Company.js",
+      "status": "ok",
+      "captured_at": "2026-11-28T16:30:06.019469Z",
+      "content_sha256": "8ffeb7953dcf04220e3728ab3ec6f98d3ef3287d9cce9b54076b6e01962f1ed2"
+    },
+    {
+      "name": "titan007-crown",
+      "url": "https://1x2.titan007.com/index_vip.aspx",
+      "status": "ok",
+      "captured_at": "2026-11-28T16:30:11.898440Z",
+      "content_sha256": "ac6b3579745cb646d00fe730cb641b4a2af70d6c10aac6e50790586fa1091ae1"
+    },
+    {
+      "name": "titan007-crown",
+      "url": "https://1x2.titan007.com/TomorrowOdds.aspx",
+      "status": "ok",
+      "captured_at": "2026-11-28T16:30:14.287763Z",
+      "content_sha256": "07a32dae9d68c80a133390bb4424b2fe5b01b9c68aeae4c0fd07cb8175d286cf"
+    },
+    {
+      "name": "titan007-crown",
+      "url": "https://1x2d.titan007.com/3003964.js",
+      "status": "ok",
+      "captured_at": "2026-11-28T16:30:15.721498Z",
+      "content_sha256": "3dc3605b5aa54953be5e5edb472cf46bd62c248610c629a6551a62d3d1d4f0f7"
     }
   ],
   "fixtures": [
@@ -59,7 +87,26 @@
       "kickoff_at": "2026-11-28T17:30:00Z",
       "status": "scheduled",
       "score": null,
-      "market": null,
+      "market": {
+        "bookmaker": "crown",
+        "company_id": 545,
+        "market": "90min_1x2",
+        "odds": [
+          3.45,
+          3.8,
+          2.05
+        ],
+        "captured_at": "2026-11-28T16:30:15.721498Z",
+        "published_at": "2026-11-28T16:18:00Z",
+        "source": "titan007-crown",
+        "url": "https://1x2d.titan007.com/3003964.js",
+        "provider_event_id": "3003964",
+        "provider_quote_id": "161863121",
+        "content_sha256": "3dc3605b5aa54953be5e5edb472cf46bd62c248610c629a6551a62d3d1d4f0f7",
+        "provider_kickoff_at": "2026-11-28T17:30:00Z",
+        "market_status": "not_exposed",
+        "provenance": "Titan007 public display attributed to Crown; not direct bookmaker API"
+      },
       "problems": []
     },
     {
