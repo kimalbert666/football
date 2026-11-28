@@ -1,19 +1,38 @@
 {
-  "captured_at": "2026-11-28T13:17:03.489109Z",
+  "captured_at": "2026-11-28T13:47:11.339000Z",
   "sources": [
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261128",
-      "captured_at": "2026-11-28T13:17:03.440432Z",
-      "content_sha256": "9b3cb4e91ca30e31a2e9a918022dc3727cdbfee601195ad4fb05b26d2fd13679"
+      "captured_at": "2026-11-28T13:47:06.201688Z",
+      "content_sha256": "f333b60ab759ffc592efa6a0a1d860308749db13448186744374b5b57012373b"
     },
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
-      "captured_at": "2026-11-28T13:17:03.487833Z",
-      "content_sha256": "da97bd762613f2571d1624b9dc30be3dcc60af03113ea4d31fdaca17c0bda278"
+      "captured_at": "2026-11-28T13:47:06.374395Z",
+      "content_sha256": "a0c574ba1fa13fd6df4437fe0fa559082e88c496f11483cb7885f789f48a3b52"
+    },
+    {
+      "name": "titan007-crown",
+      "url": "https://1x2.titan007.com/Company.js",
+      "status": "ok",
+      "captured_at": "2026-11-28T13:47:08.244457Z",
+      "content_sha256": "8ffeb7953dcf04220e3728ab3ec6f98d3ef3287d9cce9b54076b6e01962f1ed2"
+    },
+    {
+      "name": "titan007-crown",
+      "url": "https://1x2.titan007.com/index_vip.aspx",
+      "status": "ok",
+      "captured_at": "2026-11-28T13:47:11.318125Z",
+      "content_sha256": "ba73bb0c2465fbb7b4598b693589a013b18d33ee6cd24becaa426f23cd3912f7"
+    },
+    {
+      "name": "titan007-crown-quotes",
+      "status": "not_requested",
+      "reason": "No confirmed EPL fixture in a capture window"
     }
   ],
   "fixtures": [
