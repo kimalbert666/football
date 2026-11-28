@@ -1,8 +1,8 @@
 {
-  "evaluated_at": "2026-11-28T16:15:13.979209Z",
-  "new_valid": 0,
-  "new_attempts": 0,
-  "valid_observations": 152,
+  "evaluated_at": "2026-11-28T16:30:02.997176Z",
+  "new_valid": 1,
+  "new_attempts": 1,
+  "valid_observations": 153,
   "distinct_matches": 53,
   "paired_matches": 50,
   "pairing_issues": {
@@ -6550,50 +6550,36 @@
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/bookmakers",
       "status": "ok",
-      "captured_at": "2026-11-28T14:45:00.894845Z",
+      "captured_at": "2026-11-28T16:30:00.736886Z",
       "content_sha256": "fc8e1504c438752e17d383cd25144da69e6631b05dc6bd6ba5350ca0c57bd394"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/health",
       "status": "ok",
-      "captured_at": "2026-11-28T14:45:01.391016Z",
-      "content_sha256": "1547f89b43d513a810277a86a59c3c086a06e3fcb9f97fa7cda2fa132904cf66"
+      "captured_at": "2026-11-28T16:30:01.340624Z",
+      "content_sha256": "dc535c38427d50258ec5171f98393895ead9210d44e7831703c946144930528d"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/events?sport=football&league=lg_T9268DXK&status=scheduled&date=2026-11-28&limit=100",
       "status": "ok",
-      "captured_at": "2026-11-28T14:45:01.901113Z",
-      "content_sha256": "c91417c56f18e39a997139bd222f6667e0cc2dd81df6fe244618789e11d4a3cb"
+      "captured_at": "2026-11-28T16:30:01.828463Z",
+      "content_sha256": "12ed8fad544385a9b00b8b9637edb1f673b26569e9fd607cc8217bfb8eb9b0d4"
     },
     {
       "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_5KC31ATH/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "url": "https://api.infersports.dev/v1/events/evt_YT1M79BW/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
       "status": "ok",
-      "captured_at": "2026-11-28T14:45:02.390736Z",
-      "content_sha256": "c1ac63d0c3e8d6181a25b940ad865ec4c6ae5d0d1db3d812463334e48b207587"
+      "captured_at": "2026-11-28T16:30:02.369682Z",
+      "content_sha256": "1b2824670686506a9459e4d53fd0765aa429a0ac1358f01ad443831e265e2ec7"
     },
     {
       "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_5KC31ATH/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "url": "https://api.infersports.dev/v1/events/evt_YT1M79BW/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
       "status": "ok",
-      "captured_at": "2026-11-28T14:45:02.862057Z",
-      "content_sha256": "ae889ce4dcb6d33fc67483fb82c7e4b6692a71f2fcd949296cba9de483a4b98e"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_H8BWRZ26/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-11-28T14:45:03.347664Z",
-      "content_sha256": "f491971dc464e5b86a30752b48bd82b67ea5f0aacf9a94d74e950f2d0e88c48e"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_H8BWRZ26/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-11-28T14:45:03.819527Z",
-      "content_sha256": "a977aa98676183746e7580a719484d0560731e7ff8f396e3705771eaa0b09bae"
+      "captured_at": "2026-11-28T16:30:02.905175Z",
+      "content_sha256": "32129f89f55ed786bd0cdc6af586ebbbbf2b055dfa550c7273b1b2b5f3f17052"
     }
   ],
   "provider_faults": {
@@ -6603,9 +6589,9 @@
   "primary_provider_health": {
     "status": "ok",
     "feed_live": true,
-    "as_of": "2026-11-28T14:44:53Z",
+    "as_of": "2026-11-28T16:29:52Z",
     "as_of_stale": false,
-    "checked_at": "2026-11-28T14:45:01.391016Z"
+    "checked_at": "2026-11-28T16:30:01.340624Z"
   },
   "fallback_matches": [],
   "quote_availability": "complete",
@@ -6619,9 +6605,9 @@
         "awaiting_window": 6
       },
       "T-60m": {
-        "recorded_research_only": 2,
-        "complete_joint_market": 2,
-        "awaiting_window": 7
+        "recorded_research_only": 3,
+        "complete_joint_market": 3,
+        "awaiting_window": 6
       },
       "T-15m": {
         "recorded_research_only": 2,
