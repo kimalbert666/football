@@ -1,15 +1,15 @@
 {
-  "evaluated_at": "2026-11-29T03:55:39.687195Z",
-  "new_valid": 0,
-  "new_attempts": 0,
-  "valid_observations": 154,
-  "distinct_matches": 53,
+  "evaluated_at": "2026-11-29T08:41:26.624944Z",
+  "new_valid": 1,
+  "new_attempts": 1,
+  "valid_observations": 155,
+  "distinct_matches": 54,
   "paired_matches": 53,
   "pairing_issues": {},
   "titan_research": {
     "version": "f4-ah-titan-opening-v1",
     "experiment_id": "f4-epl-ah-research-v1",
-    "evaluated_at": "2026-11-28T08:20:39.954390Z",
+    "evaluated_at": "2026-11-29T07:53:21.794883Z",
     "indexed_opening_archives": 114,
     "archive_rejections": [
       {
@@ -61,6 +61,10 @@
         "reason": "opening archive not reconciled"
       },
       {
+        "archive_path": "data/f4/titan-history/observations/3003959/20261129T075247-2b6af3b8d7669fb5f6ee.json",
+        "reason": "opening archive not reconciled"
+      },
+      {
         "archive_path": "data/f4/titan-history/observations/3003960/20261124T101857-ce0bf0e7caea6b45cc8c.json",
         "reason": "opening archive not reconciled"
       },
@@ -70,6 +74,10 @@
       },
       {
         "archive_path": "data/f4/titan-history/observations/3003960/20261128T082008-280764e20cbf37176998.json",
+        "reason": "opening archive not reconciled"
+      },
+      {
+        "archive_path": "data/f4/titan-history/observations/3003960/20261129T075247-82875160bdf3475a0c5b.json",
         "reason": "opening archive not reconciled"
       },
       {
@@ -89,6 +97,10 @@
         "reason": "opening archive not reconciled"
       },
       {
+        "archive_path": "data/f4/titan-history/observations/3003961/20261129T075247-901bff7fda3dadaa1aa0.json",
+        "reason": "opening archive not reconciled"
+      },
+      {
         "archive_path": "data/f4/titan-history/observations/3003962/20261124T101857-38d3cf6f80cad718433d.json",
         "reason": "opening archive not reconciled"
       },
@@ -105,6 +117,10 @@
         "reason": "opening archive not reconciled"
       },
       {
+        "archive_path": "data/f4/titan-history/observations/3003962/20261129T075247-e32bc924ff50f8c10c5a.json",
+        "reason": "opening archive not reconciled"
+      },
+      {
         "archive_path": "data/f4/titan-history/observations/3003963/20261124T101857-60c9c7586cb5608bbe4a.json",
         "reason": "opening archive not reconciled"
       },
@@ -114,6 +130,10 @@
       },
       {
         "archive_path": "data/f4/titan-history/observations/3003963/20261128T082008-ce2bbb6ec32fd0b646dc.json",
+        "reason": "opening archive not reconciled"
+      },
+      {
+        "archive_path": "data/f4/titan-history/observations/3003963/20261129T075247-f0dd834a6b37dae8e847.json",
         "reason": "opening archive not reconciled"
       },
       {
@@ -193,6 +213,10 @@
         "reason": "opening archive not reconciled"
       },
       {
+        "archive_path": "data/f4/titan-history/observations/3003968/20261129T075247-91fd5286a95b9fa0c2f2.json",
+        "reason": "opening archive not reconciled"
+      },
+      {
         "archive_path": "data/f4/titan-history/observations/3003969/20261126T084828-981539d85d00ee85b2c1.json",
         "reason": "opening archive not reconciled"
       },
@@ -239,15 +263,31 @@
       {
         "archive_path": "data/f4/titan-history/observations/3003978/20261127T085827-712749662851297bb867.json",
         "reason": "opening archive not reconciled"
+      },
+      {
+        "archive_path": "data/f4/titan-history/observations/3003979/20261129T075247-702ef5068a5d19ec873f.json",
+        "reason": "opening archive not reconciled"
+      },
+      {
+        "archive_path": "data/f4/titan-history/observations/3003982/20261129T075247-7b6b7eb2be29a738dc3e.json",
+        "reason": "opening archive not reconciled"
+      },
+      {
+        "archive_path": "data/f4/titan-history/observations/3003984/20261129T075247-108bd62f71ced695a3bf.json",
+        "reason": "opening archive not reconciled"
+      },
+      {
+        "archive_path": "data/f4/titan-history/observations/3003985/20261129T075247-8a66e6700d8cb082b776.json",
+        "reason": "opening archive not reconciled"
       }
     ],
-    "paired_t15_matches": 50,
-    "eligible_completed_matches": 12,
+    "paired_t15_matches": 53,
+    "eligible_completed_matches": 15,
     "pending_result_match_ids": [],
     "t15_opening_availability": {
       "no reconciled Titan opening archive for fixture": 28,
       "Titan opening unavailable at decision time": 10,
-      "available_before_decision": 12
+      "available_before_decision": 15
     },
     "pairing_issues": {},
     "rejected": [
@@ -404,22 +444,22 @@
         "reason": "Titan opening unavailable at decision time"
       }
     ],
-    "dataset_sha256": "25afe2f89e6ce60dbdda3e61d24e877955e11ae2311652c1e0a99650d9bf5fc1",
-    "dataset_path": "data/f4/ah/titan-research/datasets/25afe2f89e6ce60dbdda3e61d24e877955e11ae2311652c1e0a99650d9bf5fc1.json",
+    "dataset_sha256": "86d7151fc962f80783b47b4251a55c0d53517b2c69f9cf506467b350eaf17d86",
+    "dataset_path": "data/f4/ah/titan-research/datasets/86d7151fc962f80783b47b4251a55c0d53517b2c69f9cf506467b350eaf17d86.json",
     "model_status": "insufficient_data",
-    "model_evaluated_at": "2026-11-28T08:20:39.954390Z",
-    "model_dataset_sha256": "25afe2f89e6ce60dbdda3e61d24e877955e11ae2311652c1e0a99650d9bf5fc1",
-    "model_dataset_path": "data/f4/ah/titan-research/datasets/25afe2f89e6ce60dbdda3e61d24e877955e11ae2311652c1e0a99650d9bf5fc1.json",
+    "model_evaluated_at": "2026-11-29T07:53:21.794883Z",
+    "model_dataset_sha256": "86d7151fc962f80783b47b4251a55c0d53517b2c69f9cf506467b350eaf17d86",
+    "model_dataset_path": "data/f4/ah/titan-research/datasets/86d7151fc962f80783b47b4251a55c0d53517b2c69f9cf506467b350eaf17d86.json",
     "candidate_counts": {
       "M1": {
         "train": 1,
         "validation": 9,
-        "test": 2
+        "test": 5
       },
       "M4": {
         "train": 1,
         "validation": 9,
-        "test": 2
+        "test": 5
       }
     },
     "minimum_samples": {
@@ -6872,30 +6912,36 @@
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/bookmakers",
       "status": "ok",
-      "captured_at": "2026-11-29T03:55:38.609253Z",
+      "captured_at": "2026-11-29T08:41:24.642809Z",
       "content_sha256": "fc8e1504c438752e17d383cd25144da69e6631b05dc6bd6ba5350ca0c57bd394"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/health",
       "status": "ok",
-      "captured_at": "2026-11-29T03:55:39.102198Z",
-      "content_sha256": "03d58deac608ee9758cd975ee5e3b33676386ecb020536c6b8d5ec77500a9b25"
+      "captured_at": "2026-11-29T08:41:25.099606Z",
+      "content_sha256": "06f52ac8807ec1bd913f82f09a9ef864c2c207267de59be706843d84b79ab0c9"
     },
     {
-      "name": "infersports-crown-ah-quotes",
-      "status": "not_requested",
-      "reason": "no confirmed EPL fixture in capture window"
-    },
-    {
-      "name": "hkjc-direct-ah",
-      "url": "https://info.cld.hkjc.com/graphql/base/",
+      "name": "infersports-crown-ah",
+      "url": "https://api.infersports.dev/v1/events?sport=football&league=lg_T9268DXK&status=scheduled&date=2026-11-29&limit=100",
       "status": "ok",
-      "captured_at": "2026-11-29T03:55:39.631349Z",
-      "response_at": "2026-11-29T03:55:39Z",
-      "content_sha256": "84fde8de3e473351134c42a3f08e6dd0720d71656cf41e1a463358e2d0031c70",
-      "match_count": 117,
-      "epl_match_count": 6
+      "captured_at": "2026-11-29T08:41:25.569622Z",
+      "content_sha256": "e78733017758438ff93710075a542896cb199ee99cbf04f6cb99ffa9d32d5482"
+    },
+    {
+      "name": "infersports-crown-ah",
+      "url": "https://api.infersports.dev/v1/events/evt_PYM2A6WS/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "status": "ok",
+      "captured_at": "2026-11-29T08:41:26.040234Z",
+      "content_sha256": "0e21586170d8acd5bf71e1e46fc70c9bfd5af64e60712e13f5113462677bc47f"
+    },
+    {
+      "name": "infersports-crown-ah",
+      "url": "https://api.infersports.dev/v1/events/evt_PYM2A6WS/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "status": "ok",
+      "captured_at": "2026-11-29T08:41:26.507197Z",
+      "content_sha256": "6f3f6ab9f442b4e3255ff4356f44d8cd9289360c4eb2e99d2b85f1181763f9fa"
     }
   ],
   "provider_faults": {
@@ -6905,30 +6951,26 @@
   "primary_provider_health": {
     "status": "ok",
     "feed_live": true,
-    "as_of": "2026-11-29T03:55:30Z",
+    "as_of": "2026-11-29T08:41:16Z",
     "as_of_stale": false,
-    "checked_at": "2026-11-29T03:55:39.102198Z"
+    "checked_at": "2026-11-29T08:41:25.099606Z"
   },
   "fallback_matches": [],
-  "quote_availability": "not_tested_no_due_matches",
+  "quote_availability": "complete",
   "window_coverage": {
     "scope": "fixtures_in_current_source_check",
-    "fixtures": 29,
+    "fixtures": 6,
     "windows": {
       "T-180m": {
-        "recorded_research_only": 3,
-        "complete_joint_market": 3,
-        "awaiting_window": 26
+        "recorded_research_only": 1,
+        "complete_joint_market": 1,
+        "awaiting_window": 5
       },
       "T-60m": {
-        "recorded_research_only": 3,
-        "complete_joint_market": 3,
-        "awaiting_window": 26
+        "awaiting_window": 6
       },
       "T-15m": {
-        "recorded_research_only": 3,
-        "complete_joint_market": 3,
-        "awaiting_window": 26
+        "awaiting_window": 6
       }
     }
   },
