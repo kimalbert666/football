@@ -10,8 +10,27 @@
   "kickoff_at": "2026-11-29T14:05:00Z",
   "status": "scheduled",
   "score": null,
-  "market": null,
+  "market": {
+    "bookmaker": "crown",
+    "company_id": 545,
+    "market": "90min_1x2",
+    "odds": [
+      1.59,
+      4.4,
+      5.3
+    ],
+    "captured_at": "2026-11-29T13:05:20.305952Z",
+    "published_at": "2026-11-29T13:05:00Z",
+    "source": "titan007-crown",
+    "url": "https://1x2d.titan007.com/3003960.js",
+    "provider_event_id": "3003960",
+    "provider_quote_id": "161863319",
+    "content_sha256": "229e0b61b6f1f07802518fa315d34a89442aa472be6eb16e7942172ab81e5ddf",
+    "provider_kickoff_at": "2026-11-29T14:05:00Z",
+    "market_status": "not_exposed",
+    "provenance": "Titan007 public display attributed to Crown; not direct bookmaker API"
+  },
   "problems": [],
   "first_seen_at": "2026-11-22T00:34:53.882825Z",
-  "last_seen_at": "2026-11-29T13:05:00.154225Z"
+  "last_seen_at": "2026-11-29T13:05:29.501150Z"
 }

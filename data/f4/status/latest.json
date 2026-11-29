@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-11-29T12:45:18.777008Z",
+  "checked_at": "2026-11-29T13:05:30.531433Z",
   "command": "capture",
   "mode": "shadow",
   "new_predictions": 4,
-  "new_valid_predictions": 0,
+  "new_valid_predictions": 4,
   "new_outcomes": 0,
   "due_fixtures": 4,
   "tracked_fixtures_seen": 6,
@@ -262,34 +262,64 @@
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
-        "captured_at": "2026-11-29T12:45:12.002706Z",
-        "content_sha256": "c974cf6174172d224aec463dc1a528b8ac6c9a3f591493676842b5e57022e660"
+        "captured_at": "2026-11-29T13:05:00.125266Z",
+        "content_sha256": "d37614b3ac46b5131c2eafc85512c7da9a299456ca5d2f744ce0e5df7f75c087"
       },
       {
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130",
-        "captured_at": "2026-11-29T12:45:12.035098Z",
+        "captured_at": "2026-11-29T13:05:00.154115Z",
         "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
       },
       {
         "name": "titan007-crown",
         "url": "https://1x2.titan007.com/Company.js",
         "status": "ok",
-        "captured_at": "2026-11-29T12:45:14.835990Z",
+        "captured_at": "2026-11-29T13:05:10.418040Z",
         "content_sha256": "8ffeb7953dcf04220e3728ab3ec6f98d3ef3287d9cce9b54076b6e01962f1ed2"
       },
       {
         "name": "titan007-crown",
         "url": "https://1x2.titan007.com/index_vip.aspx",
         "status": "ok",
-        "captured_at": "2026-11-29T12:45:17.329404Z",
-        "content_sha256": "c52e91ca72d7e673cff9ef9e85e86201c85fb0ad1ddbfe6b40b47a372f627678"
+        "captured_at": "2026-11-29T13:05:14.837216Z",
+        "content_sha256": "5144fe29cd8ed235a0cbef8133150970094e6ebeb2df3512e49de53eeb768b1c"
       },
       {
-        "name": "titan007-crown-quotes",
-        "status": "not_requested",
-        "reason": "No confirmed EPL fixture in a capture window"
+        "name": "titan007-crown",
+        "url": "https://1x2.titan007.com/TomorrowOdds.aspx",
+        "status": "ok",
+        "captured_at": "2026-11-29T13:05:17.765441Z",
+        "content_sha256": "183e2a6a1d4f6421b490d2c153f5755a8b882e2f04cff65963dbcdb0d20223ac"
+      },
+      {
+        "name": "titan007-crown",
+        "url": "https://1x2d.titan007.com/3003960.js",
+        "status": "ok",
+        "captured_at": "2026-11-29T13:05:20.305952Z",
+        "content_sha256": "229e0b61b6f1f07802518fa315d34a89442aa472be6eb16e7942172ab81e5ddf"
+      },
+      {
+        "name": "titan007-crown",
+        "url": "https://1x2d.titan007.com/3003961.js",
+        "status": "ok",
+        "captured_at": "2026-11-29T13:05:22.884570Z",
+        "content_sha256": "6b9a1cc521d5530a7832aa780cc95db4ef538e008416476f418ca8543e7ef2ed"
+      },
+      {
+        "name": "titan007-crown",
+        "url": "https://1x2d.titan007.com/3003963.js",
+        "status": "ok",
+        "captured_at": "2026-11-29T13:05:27.074442Z",
+        "content_sha256": "c053a6b9eab379112965a59bec67dc9f47b5bb455fb4af78582bd062a1548150"
+      },
+      {
+        "name": "titan007-crown",
+        "url": "https://1x2d.titan007.com/3003968.js",
+        "status": "ok",
+        "captured_at": "2026-11-29T13:05:29.367985Z",
+        "content_sha256": "6d4c6de060fb2c2ecf486c2173b29026393fcd097a2e80e8628e1a5112d1e0a3"
       }
     ]
   },
@@ -308,8 +338,8 @@
   "automatic_promotion": false,
   "automatic_wagering": false,
   "asian_handicap": {
-    "new_valid": 0,
-    "new_attempts": 0,
+    "new_valid": 4,
+    "new_attempts": 4,
     "distinct_matches": 58,
     "paired_matches": 53,
     "problems": [],
