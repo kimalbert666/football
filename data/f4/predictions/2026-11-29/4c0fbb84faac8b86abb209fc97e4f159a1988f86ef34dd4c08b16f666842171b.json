@@ -1,0 +1,146 @@
+{
+  "actual_minutes": 69.44403778333334,
+  "away": "Manchester City",
+  "away_id": "man-city",
+  "baseline_version": "titan007-crown-1x2-inverse-normalized-v1",
+  "candidate_reason": null,
+  "candidate_source_sha256": "18bae91698fd21b2d9e2ef5f4635de511148d6c7d85777a6791dec30cb300124",
+  "candidate_training_evidence": "legacy_model_declared_unverified",
+  "candidate_version": "dc-shadow-18bae91698fd",
+  "candidate_weight": 0,
+  "captured_at": "2026-11-29T15:20:32.503994Z",
+  "champion_version": "market-reference-v1",
+  "coverage": {
+    "complete": true,
+    "reason": "Independent daily EPL calendar verified",
+    "scope": {
+      "from": "2026-11-29",
+      "league": "england-premier",
+      "pending_lookup_limit": 20,
+      "provider": "espn",
+      "through": "2026-11-30"
+    }
+  },
+  "decision_at": "2026-11-29T15:20:33.357733Z",
+  "experiment_id": "f4-forward-epl-crown-v1",
+  "f2": null,
+  "generated_at": "2026-11-29T15:20:33.359875Z",
+  "home": "Arsenal",
+  "home_id": "arsenal",
+  "horizon": "T-60m",
+  "horizon_tolerance_minutes": 20,
+  "kickoff_at": "2026-11-29T16:30:00Z",
+  "league": "england-premier",
+  "market": "90min_1x2",
+  "match_id": "espn:401878753",
+  "origin": {
+    "commit": "e018abd2a2562eef09f6b014ec47f84f82c786ad",
+    "kind": "github-actions",
+    "run_id": "46268787407"
+  },
+  "p_baseline": [
+    0.4630788485607009,
+    0.25907384230287855,
+    0.27784730913642053
+  ],
+  "p_candidate": [
+    0.4762059911141408,
+    0.3272018243393162,
+    0.19659218454654306
+  ],
+  "p_champion": [
+    0.4630788485607009,
+    0.25907384230287855,
+    0.27784730913642053
+  ],
+  "provider": "espn",
+  "quote": {
+    "bookmaker": "crown",
+    "captured_at": "2026-11-29T15:20:32.323116Z",
+    "company_id": 545,
+    "content_sha256": "e3460e94c74906b84d063b592a1b627684d9d7191c33a73b45f7cc9d49072303",
+    "market": "90min_1x2",
+    "market_status": "not_exposed",
+    "odds": [
+      2.07,
+      3.7,
+      3.45
+    ],
+    "provenance": "Titan007 public display attributed to Crown; not direct bookmaker API",
+    "provider_event_id": "3003959",
+    "provider_kickoff_at": "2026-11-29T16:30:00Z",
+    "provider_quote_id": "161863604",
+    "published_at": "2026-11-29T15:19:00Z",
+    "source": "titan007-crown",
+    "url": "https://1x2d.titan007.com/3003959.js"
+  },
+  "reason": "仅作单源市场参考，候选尚未验证优势，不输出投注建议",
+  "rejected_candidate_cutoff": null,
+  "schema_version": 1,
+  "selected": false,
+  "source_event_id": "401878753",
+  "source_problems": [
+    "f2 row 0 rejected: an explicit kickoff/decision time is required",
+    "f2 row 1 rejected: an explicit kickoff/decision time is required",
+    "f2 row 2 rejected: an explicit kickoff/decision time is required",
+    "f2 row 3 rejected: an explicit kickoff/decision time is required",
+    "f2 row 4 rejected: an explicit kickoff/decision time is required",
+    "f2 row 5 rejected: unknown or ambiguous source teams",
+    "f2 row 6 rejected: an explicit kickoff/decision time is required",
+    "f2 row 7 rejected: an explicit kickoff/decision time is required",
+    "f2 row 8 rejected: an explicit kickoff/decision time is required",
+    "f2 row 9 rejected: an explicit kickoff/decision time is required"
+  ],
+  "sources": [
+    {
+      "captured_at": "2026-11-29T15:20:16.638352Z",
+      "content_sha256": "cde11e4f3e173f94b5503211414f38335cf7f892d40c9b181b112b8aa0fa6a58",
+      "name": "espn-calendar",
+      "status": "ok",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129"
+    },
+    {
+      "captured_at": "2026-11-29T15:20:16.674929Z",
+      "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20",
+      "name": "espn-calendar",
+      "status": "ok",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130"
+    },
+    {
+      "captured_at": "2026-11-29T15:20:24.116323Z",
+      "content_sha256": "8ffeb7953dcf04220e3728ab3ec6f98d3ef3287d9cce9b54076b6e01962f1ed2",
+      "name": "titan007-crown",
+      "status": "ok",
+      "url": "https://1x2.titan007.com/Company.js"
+    },
+    {
+      "captured_at": "2026-11-29T15:20:26.176979Z",
+      "content_sha256": "fd9e738f6f4a4976730820f5b3a4167b882e5a50cc30e271ca86c18870884e4e",
+      "name": "titan007-crown",
+      "status": "ok",
+      "url": "https://1x2.titan007.com/index_vip.aspx"
+    },
+    {
+      "captured_at": "2026-11-29T15:20:30.526725Z",
+      "content_sha256": "f1eadabe322f6ead33f3a2efcad03b90fd27a86efd6dc81d30e50f9d9beafb06",
+      "name": "titan007-crown",
+      "status": "ok",
+      "url": "https://1x2.titan007.com/TomorrowOdds.aspx"
+    },
+    {
+      "captured_at": "2026-11-29T15:20:32.323116Z",
+      "content_sha256": "e3460e94c74906b84d063b592a1b627684d9d7191c33a73b45f7cc9d49072303",
+      "name": "titan007-crown",
+      "status": "ok",
+      "url": "https://1x2d.titan007.com/3003959.js"
+    },
+    {
+      "captured_at": "2026-11-29T15:20:33.356273+00:00",
+      "content_sha256": "e8c372390f2cd04725fe7dc41b31c14c3501198516c6fca3e329b661ef4e9b90",
+      "endpoint": "https://ru7m5svay1.execute-api.eu-central-1.amazonaws.com/prod/mcp",
+      "provider_match_count": 10,
+      "source": "f2-footballbin"
+    }
+  ],
+  "trained_through": "2026-09-10T15:59:59.999999Z"
+}
