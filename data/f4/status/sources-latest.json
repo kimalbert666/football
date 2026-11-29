@@ -1,76 +1,22 @@
 {
-  "captured_at": "2026-11-28T22:54:57.202073Z",
+  "captured_at": "2026-11-29T00:32:27.960775Z",
   "sources": [
     {
       "name": "espn-calendar",
       "status": "ok",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261128",
-      "captured_at": "2026-11-28T22:54:57.138739Z",
-      "content_sha256": "55b5db80d96f50a6e23ad01ed13491c495f0221b5994986f200e366bd13b4dbe"
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
+      "captured_at": "2026-11-29T00:32:27.877341Z",
+      "content_sha256": "4f44f0fdb2ed85cbfebd38e5385a1b1abbec2c1b4533e0f8acb7afc43bce8aa2"
     },
     {
       "name": "espn-calendar",
       "status": "ok",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
-      "captured_at": "2026-11-28T22:54:57.200732Z",
-      "content_sha256": "3301ba6356fe89eca41824b62ce9f6ffed2c57cc7f13f9f5dc6c650b2e042fc3"
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130",
+      "captured_at": "2026-11-29T00:32:27.960666Z",
+      "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
     }
   ],
   "fixtures": [
-    {
-      "match_id": "espn:401879226",
-      "source_event_id": "401879226",
-      "provider": "espn",
-      "league": "england-premier",
-      "home_id": "man-united",
-      "away_id": "brentford",
-      "home": "Manchester United",
-      "away": "Brentford",
-      "kickoff_at": "2026-11-28T15:00:00Z",
-      "status": "completed",
-      "score": [
-        0,
-        4
-      ],
-      "market": null,
-      "problems": []
-    },
-    {
-      "match_id": "espn:401879227",
-      "source_event_id": "401879227",
-      "provider": "espn",
-      "league": "england-premier",
-      "home_id": "leeds",
-      "away_id": "coventry",
-      "home": "Leeds United",
-      "away": "Coventry City",
-      "kickoff_at": "2026-11-28T15:00:00Z",
-      "status": "completed",
-      "score": [
-        3,
-        0
-      ],
-      "market": null,
-      "problems": []
-    },
-    {
-      "match_id": "espn:401878752",
-      "source_event_id": "401878752",
-      "provider": "espn",
-      "league": "england-premier",
-      "home_id": "ipswich",
-      "away_id": "aston-villa",
-      "home": "Ipswich Town",
-      "away": "Aston Villa",
-      "kickoff_at": "2026-11-28T17:30:00Z",
-      "status": "completed",
-      "score": [
-        2,
-        2
-      ],
-      "market": null,
-      "problems": []
-    },
     {
       "match_id": "espn:401879229",
       "source_event_id": "401879229",
@@ -166,8 +112,8 @@
     "complete": true,
     "scope": {
       "league": "england-premier",
-      "from": "2026-11-28",
-      "through": "2026-11-29",
+      "from": "2026-11-29",
+      "through": "2026-11-30",
       "provider": "espn",
       "pending_lookup_limit": 20
     },
