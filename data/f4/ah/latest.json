@@ -1,8 +1,8 @@
 {
-  "evaluated_at": "2026-11-29T12:45:12.109558Z",
-  "new_valid": 0,
-  "new_attempts": 0,
-  "valid_observations": 161,
+  "evaluated_at": "2026-11-29T13:05:05.734673Z",
+  "new_valid": 4,
+  "new_attempts": 4,
+  "valid_observations": 165,
   "distinct_matches": 58,
   "paired_matches": 53,
   "pairing_issues": {
@@ -6914,36 +6914,78 @@
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/bookmakers",
       "status": "ok",
-      "captured_at": "2026-11-29T11:45:00.712781Z",
+      "captured_at": "2026-11-29T13:05:00.650674Z",
       "content_sha256": "fc8e1504c438752e17d383cd25144da69e6631b05dc6bd6ba5350ca0c57bd394"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/health",
       "status": "ok",
-      "captured_at": "2026-11-29T11:45:01.193816Z",
-      "content_sha256": "8660c91b73663f97536d8065fdd6e5a253bb63ca87f0c887e184c3ff01984c98"
+      "captured_at": "2026-11-29T13:05:01.134316Z",
+      "content_sha256": "3289612fc5315aa7c16f49364322b1f12f615d727a3fa8c35144c8bc51692997"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/events?sport=football&league=lg_T9268DXK&status=scheduled&date=2026-11-29&limit=100",
       "status": "ok",
-      "captured_at": "2026-11-29T11:45:01.672233Z",
-      "content_sha256": "e78733017758438ff93710075a542896cb199ee99cbf04f6cb99ffa9d32d5482"
+      "captured_at": "2026-11-29T13:05:01.608886Z",
+      "content_sha256": "908fd8a1a4529a64db928ff7c757e027eb03b72fcbfe027144ebad5505a190aa"
     },
     {
       "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_PYM2A6WS/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "url": "https://api.infersports.dev/v1/events/evt_DJTYBW8P/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
       "status": "ok",
-      "captured_at": "2026-11-29T11:45:02.130489Z",
-      "content_sha256": "a1581ec14c1cb0f3b2680e985913823f441e6b5eb675dbffabc1f48062c2a0a4"
+      "captured_at": "2026-11-29T13:05:02.081901Z",
+      "content_sha256": "7863ac40f7c6ea7719e332b89ad1f3b87499b5ad6815547b36d51687b6ced111"
     },
     {
       "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_PYM2A6WS/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "url": "https://api.infersports.dev/v1/events/evt_DJTYBW8P/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
       "status": "ok",
-      "captured_at": "2026-11-29T11:45:02.606885Z",
-      "content_sha256": "6f3f6ab9f442b4e3255ff4356f44d8cd9289360c4eb2e99d2b85f1181763f9fa"
+      "captured_at": "2026-11-29T13:05:02.594191Z",
+      "content_sha256": "08ed5ef4d5c4d3749d22d2e01f9167fe2ba20fe3c96492ef242abd1fc70fdbe4"
+    },
+    {
+      "name": "infersports-crown-ah",
+      "url": "https://api.infersports.dev/v1/events/evt_VE4ZJXS2/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "status": "ok",
+      "captured_at": "2026-11-29T13:05:03.063670Z",
+      "content_sha256": "2ecda240c9eadde9490393e3ee7a9a5905cb071b63dd9089079c313f73727ed9"
+    },
+    {
+      "name": "infersports-crown-ah",
+      "url": "https://api.infersports.dev/v1/events/evt_VE4ZJXS2/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "status": "ok",
+      "captured_at": "2026-11-29T13:05:03.518792Z",
+      "content_sha256": "6ff565e16bb8e04c953dc6d21861df8a5731f86bd3c61bc3a4453a2bf6fd9b31"
+    },
+    {
+      "name": "infersports-crown-ah",
+      "url": "https://api.infersports.dev/v1/events/evt_NSJD8AGJ/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "status": "ok",
+      "captured_at": "2026-11-29T13:05:03.985604Z",
+      "content_sha256": "56809ea0e5bc64b39b59fa342973487dba9898b47afe6a5ebbf7c8edcac96434"
+    },
+    {
+      "name": "infersports-crown-ah",
+      "url": "https://api.infersports.dev/v1/events/evt_NSJD8AGJ/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "status": "ok",
+      "captured_at": "2026-11-29T13:05:04.517123Z",
+      "content_sha256": "0d5b12a10706267f19420fc40812779140b7854d69129ccc327f2b0c0eb7a217"
+    },
+    {
+      "name": "infersports-crown-ah",
+      "url": "https://api.infersports.dev/v1/events/evt_B607ZDVP/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "status": "ok",
+      "captured_at": "2026-11-29T13:05:04.983365Z",
+      "content_sha256": "d1afab8542226fa70935b96b96079b74eec00d543d9196758b2746aa9d94967c"
+    },
+    {
+      "name": "infersports-crown-ah",
+      "url": "https://api.infersports.dev/v1/events/evt_B607ZDVP/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "status": "ok",
+      "captured_at": "2026-11-29T13:05:05.438125Z",
+      "content_sha256": "6a3f84fcbde2dd699a35e15645ce5fa25564e93a6baa39cd81d83120464a189e"
     }
   ],
   "provider_faults": {
@@ -6953,9 +6995,9 @@
   "primary_provider_health": {
     "status": "ok",
     "feed_live": true,
-    "as_of": "2026-11-29T11:44:52Z",
+    "as_of": "2026-11-29T13:04:52Z",
     "as_of_stale": false,
-    "checked_at": "2026-11-29T11:45:01.193816Z"
+    "checked_at": "2026-11-29T13:05:01.134316Z"
   },
   "fallback_matches": [],
   "quote_availability": "complete",
@@ -6969,9 +7011,9 @@
         "awaiting_window": 1
       },
       "T-60m": {
-        "recorded_research_only": 1,
-        "complete_joint_market": 1,
-        "awaiting_window": 5
+        "recorded_research_only": 5,
+        "complete_joint_market": 5,
+        "awaiting_window": 1
       },
       "T-15m": {
         "recorded_research_only": 1,
