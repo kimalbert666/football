@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "evaluated_at": "2026-11-29T13:05:30.531433Z",
+  "evaluated_at": "2026-11-29T13:30:19.101494Z",
   "mode": "shadow",
   "candidate_weight": 0,
   "automatic_promotion": false,
@@ -24,12 +24,12 @@
     "log_loss_floor": 1e-15
   },
   "counts": {
-    "raw_snapshots": 148,
-    "effective_valid": 111,
+    "raw_snapshots": 149,
+    "effective_valid": 112,
     "missing_baseline": 37,
     "missing_baseline_groups": 0,
     "redundant_snapshots": 0,
-    "pending": 10,
+    "pending": 11,
     "settled": 101,
     "paired": 101,
     "missing_candidate": 0,
@@ -38,10 +38,10 @@
     "excluded_postponed": 0,
     "excluded_identity": 0,
     "excluded_future": 0,
-    "distinct_match_count": 57,
+    "distinct_match_count": 58,
     "known_tracked_fixtures": 99,
-    "closed_windows": 134,
-    "covered_windows": 107,
+    "closed_windows": 138,
+    "covered_windows": 111,
     "missing_windows": 27,
     "late_discovered_windows": 18
   },
@@ -80,7 +80,7 @@
     "accuracy": null
   },
   "pending_statuses": {
-    "unobserved": 10
+    "unobserved": 11
   },
   "groups": [
     {
@@ -89,12 +89,12 @@
       "candidate_version": "dc-shadow-18bae91698fd",
       "experiment_id": "f4-forward-epl-crown-v1",
       "counts": {
-        "raw_snapshots": 54,
-        "effective_valid": 54,
+        "raw_snapshots": 55,
+        "effective_valid": 55,
         "missing_baseline": 0,
         "missing_baseline_groups": 0,
         "redundant_snapshots": 0,
-        "pending": 5,
+        "pending": 6,
         "settled": 49,
         "paired": 49,
         "missing_candidate": 0,
@@ -139,7 +139,7 @@
         "accuracy": null
       },
       "pending_statuses": {
-        "unobserved": 5
+        "unobserved": 6
       }
     },
     {
@@ -209,8 +209,8 @@
     "scope": "locally discovered target fixtures only; source completeness is not established",
     "known_tracked_fixtures": 99,
     "unresolved_fixtures": 0,
-    "closed_windows": 134,
-    "covered_windows": 107,
+    "closed_windows": 138,
+    "covered_windows": 111,
     "missing_windows": 27,
     "missing_baseline_windows": 0,
     "late_discovered_windows": 18,

@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-11-29T13:05:30.531433Z",
+  "checked_at": "2026-11-29T13:30:19.101494Z",
   "command": "capture",
   "mode": "shadow",
-  "new_predictions": 4,
-  "new_valid_predictions": 4,
+  "new_predictions": 1,
+  "new_valid_predictions": 1,
   "new_outcomes": 0,
-  "due_fixtures": 4,
+  "due_fixtures": 1,
   "tracked_fixtures_seen": 6,
   "skipped": [],
   "legacy_deferred": null,
@@ -262,64 +262,43 @@
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
-        "captured_at": "2026-11-29T13:05:00.125266Z",
-        "content_sha256": "d37614b3ac46b5131c2eafc85512c7da9a299456ca5d2f744ce0e5df7f75c087"
+        "captured_at": "2026-11-29T13:30:00.151505Z",
+        "content_sha256": "e4120fe9832c14a6c4bd920617be36542822c7bfb72df09627f6ea6461de256e"
       },
       {
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130",
-        "captured_at": "2026-11-29T13:05:00.154115Z",
+        "captured_at": "2026-11-29T13:30:00.178398Z",
         "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
       },
       {
         "name": "titan007-crown",
         "url": "https://1x2.titan007.com/Company.js",
         "status": "ok",
-        "captured_at": "2026-11-29T13:05:10.418040Z",
+        "captured_at": "2026-11-29T13:30:07.827133Z",
         "content_sha256": "8ffeb7953dcf04220e3728ab3ec6f98d3ef3287d9cce9b54076b6e01962f1ed2"
       },
       {
         "name": "titan007-crown",
         "url": "https://1x2.titan007.com/index_vip.aspx",
         "status": "ok",
-        "captured_at": "2026-11-29T13:05:14.837216Z",
-        "content_sha256": "5144fe29cd8ed235a0cbef8133150970094e6ebeb2df3512e49de53eeb768b1c"
+        "captured_at": "2026-11-29T13:30:09.650671Z",
+        "content_sha256": "e531ad8a1819d48977ed34802b5eb48ef4f60d10fd843574148cdb3102d280a4"
       },
       {
         "name": "titan007-crown",
         "url": "https://1x2.titan007.com/TomorrowOdds.aspx",
         "status": "ok",
-        "captured_at": "2026-11-29T13:05:17.765441Z",
-        "content_sha256": "183e2a6a1d4f6421b490d2c153f5755a8b882e2f04cff65963dbcdb0d20223ac"
+        "captured_at": "2026-11-29T13:30:16.373634Z",
+        "content_sha256": "0881b990705779f5ed8ee24bb865712671f174abda2a8e57c2fb7fb09a33f0f2"
       },
       {
         "name": "titan007-crown",
-        "url": "https://1x2d.titan007.com/3003960.js",
+        "url": "https://1x2d.titan007.com/3003959.js",
         "status": "ok",
-        "captured_at": "2026-11-29T13:05:20.305952Z",
-        "content_sha256": "229e0b61b6f1f07802518fa315d34a89442aa472be6eb16e7942172ab81e5ddf"
-      },
-      {
-        "name": "titan007-crown",
-        "url": "https://1x2d.titan007.com/3003961.js",
-        "status": "ok",
-        "captured_at": "2026-11-29T13:05:22.884570Z",
-        "content_sha256": "6b9a1cc521d5530a7832aa780cc95db4ef538e008416476f418ca8543e7ef2ed"
-      },
-      {
-        "name": "titan007-crown",
-        "url": "https://1x2d.titan007.com/3003963.js",
-        "status": "ok",
-        "captured_at": "2026-11-29T13:05:27.074442Z",
-        "content_sha256": "c053a6b9eab379112965a59bec67dc9f47b5bb455fb4af78582bd062a1548150"
-      },
-      {
-        "name": "titan007-crown",
-        "url": "https://1x2d.titan007.com/3003968.js",
-        "status": "ok",
-        "captured_at": "2026-11-29T13:05:29.367985Z",
-        "content_sha256": "6d4c6de060fb2c2ecf486c2173b29026393fcd097a2e80e8628e1a5112d1e0a3"
+        "captured_at": "2026-11-29T13:30:17.537752Z",
+        "content_sha256": "95f9d82e9b06e418b0d9e465064a24566541de2e2b1785bcc205ae097dcdc445"
       }
     ]
   },
@@ -338,9 +317,9 @@
   "automatic_promotion": false,
   "automatic_wagering": false,
   "asian_handicap": {
-    "new_valid": 4,
-    "new_attempts": 4,
-    "distinct_matches": 58,
+    "new_valid": 1,
+    "new_attempts": 1,
+    "distinct_matches": 59,
     "paired_matches": 53,
     "problems": [],
     "provider_faults": {
