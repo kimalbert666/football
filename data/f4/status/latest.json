@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-11-29T03:55:39.704007Z",
-  "command": "daily",
+  "checked_at": "2026-11-29T08:41:39.327412Z",
+  "command": "capture",
   "mode": "shadow",
-  "new_predictions": 0,
-  "new_valid_predictions": 0,
+  "new_predictions": 1,
+  "new_valid_predictions": 1,
   "new_outcomes": 0,
-  "due_fixtures": 0,
-  "tracked_fixtures_seen": 29,
+  "due_fixtures": 1,
+  "tracked_fixtures_seen": 6,
   "skipped": [],
   "legacy_deferred": null,
   "enrichment": {
@@ -249,8 +249,8 @@
       "complete": true,
       "scope": {
         "league": "england-premier",
-        "from": "2026-11-28",
-        "through": "2026-12-06",
+        "from": "2026-11-29",
+        "through": "2026-11-30",
         "provider": "espn",
         "pending_lookup_limit": 20
       },
@@ -261,75 +261,65 @@
       {
         "name": "espn-calendar",
         "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261128",
-        "captured_at": "2026-11-29T03:55:36.700218Z",
-        "content_sha256": "af0a3c880f8c1ba0b57e7f89991299b72412c80d8569fc46d76b544de53a4884"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
-        "captured_at": "2026-11-29T03:55:36.866226Z",
-        "content_sha256": "e8db928484222fd7ab6ecf2ffdcee01f62512601e52d1c405599f34ee910c99c"
+        "captured_at": "2026-11-29T08:41:24.086031Z",
+        "content_sha256": "53cdf2612a35ee9cea69012314824dd36a3368b0f351ae88c252994ad98ec730"
       },
       {
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130",
-        "captured_at": "2026-11-29T03:55:37.014535Z",
+        "captured_at": "2026-11-29T08:41:24.113593Z",
         "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
       },
       {
-        "name": "espn-calendar",
+        "name": "titan007-crown",
+        "url": "https://1x2.titan007.com/Company.js",
         "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201",
-        "captured_at": "2026-11-29T03:55:37.136617Z",
-        "content_sha256": "52c50b61e7cc7bd1edf918ce9ca41379d4107be80ba0ce994f0b7ca0d57f9a22"
+        "captured_at": "2026-11-29T08:41:30.538042Z",
+        "content_sha256": "8ffeb7953dcf04220e3728ab3ec6f98d3ef3287d9cce9b54076b6e01962f1ed2"
       },
       {
-        "name": "espn-calendar",
+        "name": "titan007-crown",
+        "url": "https://1x2.titan007.com/index_vip.aspx",
         "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
-        "captured_at": "2026-11-29T03:55:37.300933Z",
-        "content_sha256": "c23519020d1dcea5bf390707ec517b22d14fd85bc3af63de1c972a1f66fcde08"
+        "captured_at": "2026-11-29T08:41:34.111358Z",
+        "content_sha256": "4d0a5fdf92b2b7e4e2222e4a0d1473241f4b003b7122148637be53393a5218ad"
       },
       {
-        "name": "espn-calendar",
+        "name": "titan007-crown",
+        "url": "https://1x2.titan007.com/TomorrowOdds.aspx",
         "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203",
-        "captured_at": "2026-11-29T03:55:37.465388Z",
-        "content_sha256": "6b314f2447b63365fa884af47c7f6ec90dd4a6cb23ff6fe8d99d0e6b89de0de0"
+        "captured_at": "2026-11-29T08:41:36.608041Z",
+        "content_sha256": "c3ee56ccd62240194b921ed5e2dad84dc9808ab016a3350a799e6e3e22161c20"
       },
       {
-        "name": "espn-calendar",
+        "name": "titan007-crown",
+        "url": "https://1x2d.titan007.com/3003962.js",
         "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261204",
-        "captured_at": "2026-11-29T03:55:37.598969Z",
-        "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
-        "captured_at": "2026-11-29T03:55:37.787393Z",
-        "content_sha256": "d82e2151f8052086630cdb96e6ef9a5006613d2957b6c283c445ed62c1dd5e33"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
-        "captured_at": "2026-11-29T03:55:37.973914Z",
-        "content_sha256": "94a3c0866093d5c1d0e3f9569f76b749f9445c95c15a28b29f90e897fccb8d26"
+        "captured_at": "2026-11-29T08:41:37.787605Z",
+        "content_sha256": "d8bc39bd3bfffb7cb4f98fc7648b8b416c640233155347dd7e060207f16a5d93"
       }
     ]
   },
-  "f2_problems": [],
+  "f2_problems": [
+    "f2 row 0 rejected: an explicit kickoff/decision time is required",
+    "f2 row 1 rejected: an explicit kickoff/decision time is required",
+    "f2 row 2 rejected: an explicit kickoff/decision time is required",
+    "f2 row 3 rejected: an explicit kickoff/decision time is required",
+    "f2 row 4 rejected: an explicit kickoff/decision time is required",
+    "f2 row 5 rejected: unknown or ambiguous source teams",
+    "f2 row 6 rejected: an explicit kickoff/decision time is required",
+    "f2 row 7 rejected: an explicit kickoff/decision time is required",
+    "f2 row 8 rejected: an explicit kickoff/decision time is required",
+    "f2 row 9 rejected: an explicit kickoff/decision time is required"
+  ],
   "automatic_promotion": false,
   "automatic_wagering": false,
   "asian_handicap": {
-    "new_valid": 0,
-    "new_attempts": 0,
-    "distinct_matches": 53,
+    "new_valid": 1,
+    "new_attempts": 1,
+    "distinct_matches": 54,
     "paired_matches": 53,
     "problems": [],
     "provider_faults": {
@@ -337,6 +327,6 @@
       "hkjc-direct": []
     },
     "fallback_matches": [],
-    "quote_availability": "not_tested_no_due_matches"
+    "quote_availability": "complete"
   }
 }
