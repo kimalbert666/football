@@ -1,7 +1,7 @@
 {
   "version": "f4-ah-titan-opening-v1",
   "experiment_id": "f4-epl-ah-research-v1",
-  "evaluated_at": "2026-11-28T08:20:39.954390Z",
+  "evaluated_at": "2026-11-29T07:53:21.794883Z",
   "indexed_opening_archives": 114,
   "archive_rejections": [
     {
@@ -53,6 +53,10 @@
       "reason": "opening archive not reconciled"
     },
     {
+      "archive_path": "data/f4/titan-history/observations/3003959/20261129T075247-2b6af3b8d7669fb5f6ee.json",
+      "reason": "opening archive not reconciled"
+    },
+    {
       "archive_path": "data/f4/titan-history/observations/3003960/20261124T101857-ce0bf0e7caea6b45cc8c.json",
       "reason": "opening archive not reconciled"
     },
@@ -62,6 +66,10 @@
     },
     {
       "archive_path": "data/f4/titan-history/observations/3003960/20261128T082008-280764e20cbf37176998.json",
+      "reason": "opening archive not reconciled"
+    },
+    {
+      "archive_path": "data/f4/titan-history/observations/3003960/20261129T075247-82875160bdf3475a0c5b.json",
       "reason": "opening archive not reconciled"
     },
     {
@@ -81,6 +89,10 @@
       "reason": "opening archive not reconciled"
     },
     {
+      "archive_path": "data/f4/titan-history/observations/3003961/20261129T075247-901bff7fda3dadaa1aa0.json",
+      "reason": "opening archive not reconciled"
+    },
+    {
       "archive_path": "data/f4/titan-history/observations/3003962/20261124T101857-38d3cf6f80cad718433d.json",
       "reason": "opening archive not reconciled"
     },
@@ -97,6 +109,10 @@
       "reason": "opening archive not reconciled"
     },
     {
+      "archive_path": "data/f4/titan-history/observations/3003962/20261129T075247-e32bc924ff50f8c10c5a.json",
+      "reason": "opening archive not reconciled"
+    },
+    {
       "archive_path": "data/f4/titan-history/observations/3003963/20261124T101857-60c9c7586cb5608bbe4a.json",
       "reason": "opening archive not reconciled"
     },
@@ -106,6 +122,10 @@
     },
     {
       "archive_path": "data/f4/titan-history/observations/3003963/20261128T082008-ce2bbb6ec32fd0b646dc.json",
+      "reason": "opening archive not reconciled"
+    },
+    {
+      "archive_path": "data/f4/titan-history/observations/3003963/20261129T075247-f0dd834a6b37dae8e847.json",
       "reason": "opening archive not reconciled"
     },
     {
@@ -185,6 +205,10 @@
       "reason": "opening archive not reconciled"
     },
     {
+      "archive_path": "data/f4/titan-history/observations/3003968/20261129T075247-91fd5286a95b9fa0c2f2.json",
+      "reason": "opening archive not reconciled"
+    },
+    {
       "archive_path": "data/f4/titan-history/observations/3003969/20261126T084828-981539d85d00ee85b2c1.json",
       "reason": "opening archive not reconciled"
     },
@@ -231,15 +255,31 @@
     {
       "archive_path": "data/f4/titan-history/observations/3003978/20261127T085827-712749662851297bb867.json",
       "reason": "opening archive not reconciled"
+    },
+    {
+      "archive_path": "data/f4/titan-history/observations/3003979/20261129T075247-702ef5068a5d19ec873f.json",
+      "reason": "opening archive not reconciled"
+    },
+    {
+      "archive_path": "data/f4/titan-history/observations/3003982/20261129T075247-7b6b7eb2be29a738dc3e.json",
+      "reason": "opening archive not reconciled"
+    },
+    {
+      "archive_path": "data/f4/titan-history/observations/3003984/20261129T075247-108bd62f71ced695a3bf.json",
+      "reason": "opening archive not reconciled"
+    },
+    {
+      "archive_path": "data/f4/titan-history/observations/3003985/20261129T075247-8a66e6700d8cb082b776.json",
+      "reason": "opening archive not reconciled"
     }
   ],
-  "paired_t15_matches": 50,
-  "eligible_completed_matches": 12,
+  "paired_t15_matches": 53,
+  "eligible_completed_matches": 15,
   "pending_result_match_ids": [],
   "t15_opening_availability": {
     "no reconciled Titan opening archive for fixture": 28,
     "Titan opening unavailable at decision time": 10,
-    "available_before_decision": 12
+    "available_before_decision": 15
   },
   "pairing_issues": {},
   "rejected": [
@@ -396,22 +436,22 @@
       "reason": "Titan opening unavailable at decision time"
     }
   ],
-  "dataset_sha256": "25afe2f89e6ce60dbdda3e61d24e877955e11ae2311652c1e0a99650d9bf5fc1",
-  "dataset_path": "data/f4/ah/titan-research/datasets/25afe2f89e6ce60dbdda3e61d24e877955e11ae2311652c1e0a99650d9bf5fc1.json",
+  "dataset_sha256": "86d7151fc962f80783b47b4251a55c0d53517b2c69f9cf506467b350eaf17d86",
+  "dataset_path": "data/f4/ah/titan-research/datasets/86d7151fc962f80783b47b4251a55c0d53517b2c69f9cf506467b350eaf17d86.json",
   "model_status": "insufficient_data",
-  "model_evaluated_at": "2026-11-28T08:20:39.954390Z",
-  "model_dataset_sha256": "25afe2f89e6ce60dbdda3e61d24e877955e11ae2311652c1e0a99650d9bf5fc1",
-  "model_dataset_path": "data/f4/ah/titan-research/datasets/25afe2f89e6ce60dbdda3e61d24e877955e11ae2311652c1e0a99650d9bf5fc1.json",
+  "model_evaluated_at": "2026-11-29T07:53:21.794883Z",
+  "model_dataset_sha256": "86d7151fc962f80783b47b4251a55c0d53517b2c69f9cf506467b350eaf17d86",
+  "model_dataset_path": "data/f4/ah/titan-research/datasets/86d7151fc962f80783b47b4251a55c0d53517b2c69f9cf506467b350eaf17d86.json",
   "candidate_counts": {
     "M1": {
       "train": 1,
       "validation": 9,
-      "test": 2
+      "test": 5
     },
     "M4": {
       "train": 1,
       "validation": 9,
-      "test": 2
+      "test": 5
     }
   },
   "minimum_samples": {

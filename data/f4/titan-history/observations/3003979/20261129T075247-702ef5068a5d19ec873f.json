@@ -1,0 +1,60 @@
+{
+  "captured_at_utc": "2026-11-29T07:53:20.277709+00:00",
+  "run_id": "46239922012",
+  "fixture": {
+    "provider_event_id": "3003979",
+    "home": "伯恩茅斯",
+    "away": "赫尔城",
+    "kickoff_display": "2026-12-05 23:00",
+    "company_ids": [
+      "3"
+    ],
+    "canonical_match_id": "espn:401879216",
+    "home_id": "bournemouth",
+    "away_id": "hull-city",
+    "independent_fixture_kickoff_at": "2026-12-05T15:00:00Z",
+    "mapping_source_evidence": {
+      "url": "https://bf.titan007.com/football/Next_20261205.htm",
+      "checked_at_utc": "2026-11-29T07:53:02.958423+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "captured_at_utc": "2026-11-29T07:53:04.003332+00:00",
+      "candidate_count": 7,
+      "content_sha256": "c5bae682f1a6889ef466dac9f6da5306049d97a586fed2f1d040bde2fe11cd77"
+    },
+    "independent_fixture_last_seen_at": "2026-11-29T03:55:37.974472Z",
+    "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+  },
+  "status": "summary_identity_or_opening_failed",
+  "histories": {},
+  "pages": [
+    {
+      "url": "https://vip.titan007.com/AsianOdds_n.aspx?id=3003979",
+      "checked_at_utc": "2026-11-29T07:53:19.676405+00:00",
+      "transport_ok": true,
+      "transport": "default_playwright_chromium",
+      "navigation_attempts": 1,
+      "http_status": 200,
+      "final_url": "https://vip.titan007.com/AsianOdds_n.aspx?id=3003979",
+      "captured_at_utc": "2026-11-29T07:53:20.247047+00:00",
+      "page_title": "伯恩茅斯VS赫尔城(2026-2027赛季英超)-亚指指数-新球体育-球探体育",
+      "visible_row_count": 0,
+      "projection_truncated": false
+    }
+  ],
+  "summary": {
+    "parse_ok": false,
+    "event_id": "3003979",
+    "companies": {},
+    "issues": [
+      "missing_companies:3"
+    ],
+    "research_only": true,
+    "formal_signal_eligible": false,
+    "bookmaker_original_opening_certified": false,
+    "complete_tick_history_certified": false,
+    "timezone_verified": false,
+    "odds_format_verified": false,
+    "document_title": "伯恩茅斯VS赫尔城(2026-2027赛季英超)-亚指指数-新球体育-球探体育"
+  }
+}
