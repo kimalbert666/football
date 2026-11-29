@@ -1,18 +1,18 @@
 {
-  "captured_at": "2026-11-29T16:15:00.196345Z",
+  "captured_at": "2026-11-29T17:44:23.707745Z",
   "sources": [
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
-      "captured_at": "2026-11-29T16:15:00.151332Z",
-      "content_sha256": "82318aa3b072bca65208ed20cb8aaac7cc1ce32a589f82aa197ec887d8193951"
+      "captured_at": "2026-11-29T17:44:23.651596Z",
+      "content_sha256": "963c0832619b983cf97429106fe801631e66ce28243d49ea2d097a5d3b048357"
     },
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130",
-      "captured_at": "2026-11-29T16:15:00.196249Z",
+      "captured_at": "2026-11-29T17:44:23.707625Z",
       "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
     }
   ],
@@ -117,7 +117,7 @@
       "home": "Arsenal",
       "away": "Manchester City",
       "kickoff_at": "2026-11-29T16:30:00Z",
-      "status": "scheduled",
+      "status": "live",
       "score": null,
       "market": null,
       "problems": []
