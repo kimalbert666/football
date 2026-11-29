@@ -1,18 +1,18 @@
 {
-  "captured_at": "2026-11-29T15:50:35.817440Z",
+  "captured_at": "2026-11-29T16:15:00.196345Z",
   "sources": [
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
-      "captured_at": "2026-11-29T15:50:35.735210Z",
-      "content_sha256": "3eb58c851350833d514cb5e47b48018a1cffef4471ee8673a03a70edb88cdd5a"
+      "captured_at": "2026-11-29T16:15:00.151332Z",
+      "content_sha256": "82318aa3b072bca65208ed20cb8aaac7cc1ce32a589f82aa197ec887d8193951"
     },
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130",
-      "captured_at": "2026-11-29T15:50:35.817337Z",
+      "captured_at": "2026-11-29T16:15:00.196249Z",
       "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
     }
   ],
@@ -45,8 +45,11 @@
       "home": "Sunderland",
       "away": "Tottenham Hotspur",
       "kickoff_at": "2026-11-29T14:05:00Z",
-      "status": "live",
-      "score": null,
+      "status": "completed",
+      "score": [
+        0,
+        2
+      ],
       "market": null,
       "problems": []
     },
@@ -60,8 +63,11 @@
       "home": "Fulham",
       "away": "AFC Bournemouth",
       "kickoff_at": "2026-11-29T14:05:00Z",
-      "status": "live",
-      "score": null,
+      "status": "completed",
+      "score": [
+        1,
+        2
+      ],
       "market": null,
       "problems": []
     },
@@ -75,8 +81,11 @@
       "home": "Crystal Palace",
       "away": "Hull City",
       "kickoff_at": "2026-11-29T14:05:00Z",
-      "status": "live",
-      "score": null,
+      "status": "completed",
+      "score": [
+        2,
+        3
+      ],
       "market": null,
       "problems": []
     },
@@ -90,8 +99,11 @@
       "home": "Brighton & Hove Albion",
       "away": "Newcastle United",
       "kickoff_at": "2026-11-29T14:05:00Z",
-      "status": "live",
-      "score": null,
+      "status": "completed",
+      "score": [
+        0,
+        1
+      ],
       "market": null,
       "problems": []
     },
