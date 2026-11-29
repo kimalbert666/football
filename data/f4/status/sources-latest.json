@@ -1,18 +1,18 @@
 {
-  "captured_at": "2026-11-29T13:50:00.212889Z",
+  "captured_at": "2026-11-29T14:20:11.298982Z",
   "sources": [
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
-      "captured_at": "2026-11-29T13:50:00.160041Z",
-      "content_sha256": "ce2799d42427f87abafc74ebd48885590b1a6820bb52ed0e806a656e22a45ffa"
+      "captured_at": "2026-11-29T14:20:11.253767Z",
+      "content_sha256": "1814f19ef639e8a98778268ee34a81dcc12d49eb861961fc2de507e3d5cd5fd4"
     },
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130",
-      "captured_at": "2026-11-29T13:50:00.212782Z",
+      "captured_at": "2026-11-29T14:20:11.298870Z",
       "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
     }
   ],
@@ -27,8 +27,11 @@
       "home": "Everton",
       "away": "Liverpool",
       "kickoff_at": "2026-11-29T12:00:00Z",
-      "status": "live",
-      "score": null,
+      "status": "completed",
+      "score": [
+        1,
+        1
+      ],
       "market": null,
       "problems": []
     },
@@ -42,7 +45,7 @@
       "home": "Sunderland",
       "away": "Tottenham Hotspur",
       "kickoff_at": "2026-11-29T14:05:00Z",
-      "status": "scheduled",
+      "status": "live",
       "score": null,
       "market": null,
       "problems": []
@@ -57,7 +60,7 @@
       "home": "Fulham",
       "away": "AFC Bournemouth",
       "kickoff_at": "2026-11-29T14:05:00Z",
-      "status": "scheduled",
+      "status": "live",
       "score": null,
       "market": null,
       "problems": []
@@ -72,7 +75,7 @@
       "home": "Crystal Palace",
       "away": "Hull City",
       "kickoff_at": "2026-11-29T14:05:00Z",
-      "status": "scheduled",
+      "status": "live",
       "score": null,
       "market": null,
       "problems": []
@@ -87,7 +90,7 @@
       "home": "Brighton & Hove Albion",
       "away": "Newcastle United",
       "kickoff_at": "2026-11-29T14:05:00Z",
-      "status": "scheduled",
+      "status": "live",
       "score": null,
       "market": null,
       "problems": []
