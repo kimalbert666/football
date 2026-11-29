@@ -1,14 +1,21 @@
 {
   "started_at": "2026-11-29T13:41:56.836964Z",
   "run_id": "46268787407",
-  "captures": [],
+  "captures": [
+    {
+      "requested_at": "2026-11-29T13:50:00.021554Z",
+      "target_at": "2026-11-29T13:50:00Z",
+      "delay_seconds": 0.021554,
+      "completed_at": "2026-11-29T13:50:08.841617Z"
+    }
+  ],
   "mode": "bounded_match_window_worker",
   "timing_guaranteed": false,
   "max_minutes": 300,
   "arm_minutes": 300,
   "previous_worker_started_at": "2026-11-29T08:41:23.981490Z",
   "continuation_requested": false,
-  "state": "ah_saved_legacy_pending",
-  "checked_at": "2026-11-29T13:50:07.237825Z",
+  "state": "waiting",
+  "checked_at": "2026-11-29T13:50:08.841624Z",
   "next_window_at": "2026-11-29T13:50:00Z"
 }
