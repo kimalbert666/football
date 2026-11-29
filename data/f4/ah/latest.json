@@ -1,13 +1,11 @@
 {
-  "evaluated_at": "2026-11-29T03:53:32.035509Z",
+  "evaluated_at": "2026-11-29T03:53:36.898668Z",
   "new_valid": 0,
   "new_attempts": 0,
   "valid_observations": 154,
   "distinct_matches": 53,
-  "paired_matches": 50,
-  "pairing_issues": {
-    "awaiting_regulation_result": 3
-  },
+  "paired_matches": 53,
+  "pairing_issues": {},
   "titan_research": {
     "version": "f4-ah-titan-opening-v1",
     "experiment_id": "f4-epl-ah-research-v1",
@@ -436,34 +434,34 @@
   },
   "line_groups": {
     "-1.25": {
-      "matches": 4,
+      "matches": 5,
       "home": {
         "half_loss": 1,
-        "full_win": 2,
+        "full_win": 3,
         "full_loss": 1
       },
       "away": {
         "half_win": 1,
-        "full_loss": 2,
+        "full_loss": 3,
         "full_win": 1
       },
-      "home_profit": 0.16000000000000014,
-      "away_profit": -0.52
+      "home_profit": 1.21,
+      "away_profit": -1.52
     },
     "0.25": {
-      "matches": 11,
+      "matches": 12,
       "home": {
         "full_loss": 6,
         "full_win": 3,
-        "half_win": 2
+        "half_win": 3
       },
       "away": {
         "full_win": 6,
         "full_loss": 3,
-        "half_loss": 2
+        "half_loss": 3
       },
-      "home_profit": -2.2649999999999997,
-      "away_profit": 1.79
+      "home_profit": -1.7249999999999996,
+      "away_profit": 1.29
     },
     "-0.75": {
       "matches": 8,
@@ -507,17 +505,17 @@
       "away_profit": 1.04
     },
     "-0.25": {
-      "matches": 9,
+      "matches": 10,
       "home": {
-        "full_loss": 3,
+        "full_loss": 4,
         "full_win": 6
       },
       "away": {
-        "full_win": 3,
+        "full_win": 4,
         "full_loss": 6
       },
-      "home_profit": 2.23,
-      "away_profit": -3.2
+      "home_profit": 1.23,
+      "away_profit": -2.3100000000000005
     },
     "1.0": {
       "matches": 3,
@@ -899,9 +897,9 @@
       }
     ],
     "fixed_window": "T-15m, 10 to 20 minutes before kickoff",
-    "unique_fixtures": 50,
-    "accepted_pairs": 50,
-    "side_records": 100,
+    "unique_fixtures": 53,
+    "accepted_pairs": 53,
+    "side_records": 106,
     "duplicate_pairs_excluded": 0,
     "rejected_pairs": [],
     "rejection_counts": {},
@@ -1163,6 +1161,47 @@
         "positive_return_rate": 0.5,
         "full_win_rate": 0.5,
         "unit_stake_roi": -0.1
+      },
+      {
+        "experiment_id": "f4-epl-ah-research-v1",
+        "bookmaker": "crown",
+        "abs_handicap": 0.25,
+        "side": "lower",
+        "venue": "away",
+        "odds_band": "above_1_85_below_1_90",
+        "odds_band_label": ">1.85且<1.90",
+        "matches": 1,
+        "settlement_counts": {
+          "full_win": 1,
+          "half_win": 0,
+          "push": 0,
+          "half_loss": 0,
+          "full_loss": 0
+        },
+        "unit_stake_net_profit": 0.89,
+        "records": [
+          {
+            "match_id": "espn:401879226",
+            "kickoff_at": "2026-11-28T15:00:00+00:00",
+            "observed_at": "2026-11-28T14:45:03.859817+00:00",
+            "home": "Manchester United",
+            "away": "Brentford",
+            "team": "Brentford",
+            "home_handicap": -0.25,
+            "venue": "away",
+            "decimal_odds": 1.89,
+            "final_score": [
+              0,
+              4
+            ],
+            "settlement": "full_win",
+            "unit_stake_net_profit": 0.8899999999999999
+          }
+        ],
+        "positive_returns": 1,
+        "positive_return_rate": 1.0,
+        "full_win_rate": 1.0,
+        "unit_stake_roi": 0.89
       },
       {
         "experiment_id": "f4-epl-ah-research-v1",
@@ -1458,6 +1497,88 @@
         "experiment_id": "f4-epl-ah-research-v1",
         "bookmaker": "crown",
         "abs_handicap": 0.25,
+        "side": "lower",
+        "venue": "home",
+        "odds_band": "above_2_00",
+        "odds_band_label": ">2.00",
+        "matches": 1,
+        "settlement_counts": {
+          "full_win": 0,
+          "half_win": 1,
+          "push": 0,
+          "half_loss": 0,
+          "full_loss": 0
+        },
+        "unit_stake_net_profit": 0.54,
+        "records": [
+          {
+            "match_id": "espn:401878752",
+            "kickoff_at": "2026-11-28T17:30:00+00:00",
+            "observed_at": "2026-11-28T17:15:02.751938+00:00",
+            "home": "Ipswich Town",
+            "away": "Aston Villa",
+            "team": "Ipswich Town",
+            "home_handicap": 0.25,
+            "venue": "home",
+            "decimal_odds": 2.08,
+            "final_score": [
+              2,
+              2
+            ],
+            "settlement": "half_win",
+            "unit_stake_net_profit": 0.54
+          }
+        ],
+        "positive_returns": 1,
+        "positive_return_rate": 1.0,
+        "full_win_rate": 0.0,
+        "unit_stake_roi": 0.54
+      },
+      {
+        "experiment_id": "f4-epl-ah-research-v1",
+        "bookmaker": "crown",
+        "abs_handicap": 0.25,
+        "side": "upper",
+        "venue": "away",
+        "odds_band": "1_75_to_1_85",
+        "odds_band_label": "1.75–1.85",
+        "matches": 1,
+        "settlement_counts": {
+          "full_win": 0,
+          "half_win": 0,
+          "push": 0,
+          "half_loss": 1,
+          "full_loss": 0
+        },
+        "unit_stake_net_profit": -0.5,
+        "records": [
+          {
+            "match_id": "espn:401878752",
+            "kickoff_at": "2026-11-28T17:30:00+00:00",
+            "observed_at": "2026-11-28T17:15:02.751938+00:00",
+            "home": "Ipswich Town",
+            "away": "Aston Villa",
+            "team": "Aston Villa",
+            "home_handicap": 0.25,
+            "venue": "away",
+            "decimal_odds": 1.81,
+            "final_score": [
+              2,
+              2
+            ],
+            "settlement": "half_loss",
+            "unit_stake_net_profit": -0.5
+          }
+        ],
+        "positive_returns": 0,
+        "positive_return_rate": 0.0,
+        "full_win_rate": 0.0,
+        "unit_stake_roi": -0.5
+      },
+      {
+        "experiment_id": "f4-epl-ah-research-v1",
+        "bookmaker": "crown",
+        "abs_handicap": 0.25,
         "side": "upper",
         "venue": "away",
         "odds_band": "1_90_to_2_00",
@@ -1711,15 +1832,15 @@
         "venue": "home",
         "odds_band": "1_90_to_2_00",
         "odds_band_label": "1.90–2.00",
-        "matches": 1,
+        "matches": 2,
         "settlement_counts": {
           "full_win": 1,
           "half_win": 0,
           "push": 0,
           "half_loss": 0,
-          "full_loss": 0
+          "full_loss": 1
         },
-        "unit_stake_net_profit": 0.94,
+        "unit_stake_net_profit": -0.06,
         "records": [
           {
             "match_id": "espn:401879248",
@@ -1737,12 +1858,29 @@
             ],
             "settlement": "full_win",
             "unit_stake_net_profit": 0.94
+          },
+          {
+            "match_id": "espn:401879226",
+            "kickoff_at": "2026-11-28T15:00:00+00:00",
+            "observed_at": "2026-11-28T14:45:03.859817+00:00",
+            "home": "Manchester United",
+            "away": "Brentford",
+            "team": "Manchester United",
+            "home_handicap": -0.25,
+            "venue": "home",
+            "decimal_odds": 2.0,
+            "final_score": [
+              0,
+              4
+            ],
+            "settlement": "full_loss",
+            "unit_stake_net_profit": -1.0
           }
         ],
         "positive_returns": 1,
-        "positive_return_rate": 1.0,
-        "full_win_rate": 1.0,
-        "unit_stake_roi": 0.94
+        "positive_return_rate": 0.5,
+        "full_win_rate": 0.5,
+        "unit_stake_roi": -0.03
       },
       {
         "experiment_id": "f4-epl-ah-research-v1",
@@ -2798,6 +2936,47 @@
         "abs_handicap": 1.25,
         "side": "lower",
         "venue": "away",
+        "odds_band": "1_75_to_1_85",
+        "odds_band_label": "1.75–1.85",
+        "matches": 1,
+        "settlement_counts": {
+          "full_win": 0,
+          "half_win": 0,
+          "push": 0,
+          "half_loss": 0,
+          "full_loss": 1
+        },
+        "unit_stake_net_profit": -1.0,
+        "records": [
+          {
+            "match_id": "espn:401879227",
+            "kickoff_at": "2026-11-28T15:00:00+00:00",
+            "observed_at": "2026-11-28T14:45:03.905449+00:00",
+            "home": "Leeds United",
+            "away": "Coventry City",
+            "team": "Coventry City",
+            "home_handicap": -1.25,
+            "venue": "away",
+            "decimal_odds": 1.84,
+            "final_score": [
+              3,
+              0
+            ],
+            "settlement": "full_loss",
+            "unit_stake_net_profit": -1.0
+          }
+        ],
+        "positive_returns": 0,
+        "positive_return_rate": 0.0,
+        "full_win_rate": 0.0,
+        "unit_stake_roi": -1.0
+      },
+      {
+        "experiment_id": "f4-epl-ah-research-v1",
+        "bookmaker": "crown",
+        "abs_handicap": 1.25,
+        "side": "lower",
+        "venue": "away",
         "odds_band": "above_2_00",
         "odds_band_label": ">2.00",
         "matches": 2,
@@ -2989,6 +3168,47 @@
         "positive_return_rate": 0.5,
         "full_win_rate": 0.5,
         "unit_stake_roi": -0.085
+      },
+      {
+        "experiment_id": "f4-epl-ah-research-v1",
+        "bookmaker": "crown",
+        "abs_handicap": 1.25,
+        "side": "upper",
+        "venue": "home",
+        "odds_band": "above_2_00",
+        "odds_band_label": ">2.00",
+        "matches": 1,
+        "settlement_counts": {
+          "full_win": 1,
+          "half_win": 0,
+          "push": 0,
+          "half_loss": 0,
+          "full_loss": 0
+        },
+        "unit_stake_net_profit": 1.05,
+        "records": [
+          {
+            "match_id": "espn:401879227",
+            "kickoff_at": "2026-11-28T15:00:00+00:00",
+            "observed_at": "2026-11-28T14:45:03.905449+00:00",
+            "home": "Leeds United",
+            "away": "Coventry City",
+            "team": "Leeds United",
+            "home_handicap": -1.25,
+            "venue": "home",
+            "decimal_odds": 2.05,
+            "final_score": [
+              3,
+              0
+            ],
+            "settlement": "full_win",
+            "unit_stake_net_profit": 1.0499999999999998
+          }
+        ],
+        "positive_returns": 1,
+        "positive_return_rate": 1.0,
+        "full_win_rate": 1.0,
+        "unit_stake_roi": 1.05
       },
       {
         "experiment_id": "f4-epl-ah-research-v1",
@@ -4149,7 +4369,7 @@
       {
         "experiment_id": "f4-epl-ah-research-v1",
         "bookmaker": "crown",
-        "paired_matches": 33,
+        "paired_matches": 36,
         "odds_band_groups": [
           {
             "side": "flat_away",
@@ -4342,15 +4562,15 @@
             "odds_band": "1_75_to_1_85",
             "odds_band_label": "1.75–1.85",
             "aggregation": "all handicap sizes and venues within this experiment/bookmaker",
-            "matches": 7,
+            "matches": 8,
             "settlement_counts": {
               "full_win": 4,
               "half_win": 0,
               "push": 0,
               "half_loss": 0,
-              "full_loss": 3
+              "full_loss": 4
             },
-            "unit_stake_net_profit": 0.26,
+            "unit_stake_net_profit": -0.74,
             "records": [
               {
                 "match_id": "espn:401879256",
@@ -4470,27 +4690,44 @@
                 ],
                 "settlement": "full_loss",
                 "unit_stake_net_profit": -1.0
+              },
+              {
+                "match_id": "espn:401879227",
+                "kickoff_at": "2026-11-28T15:00:00+00:00",
+                "observed_at": "2026-11-28T14:45:03.905449+00:00",
+                "home": "Leeds United",
+                "away": "Coventry City",
+                "team": "Coventry City",
+                "home_handicap": -1.25,
+                "venue": "away",
+                "decimal_odds": 1.84,
+                "final_score": [
+                  3,
+                  0
+                ],
+                "settlement": "full_loss",
+                "unit_stake_net_profit": -1.0
               }
             ],
             "positive_returns": 4,
-            "positive_return_rate": 0.5714285714285714,
-            "full_win_rate": 0.5714285714285714,
-            "unit_stake_roi": 0.037142857142857144
+            "positive_return_rate": 0.5,
+            "full_win_rate": 0.5,
+            "unit_stake_roi": -0.0925
           },
           {
             "side": "lower",
             "odds_band": "above_1_85_below_1_90",
             "odds_band_label": ">1.85且<1.90",
             "aggregation": "all handicap sizes and venues within this experiment/bookmaker",
-            "matches": 2,
+            "matches": 3,
             "settlement_counts": {
-              "full_win": 0,
+              "full_win": 1,
               "half_win": 1,
               "push": 0,
               "half_loss": 0,
               "full_loss": 1
             },
-            "unit_stake_net_profit": -0.565,
+            "unit_stake_net_profit": 0.325,
             "records": [
               {
                 "match_id": "espn:401878763",
@@ -4525,12 +4762,29 @@
                 ],
                 "settlement": "full_loss",
                 "unit_stake_net_profit": -1.0
+              },
+              {
+                "match_id": "espn:401879226",
+                "kickoff_at": "2026-11-28T15:00:00+00:00",
+                "observed_at": "2026-11-28T14:45:03.859817+00:00",
+                "home": "Manchester United",
+                "away": "Brentford",
+                "team": "Brentford",
+                "home_handicap": -0.25,
+                "venue": "away",
+                "decimal_odds": 1.89,
+                "final_score": [
+                  0,
+                  4
+                ],
+                "settlement": "full_win",
+                "unit_stake_net_profit": 0.8899999999999999
               }
             ],
-            "positive_returns": 1,
-            "positive_return_rate": 0.5,
-            "full_win_rate": 0.0,
-            "unit_stake_roi": -0.2825
+            "positive_returns": 2,
+            "positive_return_rate": 0.6666666666666666,
+            "full_win_rate": 0.3333333333333333,
+            "unit_stake_roi": 0.10833333333333334
           },
           {
             "side": "lower",
@@ -4745,15 +4999,15 @@
             "odds_band": "above_2_00",
             "odds_band_label": ">2.00",
             "aggregation": "all handicap sizes and venues within this experiment/bookmaker",
-            "matches": 10,
+            "matches": 11,
             "settlement_counts": {
               "full_win": 3,
-              "half_win": 0,
+              "half_win": 1,
               "push": 0,
               "half_loss": 0,
               "full_loss": 7
             },
-            "unit_stake_net_profit": -3.92,
+            "unit_stake_net_profit": -3.38,
             "records": [
               {
                 "match_id": "espn:401878768",
@@ -4924,27 +5178,44 @@
                 ],
                 "settlement": "full_loss",
                 "unit_stake_net_profit": -1.0
+              },
+              {
+                "match_id": "espn:401878752",
+                "kickoff_at": "2026-11-28T17:30:00+00:00",
+                "observed_at": "2026-11-28T17:15:02.751938+00:00",
+                "home": "Ipswich Town",
+                "away": "Aston Villa",
+                "team": "Ipswich Town",
+                "home_handicap": 0.25,
+                "venue": "home",
+                "decimal_odds": 2.08,
+                "final_score": [
+                  2,
+                  2
+                ],
+                "settlement": "half_win",
+                "unit_stake_net_profit": 0.54
               }
             ],
-            "positive_returns": 3,
-            "positive_return_rate": 0.3,
-            "full_win_rate": 0.3,
-            "unit_stake_roi": -0.392
+            "positive_returns": 4,
+            "positive_return_rate": 0.36363636363636365,
+            "full_win_rate": 0.2727272727272727,
+            "unit_stake_roi": -0.30727272727272725
           },
           {
             "side": "upper",
             "odds_band": "1_75_to_1_85",
             "odds_band_label": "1.75–1.85",
             "aggregation": "all handicap sizes and venues within this experiment/bookmaker",
-            "matches": 4,
+            "matches": 5,
             "settlement_counts": {
               "full_win": 3,
               "half_win": 0,
               "push": 0,
-              "half_loss": 0,
+              "half_loss": 1,
               "full_loss": 1
             },
-            "unit_stake_net_profit": 1.49,
+            "unit_stake_net_profit": 0.99,
             "records": [
               {
                 "match_id": "espn:401878768",
@@ -5013,12 +5284,29 @@
                 ],
                 "settlement": "full_win",
                 "unit_stake_net_profit": 0.8200000000000001
+              },
+              {
+                "match_id": "espn:401878752",
+                "kickoff_at": "2026-11-28T17:30:00+00:00",
+                "observed_at": "2026-11-28T17:15:02.751938+00:00",
+                "home": "Ipswich Town",
+                "away": "Aston Villa",
+                "team": "Aston Villa",
+                "home_handicap": 0.25,
+                "venue": "away",
+                "decimal_odds": 1.81,
+                "final_score": [
+                  2,
+                  2
+                ],
+                "settlement": "half_loss",
+                "unit_stake_net_profit": -0.5
               }
             ],
             "positive_returns": 3,
-            "positive_return_rate": 0.75,
-            "full_win_rate": 0.75,
-            "unit_stake_roi": 0.3725
+            "positive_return_rate": 0.6,
+            "full_win_rate": 0.6,
+            "unit_stake_roi": 0.198
           },
           {
             "side": "upper",
@@ -5182,15 +5470,15 @@
             "odds_band": "1_90_to_2_00",
             "odds_band_label": "1.90–2.00",
             "aggregation": "all handicap sizes and venues within this experiment/bookmaker",
-            "matches": 9,
+            "matches": 10,
             "settlement_counts": {
               "full_win": 3,
               "half_win": 0,
               "push": 0,
               "half_loss": 1,
-              "full_loss": 5
+              "full_loss": 6
             },
-            "unit_stake_net_profit": -2.63,
+            "unit_stake_net_profit": -3.63,
             "records": [
               {
                 "match_id": "espn:401879253",
@@ -5344,27 +5632,44 @@
                 ],
                 "settlement": "full_loss",
                 "unit_stake_net_profit": -1.0
+              },
+              {
+                "match_id": "espn:401879226",
+                "kickoff_at": "2026-11-28T15:00:00+00:00",
+                "observed_at": "2026-11-28T14:45:03.859817+00:00",
+                "home": "Manchester United",
+                "away": "Brentford",
+                "team": "Manchester United",
+                "home_handicap": -0.25,
+                "venue": "home",
+                "decimal_odds": 2.0,
+                "final_score": [
+                  0,
+                  4
+                ],
+                "settlement": "full_loss",
+                "unit_stake_net_profit": -1.0
               }
             ],
             "positive_returns": 3,
-            "positive_return_rate": 0.3333333333333333,
-            "full_win_rate": 0.3333333333333333,
-            "unit_stake_roi": -0.2922222222222222
+            "positive_return_rate": 0.3,
+            "full_win_rate": 0.3,
+            "unit_stake_roi": -0.363
           },
           {
             "side": "upper",
             "odds_band": "above_2_00",
             "odds_band_label": ">2.00",
             "aggregation": "all handicap sizes and venues within this experiment/bookmaker",
-            "matches": 9,
+            "matches": 10,
             "settlement_counts": {
-              "full_win": 4,
+              "full_win": 5,
               "half_win": 0,
               "push": 0,
               "half_loss": 1,
               "full_loss": 4
             },
-            "unit_stake_net_profit": -0.27,
+            "unit_stake_net_profit": 0.78,
             "records": [
               {
                 "match_id": "espn:401879256",
@@ -5518,12 +5823,29 @@
                 ],
                 "settlement": "full_win",
                 "unit_stake_net_profit": 1.08
+              },
+              {
+                "match_id": "espn:401879227",
+                "kickoff_at": "2026-11-28T15:00:00+00:00",
+                "observed_at": "2026-11-28T14:45:03.905449+00:00",
+                "home": "Leeds United",
+                "away": "Coventry City",
+                "team": "Leeds United",
+                "home_handicap": -1.25,
+                "venue": "home",
+                "decimal_odds": 2.05,
+                "final_score": [
+                  3,
+                  0
+                ],
+                "settlement": "full_win",
+                "unit_stake_net_profit": 1.0499999999999998
               }
             ],
-            "positive_returns": 4,
-            "positive_return_rate": 0.4444444444444444,
-            "full_win_rate": 0.4444444444444444,
-            "unit_stake_roi": -0.030000000000000002
+            "positive_returns": 5,
+            "positive_return_rate": 0.5,
+            "full_win_rate": 0.5,
+            "unit_stake_roi": 0.078
           }
         ]
       },
@@ -6339,19 +6661,19 @@
         "away_profit": -2.0
       },
       "0.25": {
-        "matches": 5,
+        "matches": 6,
         "home": {
-          "half_win": 2,
+          "half_win": 3,
           "full_loss": 2,
           "full_win": 1
         },
         "away": {
-          "half_loss": 2,
+          "half_loss": 3,
           "full_win": 2,
           "full_loss": 1
         },
-        "home_profit": -0.2549999999999999,
-        "away_profit": 0.030000000000000027
+        "home_profit": 0.28500000000000014,
+        "away_profit": -0.47
       },
       "1.0": {
         "matches": 2,
@@ -6365,17 +6687,17 @@
         "away_profit": -2.0
       },
       "-1.25": {
-        "matches": 2,
+        "matches": 3,
         "home": {
-          "full_win": 1,
+          "full_win": 2,
           "full_loss": 1
         },
         "away": {
-          "full_loss": 1,
+          "full_loss": 2,
           "full_win": 1
         },
-        "home_profit": -0.16999999999999993,
-        "away_profit": 0.06000000000000005
+        "home_profit": 0.8799999999999999,
+        "away_profit": -0.94
       },
       "-0.5": {
         "matches": 5,
@@ -6402,17 +6724,17 @@
         "away_profit": -1.0
       },
       "-0.25": {
-        "matches": 7,
+        "matches": 8,
         "home": {
-          "full_loss": 2,
+          "full_loss": 3,
           "full_win": 5
         },
         "away": {
-          "full_win": 2,
+          "full_win": 3,
           "full_loss": 5
         },
-        "home_profit": 2.56,
-        "away_profit": -3.1900000000000004
+        "home_profit": 1.56,
+        "away_profit": -2.3000000000000007
       },
       "0.0": {
         "matches": 3,
@@ -6550,36 +6872,30 @@
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/bookmakers",
       "status": "ok",
-      "captured_at": "2026-11-28T17:15:00.708027Z",
+      "captured_at": "2026-11-29T03:53:35.665800Z",
       "content_sha256": "fc8e1504c438752e17d383cd25144da69e6631b05dc6bd6ba5350ca0c57bd394"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/health",
       "status": "ok",
-      "captured_at": "2026-11-28T17:15:01.203294Z",
-      "content_sha256": "7079c1abb9736e552326a1f20eaf9fffb24617f5103a6a8facfb1e2716e41f2b"
+      "captured_at": "2026-11-29T03:53:36.188594Z",
+      "content_sha256": "e54e3ca6d9aa4a612b40e886774778cca56311050b7919852ce6695b207f175e"
     },
     {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events?sport=football&league=lg_T9268DXK&status=scheduled&date=2026-11-28&limit=100",
-      "status": "ok",
-      "captured_at": "2026-11-28T17:15:01.719220Z",
-      "content_sha256": "12ed8fad544385a9b00b8b9637edb1f673b26569e9fd607cc8217bfb8eb9b0d4"
+      "name": "infersports-crown-ah-quotes",
+      "status": "not_requested",
+      "reason": "no confirmed EPL fixture in capture window"
     },
     {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_YT1M79BW/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "name": "hkjc-direct-ah",
+      "url": "https://info.cld.hkjc.com/graphql/base/",
       "status": "ok",
-      "captured_at": "2026-11-28T17:15:02.216960Z",
-      "content_sha256": "dead1d3615b75e0748db559bcf932d2a87b81c1696502bf0b6dece951726f934"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_YT1M79BW/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-11-28T17:15:02.711929Z",
-      "content_sha256": "32129f89f55ed786bd0cdc6af586ebbbbf2b055dfa550c7273b1b2b5f3f17052"
+      "captured_at": "2026-11-29T03:53:36.842940Z",
+      "response_at": "2026-11-29T03:53:36Z",
+      "content_sha256": "7d0ffe281fb76f0285a91073f1ae744ab603e66ab53ee42c79514abb231c9386",
+      "match_count": 117,
+      "epl_match_count": 6
     }
   ],
   "provider_faults": {
@@ -6589,24 +6905,30 @@
   "primary_provider_health": {
     "status": "ok",
     "feed_live": true,
-    "as_of": "2026-11-28T17:14:52Z",
+    "as_of": "2026-11-29T03:53:27Z",
     "as_of_stale": false,
-    "checked_at": "2026-11-28T17:15:01.203294Z"
+    "checked_at": "2026-11-29T03:53:36.188594Z"
   },
   "fallback_matches": [],
-  "quote_availability": "complete",
+  "quote_availability": "not_tested_no_due_matches",
   "window_coverage": {
     "scope": "fixtures_in_current_source_check",
-    "fixtures": 6,
+    "fixtures": 29,
     "windows": {
       "T-180m": {
-        "awaiting_window": 6
+        "recorded_research_only": 3,
+        "complete_joint_market": 3,
+        "awaiting_window": 26
       },
       "T-60m": {
-        "awaiting_window": 6
+        "recorded_research_only": 3,
+        "complete_joint_market": 3,
+        "awaiting_window": 26
       },
       "T-15m": {
-        "awaiting_window": 6
+        "recorded_research_only": 3,
+        "complete_joint_market": 3,
+        "awaiting_window": 26
       }
     }
   },

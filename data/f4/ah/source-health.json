@@ -1,135 +1,35 @@
 {
-  "checked_at": "2026-11-28T17:15:02.713443Z",
-  "markets": {
-    "espn:401878752": {
-      "home_handicap": 0.25,
-      "odds": [
-        2.08,
-        1.81
-      ],
-      "published_at": "2026-11-28T17:14:35Z",
-      "bookmaker": "crown",
-      "market": "90min_asian_handicap",
-      "captured_at": "2026-11-28T17:15:02.216960Z",
-      "snapshot_at": "2026-11-28T17:14:51Z",
-      "source": "infersports-crown",
-      "url": "https://api.infersports.dev/v1/events/evt_YT1M79BW/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "content_sha256": "dead1d3615b75e0748db559bcf932d2a87b81c1696502bf0b6dece951726f934",
-      "provider_event_id": "evt_YT1M79BW",
-      "provider_kickoff_at": "2026-11-28T17:30:00Z",
-      "market_status": "provider_reports_open",
-      "lines": [
-        {
-          "home_handicap": 0.0,
-          "odds": [
-            2.58,
-            1.53
-          ],
-          "published_at": "2026-11-28T17:13:14Z"
-        },
-        {
-          "home_handicap": 0.25,
-          "odds": [
-            2.08,
-            1.81
-          ],
-          "published_at": "2026-11-28T17:14:35Z"
-        },
-        {
-          "home_handicap": 0.5,
-          "odds": [
-            1.81,
-            2.08
-          ],
-          "published_at": "2026-11-28T17:14:35Z"
-        },
-        {
-          "home_handicap": 0.75,
-          "odds": [
-            1.62,
-            2.36
-          ],
-          "published_at": "2026-11-28T17:14:49Z"
-        }
-      ],
-      "opening_lines": [
-        {
-          "home_handicap": 0.5,
-          "odds": [
-            1.83,
-            2.05
-          ],
-          "published_at": "2026-11-10T04:03:38Z",
-          "captured_at": "2026-11-28T17:15:02.711929Z",
-          "provenance": "provider-reported opening; not independently certified"
-        }
-      ],
-      "line_selection": "closest_price_balance_not_provider_main",
-      "market_1x2": {
-        "bookmaker": "crown",
-        "market": "90min_1x2",
-        "odds": [
-          3.4,
-          3.75,
-          2.08
-        ],
-        "captured_at": "2026-11-28T17:15:02.216960Z",
-        "published_at": "2026-11-28T17:14:49Z",
-        "source": "infersports-crown",
-        "url": "https://api.infersports.dev/v1/events/evt_YT1M79BW/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-        "provider_event_id": "evt_YT1M79BW",
-        "snapshot_at": "2026-11-28T17:14:51Z",
-        "content_sha256": "dead1d3615b75e0748db559bcf932d2a87b81c1696502bf0b6dece951726f934",
-        "provider_kickoff_at": "2026-11-28T17:30:00Z"
-      },
-      "source_delay_seconds": 90,
-      "snapshot_age_seconds": 11.21696,
-      "freshness_evidence": "provider stale=false and fresh global feed health",
-      "provenance": "Third-party bookmaker attribution; unchanged prices not independently polled at bookmaker",
-      "bookmaker_priority": [
-        "crown",
-        "macau",
-        "hkjc",
-        "sbobet"
-      ],
-      "earlier_bookmaker_rejections": []
-    }
-  },
+  "checked_at": "2026-11-29T03:53:36.849437Z",
+  "markets": {},
   "sources": [
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/bookmakers",
       "status": "ok",
-      "captured_at": "2026-11-28T17:15:00.708027Z",
+      "captured_at": "2026-11-29T03:53:35.665800Z",
       "content_sha256": "fc8e1504c438752e17d383cd25144da69e6631b05dc6bd6ba5350ca0c57bd394"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/health",
       "status": "ok",
-      "captured_at": "2026-11-28T17:15:01.203294Z",
-      "content_sha256": "7079c1abb9736e552326a1f20eaf9fffb24617f5103a6a8facfb1e2716e41f2b"
+      "captured_at": "2026-11-29T03:53:36.188594Z",
+      "content_sha256": "e54e3ca6d9aa4a612b40e886774778cca56311050b7919852ce6695b207f175e"
     },
     {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events?sport=football&league=lg_T9268DXK&status=scheduled&date=2026-11-28&limit=100",
-      "status": "ok",
-      "captured_at": "2026-11-28T17:15:01.719220Z",
-      "content_sha256": "12ed8fad544385a9b00b8b9637edb1f673b26569e9fd607cc8217bfb8eb9b0d4"
+      "name": "infersports-crown-ah-quotes",
+      "status": "not_requested",
+      "reason": "no confirmed EPL fixture in capture window"
     },
     {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_YT1M79BW/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "name": "hkjc-direct-ah",
+      "url": "https://info.cld.hkjc.com/graphql/base/",
       "status": "ok",
-      "captured_at": "2026-11-28T17:15:02.216960Z",
-      "content_sha256": "dead1d3615b75e0748db559bcf932d2a87b81c1696502bf0b6dece951726f934"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_YT1M79BW/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-11-28T17:15:02.711929Z",
-      "content_sha256": "32129f89f55ed786bd0cdc6af586ebbbbf2b055dfa550c7273b1b2b5f3f17052"
+      "captured_at": "2026-11-29T03:53:36.842940Z",
+      "response_at": "2026-11-29T03:53:36Z",
+      "content_sha256": "7d0ffe281fb76f0285a91073f1ae744ab603e66ab53ee42c79514abb231c9386",
+      "match_count": 117,
+      "epl_match_count": 6
     }
   ],
   "problems": [],
@@ -140,11 +40,11 @@
   "primary_provider_health": {
     "status": "ok",
     "feed_live": true,
-    "as_of": "2026-11-28T17:14:52Z",
+    "as_of": "2026-11-29T03:53:27Z",
     "as_of_stale": false,
-    "checked_at": "2026-11-28T17:15:01.203294Z"
+    "checked_at": "2026-11-29T03:53:36.188594Z"
   },
   "fallback_matches": [],
   "unresolved_matches": [],
-  "quote_availability": "complete"
+  "quote_availability": "not_tested_no_due_matches"
 }

@@ -1,30 +1,57 @@
 {
   "day": "20261128",
   "events_seen": 3,
-  "pending_results": [
+  "pending_results": [],
+  "record_sha256": "2377c870970592b824bbf057c99121719c223e1a4f8d74520d54cec2b0cca876",
+  "results": [
     {
+      "away": "Coventry City",
+      "away_id": "coventry",
+      "away_provider_id": "388",
+      "home": "Leeds United",
+      "home_id": "leeds",
+      "home_provider_id": "357",
       "kickoff_at": "2026-11-28T15:00:00Z",
       "match_id": "espn:401879227",
-      "status": "scheduled"
+      "score": [
+        3,
+        0
+      ]
     },
     {
+      "away": "Brentford",
+      "away_id": "brentford",
+      "away_provider_id": "337",
+      "home": "Manchester United",
+      "home_id": "man-united",
+      "home_provider_id": "360",
       "kickoff_at": "2026-11-28T15:00:00Z",
       "match_id": "espn:401879226",
-      "status": "scheduled"
+      "score": [
+        0,
+        4
+      ]
     },
     {
+      "away": "Aston Villa",
+      "away_id": "aston-villa",
+      "away_provider_id": "362",
+      "home": "Ipswich Town",
+      "home_id": "ipswich",
+      "home_provider_id": "373",
       "kickoff_at": "2026-11-28T17:30:00Z",
       "match_id": "espn:401878752",
-      "status": "scheduled"
+      "score": [
+        2,
+        2
+      ]
     }
   ],
-  "record_sha256": "9897a11358c922826b42a8b040e3545e4955a559956b7913406e8c021e0af8be",
-  "results": [],
   "schema": "f4-strength-observed-v1",
   "season_year": 2026,
   "source": {
-    "captured_at": "2026-11-28T01:56:01.747601Z",
-    "content_sha256": "1759d69038f48c68e340794cf2e670b6e12573d9d43272f2d1d80709db3265e0",
+    "captured_at": "2026-11-29T03:53:37.092722Z",
+    "content_sha256": "4662b47b99d1fe1b6769ca453d5acdbe1928c0e973fe2b4e8bdb44014c091e2d",
     "name": "espn",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261128&limit=1000"
   }

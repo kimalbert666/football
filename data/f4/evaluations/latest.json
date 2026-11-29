@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "evaluated_at": "2026-11-29T03:53:32.046725Z",
+  "evaluated_at": "2026-11-29T03:53:39.188430Z",
   "mode": "shadow",
   "candidate_weight": 0,
   "automatic_promotion": false,
@@ -29,9 +29,9 @@
     "missing_baseline": 32,
     "missing_baseline_groups": 0,
     "redundant_snapshots": 0,
-    "pending": 6,
-    "settled": 95,
-    "paired": 95,
+    "pending": 0,
+    "settled": 101,
+    "paired": 101,
     "missing_candidate": 0,
     "excluded_rescheduled": 0,
     "excluded_cancelled": 0,
@@ -39,35 +39,35 @@
     "excluded_identity": 0,
     "excluded_future": 0,
     "distinct_match_count": 52,
-    "known_tracked_fixtures": 96,
+    "known_tracked_fixtures": 99,
     "closed_windows": 128,
     "covered_windows": 101,
     "missing_windows": 27,
     "late_discovered_windows": 18
   },
   "baseline": {
-    "n": 95,
-    "correct": 49,
-    "accuracy": 0.5157894736842106,
-    "rps": 0.21477362867430558,
-    "brier": 0.6079058147654596,
-    "log_loss": 1.0129685100708805
+    "n": 101,
+    "correct": 51,
+    "accuracy": 0.504950495049505,
+    "rps": 0.2125889539034605,
+    "brier": 0.6061188400418032,
+    "log_loss": 1.0106440227212423
   },
   "paired_baseline": {
-    "n": 95,
-    "correct": 49,
-    "accuracy": 0.5157894736842106,
-    "rps": 0.21477362867430558,
-    "brier": 0.6079058147654596,
-    "log_loss": 1.0129685100708805
+    "n": 101,
+    "correct": 51,
+    "accuracy": 0.504950495049505,
+    "rps": 0.2125889539034605,
+    "brier": 0.6061188400418032,
+    "log_loss": 1.0106440227212423
   },
   "candidate": {
-    "n": 95,
-    "correct": 49,
-    "accuracy": 0.5157894736842106,
-    "rps": 0.2534831973867978,
-    "brier": 0.6882308773852108,
-    "log_loss": 1.2141195614787386
+    "n": 101,
+    "correct": 53,
+    "accuracy": 0.5247524752475248,
+    "rps": 0.24677783344835644,
+    "brier": 0.6781098334255955,
+    "log_loss": 1.1932871346426197
   },
   "f2": {
     "n": 0,
@@ -79,9 +79,7 @@
     "correct": 0,
     "accuracy": null
   },
-  "pending_statuses": {
-    "unobserved": 6
-  },
+  "pending_statuses": {},
   "groups": [
     {
       "league": "england-premier",
@@ -94,9 +92,9 @@
         "missing_baseline": 0,
         "missing_baseline_groups": 0,
         "redundant_snapshots": 0,
-        "pending": 3,
-        "settled": 46,
-        "paired": 46,
+        "pending": 0,
+        "settled": 49,
+        "paired": 49,
         "missing_candidate": 0,
         "excluded_rescheduled": 0,
         "excluded_cancelled": 0,
@@ -105,28 +103,28 @@
         "excluded_future": 0
       },
       "baseline": {
-        "n": 46,
-        "correct": 23,
-        "accuracy": 0.5,
-        "rps": 0.21594124003356222,
-        "brier": 0.6137739877194266,
-        "log_loss": 1.021390356339611
+        "n": 49,
+        "correct": 24,
+        "accuracy": 0.4897959183673469,
+        "rps": 0.21352716360047047,
+        "brier": 0.611347469781176,
+        "log_loss": 1.018157994837599
       },
       "paired_baseline": {
-        "n": 46,
-        "correct": 23,
-        "accuracy": 0.5,
-        "rps": 0.21594124003356222,
-        "brier": 0.6137739877194266,
-        "log_loss": 1.021390356339611
+        "n": 49,
+        "correct": 24,
+        "accuracy": 0.4897959183673469,
+        "rps": 0.21352716360047047,
+        "brier": 0.611347469781176,
+        "log_loss": 1.018157994837599
       },
       "candidate": {
-        "n": 46,
-        "correct": 23,
-        "accuracy": 0.5,
-        "rps": 0.25839318648492,
-        "brier": 0.7011959486080823,
-        "log_loss": 1.235652880947443
+        "n": 49,
+        "correct": 25,
+        "accuracy": 0.5102040816326531,
+        "rps": 0.25118194472602906,
+        "brier": 0.6899712969013643,
+        "log_loss": 1.212864360261114
       },
       "f2": {
         "n": 0,
@@ -138,9 +136,7 @@
         "correct": 0,
         "accuracy": null
       },
-      "pending_statuses": {
-        "unobserved": 3
-      }
+      "pending_statuses": {}
     },
     {
       "league": "england-premier",
@@ -153,9 +149,9 @@
         "missing_baseline": 32,
         "missing_baseline_groups": 0,
         "redundant_snapshots": 0,
-        "pending": 3,
-        "settled": 49,
-        "paired": 49,
+        "pending": 0,
+        "settled": 52,
+        "paired": 52,
         "missing_candidate": 0,
         "excluded_rescheduled": 0,
         "excluded_cancelled": 0,
@@ -164,28 +160,28 @@
         "excluded_future": 0
       },
       "baseline": {
-        "n": 49,
-        "correct": 26,
-        "accuracy": 0.5306122448979592,
-        "rps": 0.2136775037247993,
-        "brier": 0.6023969177066333,
-        "log_loss": 1.005062287043093
+        "n": 52,
+        "correct": 27,
+        "accuracy": 0.5192307692307693,
+        "rps": 0.21170487168897026,
+        "brier": 0.6011918620181633,
+        "log_loss": 1.003563548996214
       },
       "paired_baseline": {
-        "n": 49,
-        "correct": 26,
-        "accuracy": 0.5306122448979592,
-        "rps": 0.2136775037247993,
-        "brier": 0.6023969177066333,
-        "log_loss": 1.005062287043093
+        "n": 52,
+        "correct": 27,
+        "accuracy": 0.5192307692307693,
+        "rps": 0.21170487168897026,
+        "brier": 0.6011918620181633,
+        "log_loss": 1.003563548996214
       },
       "candidate": {
-        "n": 49,
-        "correct": 26,
-        "accuracy": 0.5306122448979592,
-        "rps": 0.24887381986611173,
-        "brier": 0.676059586033128,
-        "log_loss": 1.1939046085081175
+        "n": 52,
+        "correct": 28,
+        "accuracy": 0.5384615384615384,
+        "rps": 0.2426278055136265,
+        "brier": 0.6669326851503526,
+        "log_loss": 1.1748393643482686
       },
       "f2": {
         "n": 0,
@@ -197,9 +193,7 @@
         "correct": 0,
         "accuracy": null
       },
-      "pending_statuses": {
-        "unobserved": 3
-      }
+      "pending_statuses": {}
     }
   ],
   "training_evidence": [
@@ -207,7 +201,7 @@
   ],
   "coverage": {
     "scope": "locally discovered target fixtures only; source completeness is not established",
-    "known_tracked_fixtures": 96,
+    "known_tracked_fixtures": 99,
     "unresolved_fixtures": 0,
     "closed_windows": 128,
     "covered_windows": 101,

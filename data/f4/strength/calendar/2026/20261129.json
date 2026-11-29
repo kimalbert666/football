@@ -1,0 +1,46 @@
+{
+  "day": "20261129",
+  "events_seen": 6,
+  "pending_results": [
+    {
+      "kickoff_at": "2026-11-29T12:00:00Z",
+      "match_id": "espn:401879229",
+      "status": "scheduled"
+    },
+    {
+      "kickoff_at": "2026-11-29T14:05:00Z",
+      "match_id": "espn:401879231",
+      "status": "scheduled"
+    },
+    {
+      "kickoff_at": "2026-11-29T14:05:00Z",
+      "match_id": "espn:401879230",
+      "status": "scheduled"
+    },
+    {
+      "kickoff_at": "2026-11-29T14:05:00Z",
+      "match_id": "espn:401879228",
+      "status": "scheduled"
+    },
+    {
+      "kickoff_at": "2026-11-29T14:05:00Z",
+      "match_id": "espn:401879224",
+      "status": "scheduled"
+    },
+    {
+      "kickoff_at": "2026-11-29T16:30:00Z",
+      "match_id": "espn:401878753",
+      "status": "scheduled"
+    }
+  ],
+  "record_sha256": "3acff0faec030cf9e121298c58bb70d255663cd9eccceca2ff6f900d7bfdd1c8",
+  "results": [],
+  "schema": "f4-strength-observed-v1",
+  "season_year": 2026,
+  "source": {
+    "captured_at": "2026-11-29T03:53:37.140183Z",
+    "content_sha256": "e7c8b64a5ad3172cb952c96aa1fb017ae43e235c4d810e54d656b6d8c6fe43eb",
+    "name": "espn",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129&limit=1000"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "checked_at": "2026-11-28T01:56:04.765977Z",
-  "due_fixtures": 17,
+  "checked_at": "2026-11-29T03:53:39.160864Z",
+  "due_fixtures": 20,
   "new_records": 0,
   "saved_matches": [],
   "stored_first_observations": 60,
@@ -73,6 +73,18 @@
     {
       "match_id": "espn:401879214",
       "reason": "missing Asian handicap quote"
+    },
+    {
+      "match_id": "espn:401878748",
+      "reason": "missing Asian handicap quote"
+    },
+    {
+      "match_id": "espn:401879212",
+      "reason": "missing Asian handicap quote"
+    },
+    {
+      "match_id": "espn:401879209",
+      "reason": "missing Asian handicap quote"
     }
   ],
   "provider_faults": {},
@@ -93,7 +105,10 @@
     "espn:401879215: HKJC AH unavailable (unique EPL identity not published or not matched)",
     "espn:401879216: HKJC AH unavailable (unique EPL identity not published or not matched)",
     "espn:401878747: HKJC AH unavailable (unique EPL identity not published or not matched)",
-    "espn:401879214: HKJC AH unavailable (unique EPL identity not published or not matched)"
+    "espn:401879214: HKJC AH unavailable (unique EPL identity not published or not matched)",
+    "espn:401878748: HKJC AH unavailable (unique EPL identity not published or not matched)",
+    "espn:401879212: HKJC AH unavailable (unique EPL identity not published or not matched)",
+    "espn:401879209: HKJC AH unavailable (unique EPL identity not published or not matched)"
   ],
   "source_policy": "independent_bulk_scout_no_formal_primary_quota",
   "opening_certified": false
