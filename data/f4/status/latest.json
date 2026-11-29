@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-11-29T08:41:39.327412Z",
+  "checked_at": "2026-11-29T09:11:42.434611Z",
   "command": "capture",
   "mode": "shadow",
-  "new_predictions": 1,
-  "new_valid_predictions": 1,
+  "new_predictions": 0,
+  "new_valid_predictions": 0,
   "new_outcomes": 0,
-  "due_fixtures": 1,
+  "due_fixtures": 0,
   "tracked_fixtures_seen": 6,
   "skipped": [],
   "legacy_deferred": null,
@@ -262,63 +262,24 @@
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
-        "captured_at": "2026-11-29T08:41:24.086031Z",
-        "content_sha256": "53cdf2612a35ee9cea69012314824dd36a3368b0f351ae88c252994ad98ec730"
+        "captured_at": "2026-11-29T09:11:42.299229Z",
+        "content_sha256": "ed52b0f2e874ca7b34e339c71e4898157aecfda158ef30b89a0942860bfb3e4e"
       },
       {
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130",
-        "captured_at": "2026-11-29T08:41:24.113593Z",
+        "captured_at": "2026-11-29T09:11:42.346944Z",
         "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
-      },
-      {
-        "name": "titan007-crown",
-        "url": "https://1x2.titan007.com/Company.js",
-        "status": "ok",
-        "captured_at": "2026-11-29T08:41:30.538042Z",
-        "content_sha256": "8ffeb7953dcf04220e3728ab3ec6f98d3ef3287d9cce9b54076b6e01962f1ed2"
-      },
-      {
-        "name": "titan007-crown",
-        "url": "https://1x2.titan007.com/index_vip.aspx",
-        "status": "ok",
-        "captured_at": "2026-11-29T08:41:34.111358Z",
-        "content_sha256": "4d0a5fdf92b2b7e4e2222e4a0d1473241f4b003b7122148637be53393a5218ad"
-      },
-      {
-        "name": "titan007-crown",
-        "url": "https://1x2.titan007.com/TomorrowOdds.aspx",
-        "status": "ok",
-        "captured_at": "2026-11-29T08:41:36.608041Z",
-        "content_sha256": "c3ee56ccd62240194b921ed5e2dad84dc9808ab016a3350a799e6e3e22161c20"
-      },
-      {
-        "name": "titan007-crown",
-        "url": "https://1x2d.titan007.com/3003962.js",
-        "status": "ok",
-        "captured_at": "2026-11-29T08:41:37.787605Z",
-        "content_sha256": "d8bc39bd3bfffb7cb4f98fc7648b8b416c640233155347dd7e060207f16a5d93"
       }
     ]
   },
-  "f2_problems": [
-    "f2 row 0 rejected: an explicit kickoff/decision time is required",
-    "f2 row 1 rejected: an explicit kickoff/decision time is required",
-    "f2 row 2 rejected: an explicit kickoff/decision time is required",
-    "f2 row 3 rejected: an explicit kickoff/decision time is required",
-    "f2 row 4 rejected: an explicit kickoff/decision time is required",
-    "f2 row 5 rejected: unknown or ambiguous source teams",
-    "f2 row 6 rejected: an explicit kickoff/decision time is required",
-    "f2 row 7 rejected: an explicit kickoff/decision time is required",
-    "f2 row 8 rejected: an explicit kickoff/decision time is required",
-    "f2 row 9 rejected: an explicit kickoff/decision time is required"
-  ],
+  "f2_problems": [],
   "automatic_promotion": false,
   "automatic_wagering": false,
   "asian_handicap": {
-    "new_valid": 1,
-    "new_attempts": 1,
+    "new_valid": 0,
+    "new_attempts": 0,
     "distinct_matches": 54,
     "paired_matches": 53,
     "problems": [],
