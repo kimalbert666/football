@@ -1,127 +1,34 @@
 {
-  "captured_at": "2026-11-29T21:53:44.313157Z",
+  "captured_at": "2026-11-30T00:04:09.659858Z",
   "sources": [
     {
       "name": "espn-calendar",
       "status": "ok",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
-      "captured_at": "2026-11-29T21:53:44.223692Z",
-      "content_sha256": "cf5f49d920ae6c040b767982ff0abe15b7d9fa148a7429501814b88fe2c330d4"
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130",
+      "captured_at": "2026-11-30T00:04:09.469887Z",
+      "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
     },
     {
       "name": "espn-calendar",
       "status": "ok",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130",
-      "captured_at": "2026-11-29T21:53:44.313071Z",
-      "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201",
+      "captured_at": "2026-11-30T00:04:09.659449Z",
+      "content_sha256": "5c5dc8834e02de4e8fddd1a4392b5f6ef50901d4895aa6bf2cc88e1d35abfa04"
     }
   ],
   "fixtures": [
     {
-      "match_id": "espn:401879229",
-      "source_event_id": "401879229",
+      "match_id": "espn:401879221",
+      "source_event_id": "401879221",
       "provider": "espn",
       "league": "england-premier",
-      "home_id": "everton",
-      "away_id": "liverpool",
-      "home": "Everton",
-      "away": "Liverpool",
-      "kickoff_at": "2026-11-29T12:00:00Z",
-      "status": "completed",
-      "score": [
-        1,
-        1
-      ],
-      "market": null,
-      "problems": []
-    },
-    {
-      "match_id": "espn:401879224",
-      "source_event_id": "401879224",
-      "provider": "espn",
-      "league": "england-premier",
-      "home_id": "sunderland",
-      "away_id": "tottenham",
-      "home": "Sunderland",
-      "away": "Tottenham Hotspur",
-      "kickoff_at": "2026-11-29T14:05:00Z",
-      "status": "completed",
-      "score": [
-        0,
-        2
-      ],
-      "market": null,
-      "problems": []
-    },
-    {
-      "match_id": "espn:401879228",
-      "source_event_id": "401879228",
-      "provider": "espn",
-      "league": "england-premier",
-      "home_id": "fulham",
-      "away_id": "bournemouth",
-      "home": "Fulham",
-      "away": "AFC Bournemouth",
-      "kickoff_at": "2026-11-29T14:05:00Z",
-      "status": "completed",
-      "score": [
-        1,
-        2
-      ],
-      "market": null,
-      "problems": []
-    },
-    {
-      "match_id": "espn:401879230",
-      "source_event_id": "401879230",
-      "provider": "espn",
-      "league": "england-premier",
-      "home_id": "crystal-palace",
-      "away_id": "hull-city",
-      "home": "Crystal Palace",
-      "away": "Hull City",
-      "kickoff_at": "2026-11-29T14:05:00Z",
-      "status": "completed",
-      "score": [
-        2,
-        3
-      ],
-      "market": null,
-      "problems": []
-    },
-    {
-      "match_id": "espn:401879231",
-      "source_event_id": "401879231",
-      "provider": "espn",
-      "league": "england-premier",
-      "home_id": "brighton",
-      "away_id": "newcastle",
-      "home": "Brighton & Hove Albion",
-      "away": "Newcastle United",
-      "kickoff_at": "2026-11-29T14:05:00Z",
-      "status": "completed",
-      "score": [
-        0,
-        1
-      ],
-      "market": null,
-      "problems": []
-    },
-    {
-      "match_id": "espn:401878753",
-      "source_event_id": "401878753",
-      "provider": "espn",
-      "league": "england-premier",
-      "home_id": "arsenal",
-      "away_id": "man-city",
-      "home": "Arsenal",
-      "away": "Manchester City",
-      "kickoff_at": "2026-11-29T16:30:00Z",
-      "status": "completed",
-      "score": [
-        2,
-        2
-      ],
+      "home_id": "coventry",
+      "away_id": "ipswich",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "kickoff_at": "2026-12-01T20:00:00Z",
+      "status": "scheduled",
+      "score": null,
       "market": null,
       "problems": []
     }
@@ -130,8 +37,8 @@
     "complete": true,
     "scope": {
       "league": "england-premier",
-      "from": "2026-11-29",
-      "through": "2026-11-30",
+      "from": "2026-11-30",
+      "through": "2026-12-01",
       "provider": "espn",
       "pending_lookup_limit": 20
     },
