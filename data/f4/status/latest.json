@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-11-30T00:04:18.204312Z",
-  "command": "daily",
+  "checked_at": "2026-11-30T03:38:15.640971Z",
+  "command": "capture",
   "mode": "shadow",
   "new_predictions": 0,
   "new_valid_predictions": 0,
-  "new_outcomes": 6,
+  "new_outcomes": 0,
   "due_fixtures": 0,
-  "tracked_fixtures_seen": 26,
+  "tracked_fixtures_seen": 1,
   "skipped": [],
   "legacy_deferred": null,
   "enrichment": {
@@ -247,8 +247,8 @@
       "complete": true,
       "scope": {
         "league": "england-premier",
-        "from": "2026-11-29",
-        "through": "2026-12-07",
+        "from": "2026-11-30",
+        "through": "2026-12-01",
         "provider": "espn",
         "pending_lookup_limit": 20
       },
@@ -259,65 +259,16 @@
       {
         "name": "espn-calendar",
         "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
-        "captured_at": "2026-11-30T00:04:11.923899Z",
-        "content_sha256": "e78b5a1c5e23e1abfce41efa9fbd0ae173332273d32e6d38bd6da892613c9ff9"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130",
-        "captured_at": "2026-11-30T00:04:12.093395Z",
+        "captured_at": "2026-11-30T03:38:15.459178Z",
         "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
       },
       {
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201",
-        "captured_at": "2026-11-30T00:04:12.536400Z",
+        "captured_at": "2026-11-30T03:38:15.528981Z",
         "content_sha256": "5c5dc8834e02de4e8fddd1a4392b5f6ef50901d4895aa6bf2cc88e1d35abfa04"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
-        "captured_at": "2026-11-30T00:04:12.712355Z",
-        "content_sha256": "b78055376c91a0c4fa320d340893c588e79c14f19e8a0e803aa0b1b1554d5e7d"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203",
-        "captured_at": "2026-11-30T00:04:12.858994Z",
-        "content_sha256": "c0eb912979b5787ec2ef10159578eff8c039bd8a3016524b16c16fd3fc1ddba4"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261204",
-        "captured_at": "2026-11-30T00:04:12.989273Z",
-        "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
-        "captured_at": "2026-11-30T00:04:13.212996Z",
-        "content_sha256": "cfe18391ffda12b45b98cc2a9ee6fced980436d827ed455f876469192a69da5d"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
-        "captured_at": "2026-11-30T00:04:13.407318Z",
-        "content_sha256": "ddcc76e3cac9bbe0f3557bd3fdadc84eee52a5321867669754bca67ca59750dd"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261207",
-        "captured_at": "2026-11-30T00:04:13.516950Z",
-        "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
       }
     ]
   },
