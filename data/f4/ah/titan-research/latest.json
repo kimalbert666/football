@@ -1,14 +1,14 @@
 {
   "schema_version": "f4-ah-titan-opening-v1",
   "status": "insufficient_data",
-  "created_at": "2026-11-29T07:53:21.794883+00:00",
+  "created_at": "2026-11-30T08:54:21.132963+00:00",
   "weight": 0,
   "auto_promote": false,
-  "input_rows": 15,
-  "accepted_matches": 15,
+  "input_rows": 20,
+  "accepted_matches": 20,
   "rejected_rows": [],
   "duplicate_snapshots_removed": 0,
-  "data_sha256": "4e3d2c850291772893ef793c7e033f24d04b89df8ca2e4bb36a6ad07a25e436a",
+  "data_sha256": "a6d2316bd7bffac457a833a6be6cf39d8adc1b6fb79367886dfd8874300f897f",
   "minimum_samples": {
     "train": 120,
     "validation": 40,
@@ -44,16 +44,21 @@
       "kickoff_to": "2026-11-22T16:30:00Z"
     },
     "test": {
-      "count": 5,
+      "count": 10,
       "match_ids": [
         "espn:401879237",
         "espn:401879225",
         "espn:401879226",
         "espn:401879227",
-        "espn:401878752"
+        "espn:401878752",
+        "espn:401879229",
+        "espn:401879224",
+        "espn:401879228",
+        "espn:401879231",
+        "espn:401878753"
       ],
       "kickoff_from": "2026-11-23T20:00:00Z",
-      "kickoff_to": "2026-11-28T17:30:00Z"
+      "kickoff_to": "2026-11-29T16:30:00Z"
     }
   },
   "candidates": {
@@ -64,7 +69,7 @@
       "counts": {
         "train": 1,
         "validation": 9,
-        "test": 5
+        "test": 10
       },
       "feature_names": [
         "home_handicap",
@@ -99,7 +104,7 @@
       "counts": {
         "train": 1,
         "validation": 9,
-        "test": 5
+        "test": 10
       },
       "feature_names": [
         "home_handicap",
@@ -166,9 +171,9 @@
     "target_contract": "the original T15 quote and settlement from the paired row",
     "opening_movement_conversion": false
   },
-  "evaluated_at": "2026-11-29T07:53:21.794883Z",
+  "evaluated_at": "2026-11-30T08:54:21.132963Z",
   "research_month": "2026-11",
-  "dataset_path": "data/f4/ah/titan-research/datasets/86d7151fc962f80783b47b4251a55c0d53517b2c69f9cf506467b350eaf17d86.json",
-  "dataset_sha256": "86d7151fc962f80783b47b4251a55c0d53517b2c69f9cf506467b350eaf17d86",
+  "dataset_path": "data/f4/ah/titan-research/datasets/14b58b217ea4a810e8e96252072b83585d39c825585ba30d13e583ff9e28483d.json",
+  "dataset_sha256": "14b58b217ea4a810e8e96252072b83585d39c825585ba30d13e583ff9e28483d",
   "automatic_promotion": false
 }
