@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-11-29T21:53:21.380357+00:00",
+  "checked_at": "2026-11-30T03:37:49.842374+00:00",
   "repository": "kimalbert666/football",
-  "run_id": "46314634682",
+  "run_id": "46348236452",
   "trigger_event": "schedule",
   "workers": [
     {
       "workflow": "f4-shadow.yml",
       "checkpoint_path": "data/f4/status/watch-latest.json",
-      "checkpoint_at": "2026-11-29T17:44:25.874497+00:00",
-      "age_seconds": 14935.50586,
+      "checkpoint_at": "2026-11-30T00:04:19.929313+00:00",
+      "age_seconds": 12809.913061,
       "action": "dispatch_requested",
       "completion_verified": false
     },
@@ -16,7 +16,7 @@
       "workflow": "f4-titan-history.yml",
       "checkpoint_path": "data/f4/titan-history/status.json",
       "checkpoint_at": "2026-11-29T07:53:20.279532+00:00",
-      "age_seconds": 50401.100825,
+      "age_seconds": 71069.562842,
       "action": "skip_fresh"
     }
   ],
