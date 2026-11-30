@@ -1,45 +1,99 @@
 {
   "day": "20261129",
   "events_seen": 6,
-  "pending_results": [
+  "pending_results": [],
+  "record_sha256": "b5f416cbeff44036e10a780b112a9ca511523a4af8555256cfeaf7e7192d4b6d",
+  "results": [
     {
+      "away": "Liverpool",
+      "away_id": "liverpool",
+      "away_provider_id": "364",
+      "home": "Everton",
+      "home_id": "everton",
+      "home_provider_id": "368",
       "kickoff_at": "2026-11-29T12:00:00Z",
       "match_id": "espn:401879229",
-      "status": "scheduled"
+      "score": [
+        1,
+        1
+      ]
     },
     {
+      "away": "Newcastle United",
+      "away_id": "newcastle",
+      "away_provider_id": "361",
+      "home": "Brighton & Hove Albion",
+      "home_id": "brighton",
+      "home_provider_id": "331",
       "kickoff_at": "2026-11-29T14:05:00Z",
       "match_id": "espn:401879231",
-      "status": "scheduled"
+      "score": [
+        0,
+        1
+      ]
     },
     {
+      "away": "Hull City",
+      "away_id": "hull-city",
+      "away_provider_id": "306",
+      "home": "Crystal Palace",
+      "home_id": "crystal-palace",
+      "home_provider_id": "384",
       "kickoff_at": "2026-11-29T14:05:00Z",
       "match_id": "espn:401879230",
-      "status": "scheduled"
+      "score": [
+        2,
+        3
+      ]
     },
     {
+      "away": "AFC Bournemouth",
+      "away_id": "bournemouth",
+      "away_provider_id": "349",
+      "home": "Fulham",
+      "home_id": "fulham",
+      "home_provider_id": "370",
       "kickoff_at": "2026-11-29T14:05:00Z",
       "match_id": "espn:401879228",
-      "status": "scheduled"
+      "score": [
+        1,
+        2
+      ]
     },
     {
+      "away": "Tottenham Hotspur",
+      "away_id": "tottenham",
+      "away_provider_id": "367",
+      "home": "Sunderland",
+      "home_id": "sunderland",
+      "home_provider_id": "366",
       "kickoff_at": "2026-11-29T14:05:00Z",
       "match_id": "espn:401879224",
-      "status": "scheduled"
+      "score": [
+        0,
+        2
+      ]
     },
     {
+      "away": "Manchester City",
+      "away_id": "man-city",
+      "away_provider_id": "382",
+      "home": "Arsenal",
+      "home_id": "arsenal",
+      "home_provider_id": "359",
       "kickoff_at": "2026-11-29T16:30:00Z",
       "match_id": "espn:401878753",
-      "status": "scheduled"
+      "score": [
+        2,
+        2
+      ]
     }
   ],
-  "record_sha256": "3acff0faec030cf9e121298c58bb70d255663cd9eccceca2ff6f900d7bfdd1c8",
-  "results": [],
   "schema": "f4-strength-observed-v1",
   "season_year": 2026,
   "source": {
-    "captured_at": "2026-11-29T03:53:37.140183Z",
-    "content_sha256": "e7c8b64a5ad3172cb952c96aa1fb017ae43e235c4d810e54d656b6d8c6fe43eb",
+    "captured_at": "2026-11-30T00:04:15.961102Z",
+    "content_sha256": "9c35636b610f3400f59a0203a78bbac5da7f3c12c7173d299d8511aeb176061b",
     "name": "espn",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129&limit=1000"
   }

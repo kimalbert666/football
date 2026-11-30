@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "evaluated_at": "2026-11-30T00:04:09.788999Z",
+  "evaluated_at": "2026-11-30T00:04:18.204312Z",
   "mode": "shadow",
   "candidate_weight": 0,
   "automatic_promotion": false,
@@ -29,9 +29,9 @@
     "missing_baseline": 37,
     "missing_baseline_groups": 0,
     "redundant_snapshots": 0,
-    "pending": 12,
-    "settled": 101,
-    "paired": 101,
+    "pending": 0,
+    "settled": 113,
+    "paired": 113,
     "missing_candidate": 0,
     "excluded_rescheduled": 0,
     "excluded_cancelled": 0,
@@ -46,28 +46,28 @@
     "late_discovered_windows": 18
   },
   "baseline": {
-    "n": 101,
-    "correct": 51,
-    "accuracy": 0.504950495049505,
-    "rps": 0.2125889539034605,
-    "brier": 0.6061188400418032,
-    "log_loss": 1.0106440227212423
+    "n": 113,
+    "correct": 55,
+    "accuracy": 0.48672566371681414,
+    "rps": 0.21947890996622263,
+    "brier": 0.6253834966138523,
+    "log_loss": 1.0381711294067302
   },
   "paired_baseline": {
-    "n": 101,
-    "correct": 51,
-    "accuracy": 0.504950495049505,
-    "rps": 0.2125889539034605,
-    "brier": 0.6061188400418032,
-    "log_loss": 1.0106440227212423
+    "n": 113,
+    "correct": 55,
+    "accuracy": 0.48672566371681414,
+    "rps": 0.21947890996622263,
+    "brier": 0.6253834966138523,
+    "log_loss": 1.0381711294067302
   },
   "candidate": {
-    "n": 101,
-    "correct": 53,
-    "accuracy": 0.5247524752475248,
-    "rps": 0.24677783344835644,
-    "brier": 0.6781098334255955,
-    "log_loss": 1.1932871346426197
+    "n": 113,
+    "correct": 57,
+    "accuracy": 0.504424778761062,
+    "rps": 0.24511180558810292,
+    "brier": 0.6782009210880601,
+    "log_loss": 1.1849219360958025
   },
   "f2": {
     "n": 0,
@@ -79,9 +79,7 @@
     "correct": 0,
     "accuracy": null
   },
-  "pending_statuses": {
-    "unobserved": 12
-  },
+  "pending_statuses": {},
   "groups": [
     {
       "league": "england-premier",
@@ -94,9 +92,9 @@
         "missing_baseline": 0,
         "missing_baseline_groups": 0,
         "redundant_snapshots": 0,
-        "pending": 6,
-        "settled": 49,
-        "paired": 49,
+        "pending": 0,
+        "settled": 55,
+        "paired": 55,
         "missing_candidate": 0,
         "excluded_rescheduled": 0,
         "excluded_cancelled": 0,
@@ -105,28 +103,28 @@
         "excluded_future": 0
       },
       "baseline": {
-        "n": 49,
-        "correct": 24,
-        "accuracy": 0.4897959183673469,
-        "rps": 0.21352716360047047,
-        "brier": 0.611347469781176,
-        "log_loss": 1.018157994837599
+        "n": 55,
+        "correct": 26,
+        "accuracy": 0.4727272727272727,
+        "rps": 0.22062884965775326,
+        "brier": 0.6308660496149725,
+        "log_loss": 1.0461053915662513
       },
       "paired_baseline": {
-        "n": 49,
-        "correct": 24,
-        "accuracy": 0.4897959183673469,
-        "rps": 0.21352716360047047,
-        "brier": 0.611347469781176,
-        "log_loss": 1.018157994837599
+        "n": 55,
+        "correct": 26,
+        "accuracy": 0.4727272727272727,
+        "rps": 0.22062884965775326,
+        "brier": 0.6308660496149725,
+        "log_loss": 1.0461053915662513
       },
       "candidate": {
-        "n": 49,
-        "correct": 25,
-        "accuracy": 0.5102040816326531,
-        "rps": 0.25118194472602906,
-        "brier": 0.6899712969013643,
-        "log_loss": 1.212864360261114
+        "n": 55,
+        "correct": 27,
+        "accuracy": 0.4909090909090909,
+        "rps": 0.2489900312392952,
+        "brier": 0.6887708909390848,
+        "log_loss": 1.2021353225955478
       },
       "f2": {
         "n": 0,
@@ -138,9 +136,7 @@
         "correct": 0,
         "accuracy": null
       },
-      "pending_statuses": {
-        "unobserved": 6
-      }
+      "pending_statuses": {}
     },
     {
       "league": "england-premier",
@@ -153,9 +149,9 @@
         "missing_baseline": 37,
         "missing_baseline_groups": 0,
         "redundant_snapshots": 0,
-        "pending": 6,
-        "settled": 52,
-        "paired": 52,
+        "pending": 0,
+        "settled": 58,
+        "paired": 58,
         "missing_candidate": 0,
         "excluded_rescheduled": 0,
         "excluded_cancelled": 0,
@@ -164,28 +160,28 @@
         "excluded_future": 0
       },
       "baseline": {
-        "n": 52,
-        "correct": 27,
-        "accuracy": 0.5192307692307693,
-        "rps": 0.21170487168897026,
-        "brier": 0.6011918620181633,
-        "log_loss": 1.003563548996214
+        "n": 58,
+        "correct": 29,
+        "accuracy": 0.5,
+        "rps": 0.21838844991390918,
+        "brier": 0.6201845239403763,
+        "log_loss": 1.0306472601175296
       },
       "paired_baseline": {
-        "n": 52,
-        "correct": 27,
-        "accuracy": 0.5192307692307693,
-        "rps": 0.21170487168897026,
-        "brier": 0.6011918620181633,
-        "log_loss": 1.003563548996214
+        "n": 58,
+        "correct": 29,
+        "accuracy": 0.5,
+        "rps": 0.21838844991390918,
+        "brier": 0.6201845239403763,
+        "log_loss": 1.0306472601175296
       },
       "candidate": {
-        "n": 52,
-        "correct": 28,
-        "accuracy": 0.5384615384615384,
-        "rps": 0.2426278055136265,
-        "brier": 0.6669326851503526,
-        "log_loss": 1.1748393643482686
+        "n": 58,
+        "correct": 30,
+        "accuracy": 0.5172413793103449,
+        "rps": 0.24143417781542056,
+        "brier": 0.6681776738155372,
+        "log_loss": 1.1685988971736294
       },
       "f2": {
         "n": 0,
@@ -197,9 +193,7 @@
         "correct": 0,
         "accuracy": null
       },
-      "pending_statuses": {
-        "unobserved": 6
-      }
+      "pending_statuses": {}
     }
   ],
   "training_evidence": [
