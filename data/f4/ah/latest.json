@@ -1,5 +1,5 @@
 {
-  "evaluated_at": "2026-11-30T03:38:15.624722Z",
+  "evaluated_at": "2026-11-30T04:30:23.510455Z",
   "new_valid": 0,
   "new_attempts": 0,
   "valid_observations": 172,
@@ -7584,15 +7584,15 @@
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/bookmakers",
       "status": "ok",
-      "captured_at": "2026-11-30T00:04:14.447058Z",
+      "captured_at": "2026-11-30T04:30:22.524652Z",
       "content_sha256": "fc8e1504c438752e17d383cd25144da69e6631b05dc6bd6ba5350ca0c57bd394"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/health",
       "status": "ok",
-      "captured_at": "2026-11-30T00:04:15.070604Z",
-      "content_sha256": "a29ad4b15bbce78ec21a5d0eb672d74f32d46d87aa6b4a9109e7796e3bb4bcc6"
+      "captured_at": "2026-11-30T04:30:23.018723Z",
+      "content_sha256": "b8da98348642d0dd353c53b0b6ecb198744c02dc0a0d9328c7f42c1e83a3f95c"
     },
     {
       "name": "infersports-crown-ah-quotes",
@@ -7603,11 +7603,11 @@
       "name": "hkjc-direct-ah",
       "url": "https://info.cld.hkjc.com/graphql/base/",
       "status": "ok",
-      "captured_at": "2026-11-30T00:04:15.580322Z",
-      "response_at": "2026-11-30T00:04:15Z",
-      "content_sha256": "988f3e26c2c1694c1c745ab7ccb2eda930d4b773bc6625e7e4237eeb7d086721",
-      "match_count": 16,
-      "epl_match_count": 0
+      "captured_at": "2026-11-30T04:30:23.435585Z",
+      "response_at": "2026-11-30T04:30:23Z",
+      "content_sha256": "6fed717bae75704f10ad107ac7a9034d28e20af6055deececdb172482a5255d5",
+      "match_count": 42,
+      "epl_match_count": 1
     }
   ],
   "provider_faults": {
@@ -7617,24 +7617,30 @@
   "primary_provider_health": {
     "status": "ok",
     "feed_live": true,
-    "as_of": "2026-11-30T00:04:06Z",
+    "as_of": "2026-11-30T04:30:14Z",
     "as_of_stale": false,
-    "checked_at": "2026-11-30T00:04:15.070604Z"
+    "checked_at": "2026-11-30T04:30:23.018723Z"
   },
   "fallback_matches": [],
   "quote_availability": "not_tested_no_due_matches",
   "window_coverage": {
     "scope": "fixtures_in_current_source_check",
-    "fixtures": 1,
+    "fixtures": 26,
     "windows": {
       "T-180m": {
-        "awaiting_window": 1
+        "recorded_research_only": 6,
+        "complete_joint_market": 6,
+        "awaiting_window": 20
       },
       "T-60m": {
-        "awaiting_window": 1
+        "recorded_research_only": 6,
+        "complete_joint_market": 6,
+        "awaiting_window": 20
       },
       "T-15m": {
-        "awaiting_window": 1
+        "recorded_research_only": 6,
+        "complete_joint_market": 6,
+        "awaiting_window": 20
       }
     }
   },
