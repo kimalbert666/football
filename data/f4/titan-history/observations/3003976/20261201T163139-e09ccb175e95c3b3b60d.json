@@ -1,0 +1,60 @@
+{
+  "captured_at_utc": "2026-12-01T16:32:13.391167+00:00",
+  "run_id": "46692007622",
+  "fixture": {
+    "provider_event_id": "3003976",
+    "home": "曼彻斯特城",
+    "away": "利兹联",
+    "kickoff_display": "2026-12-03 03:30",
+    "company_ids": [
+      "3"
+    ],
+    "canonical_match_id": "espn:401879218",
+    "home_id": "man-city",
+    "away_id": "leeds",
+    "independent_fixture_kickoff_at": "2026-12-02T19:30:00Z",
+    "mapping_source_evidence": {
+      "url": "https://bf.titan007.com/football/Next_20261202.htm",
+      "checked_at_utc": "2026-12-01T16:31:46.799623+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "captured_at_utc": "2026-12-01T16:31:48.602679+00:00",
+      "candidate_count": 8,
+      "content_sha256": "3bbfb1d9bcb688e8fd4ee1e053f770b50661f4fcb1bb91a8f469e58fc8377d67"
+    },
+    "independent_fixture_last_seen_at": "2026-12-01T12:11:05.634750Z",
+    "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+  },
+  "status": "summary_identity_or_opening_failed",
+  "histories": {},
+  "pages": [
+    {
+      "url": "https://vip.titan007.com/AsianOdds_n.aspx?id=3003976",
+      "checked_at_utc": "2026-12-01T16:32:10.850947+00:00",
+      "transport_ok": true,
+      "transport": "default_playwright_chromium",
+      "navigation_attempts": 1,
+      "http_status": 200,
+      "final_url": "https://vip.titan007.com/AsianOdds_n.aspx?id=3003976",
+      "captured_at_utc": "2026-12-01T16:32:11.579229+00:00",
+      "page_title": "曼彻斯特城VS利兹联(2026-2027赛季英超)-亚指指数-新球体育-球探体育",
+      "visible_row_count": 0,
+      "projection_truncated": false
+    }
+  ],
+  "summary": {
+    "parse_ok": false,
+    "event_id": "3003976",
+    "companies": {},
+    "issues": [
+      "missing_companies:3"
+    ],
+    "research_only": true,
+    "formal_signal_eligible": false,
+    "bookmaker_original_opening_certified": false,
+    "complete_tick_history_certified": false,
+    "timezone_verified": false,
+    "odds_format_verified": false,
+    "document_title": "曼彻斯特城VS利兹联(2026-2027赛季英超)-亚指指数-新球体育-球探体育"
+  }
+}

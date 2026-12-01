@@ -1,125 +1,107 @@
 {
   "schema": "f4-titan-history-daily-v1",
-  "started_at_utc": "2026-11-30T08:53:51.224493+00:00",
+  "started_at_utc": "2026-12-01T16:31:39.033389+00:00",
   "scope": "archived independent EPL fixtures within past/future seven days",
   "fixture_source": "existing ESPN fixture archive",
   "sources": [
     {
-      "url": "https://bf.titan007.com/football/Next_20261123.htm",
-      "checked_at_utc": "2026-11-30T08:53:51.227550+00:00",
-      "status": "ok",
-      "http_status": 200,
-      "captured_at_utc": "2026-11-30T08:53:52.824478+00:00",
-      "candidate_count": 1,
-      "content_sha256": "45f4aa49cb840e8df6255a960df73af49a78d334a7388fdff908f267565239b8"
-    },
-    {
-      "url": "https://bf.titan007.com/football/Next_20261124.htm",
-      "checked_at_utc": "2026-11-30T08:53:52.824617+00:00",
-      "status": "ok",
-      "http_status": 200,
-      "captured_at_utc": "2026-11-30T08:53:53.977210+00:00",
-      "candidate_count": 0,
-      "content_sha256": "d3b16e5987910cdde9ee00bb03137dcf61561be0a7d8f9486409781bbe2c7fa4"
-    },
-    {
       "url": "https://bf.titan007.com/football/Next_20261127.htm",
-      "checked_at_utc": "2026-11-30T08:53:53.977371+00:00",
+      "checked_at_utc": "2026-12-01T16:31:39.035846+00:00",
       "status": "ok",
       "http_status": 200,
-      "captured_at_utc": "2026-11-30T08:53:55.069897+00:00",
+      "captured_at_utc": "2026-12-01T16:31:41.175302+00:00",
       "candidate_count": 1,
       "content_sha256": "e4034f6a43924eca383473e58f9e6240a015606b439988e7fbaa8793df146424"
     },
     {
       "url": "https://bf.titan007.com/football/Next_20261128.htm",
-      "checked_at_utc": "2026-11-30T08:53:55.070104+00:00",
+      "checked_at_utc": "2026-12-01T16:31:41.175580+00:00",
       "status": "ok",
       "http_status": 200,
-      "captured_at_utc": "2026-11-30T08:53:57.300908+00:00",
+      "captured_at_utc": "2026-12-01T16:31:42.708845+00:00",
       "candidate_count": 3,
       "content_sha256": "bbf050a1768d16ae361395a696040105d9bc2e4c67e4faf2dca2663f67990a14"
     },
     {
       "url": "https://bf.titan007.com/football/Next_20261129.htm",
-      "checked_at_utc": "2026-11-30T08:53:57.301408+00:00",
+      "checked_at_utc": "2026-12-01T16:31:42.709644+00:00",
       "status": "ok",
       "http_status": 200,
-      "captured_at_utc": "2026-11-30T08:53:58.593920+00:00",
+      "captured_at_utc": "2026-12-01T16:31:44.086333+00:00",
       "candidate_count": 6,
       "content_sha256": "0bbbcd354c5c57273492fe7cb0c170c86e33568edb699de6c09598a66c76ac89"
     },
     {
       "url": "https://bf.titan007.com/football/Next_20261130.htm",
-      "checked_at_utc": "2026-11-30T08:53:58.594314+00:00",
+      "checked_at_utc": "2026-12-01T16:31:44.086833+00:00",
       "status": "ok",
       "http_status": 200,
-      "captured_at_utc": "2026-11-30T08:53:59.643719+00:00",
+      "captured_at_utc": "2026-12-01T16:31:45.822589+00:00",
       "candidate_count": 0,
       "content_sha256": "b5b6ab0108ec8d66d6d893799b5bbef1b58a5d8969c7433470182724967b0719"
     },
     {
       "url": "https://bf.titan007.com/football/Next_20261201.htm",
-      "checked_at_utc": "2026-11-30T08:53:59.643865+00:00",
+      "checked_at_utc": "2026-12-01T16:31:45.822779+00:00",
       "status": "ok",
       "http_status": 200,
-      "captured_at_utc": "2026-11-30T08:54:01.419802+00:00",
+      "captured_at_utc": "2026-12-01T16:31:46.799421+00:00",
       "candidate_count": 1,
-      "content_sha256": "8a0cd664d6cab3b1820b575b2b774036bc02aeeda7ed8a3e467441a1ca086328"
+      "content_sha256": "29bc2706051f835d11afcd5126a1f548be13eae4b604da875860d39298a217ff"
     },
     {
       "url": "https://bf.titan007.com/football/Next_20261202.htm",
-      "checked_at_utc": "2026-11-30T08:54:01.419938+00:00",
+      "checked_at_utc": "2026-12-01T16:31:46.799623+00:00",
       "status": "ok",
       "http_status": 200,
-      "captured_at_utc": "2026-11-30T08:54:02.458805+00:00",
+      "captured_at_utc": "2026-12-01T16:31:48.602679+00:00",
       "candidate_count": 8,
-      "content_sha256": "9712bc89a85b31b57d4a65af74e76795b5141db379259b0c65a02bfb5e765698"
+      "content_sha256": "3bbfb1d9bcb688e8fd4ee1e053f770b50661f4fcb1bb91a8f469e58fc8377d67"
     },
     {
       "url": "https://bf.titan007.com/football/Next_20261203.htm",
-      "checked_at_utc": "2026-11-30T08:54:02.458942+00:00",
+      "checked_at_utc": "2026-12-01T16:31:48.602871+00:00",
       "status": "ok",
       "http_status": 200,
-      "captured_at_utc": "2026-11-30T08:54:03.368029+00:00",
+      "captured_at_utc": "2026-12-01T16:31:50.249976+00:00",
       "candidate_count": 1,
-      "content_sha256": "f96a3604d16b54d943f8b762967060f51f99635de931755ea6d2ff03ad294877"
+      "content_sha256": "db421ddbaca9cd68a21d9601c9955a0c181e268d1cd1cbd297a1952569a8f2df"
     },
     {
       "url": "https://bf.titan007.com/football/Next_20261204.htm",
-      "checked_at_utc": "2026-11-30T08:54:03.368121+00:00",
+      "checked_at_utc": "2026-12-01T16:31:50.250096+00:00",
       "status": "ok",
       "http_status": 200,
-      "captured_at_utc": "2026-11-30T08:54:05.404477+00:00",
+      "captured_at_utc": "2026-12-01T16:31:51.333247+00:00",
       "candidate_count": 0,
-      "content_sha256": "204bd7ad10980749fe2ec535082698c99b2d3c9c670af81f8e9f3bacf0a1dfca"
+      "content_sha256": "90e50929dd265866b4f0f2bf3da30c71e057a8a80a351eedbc9b741d629811d3"
     },
     {
       "url": "https://bf.titan007.com/football/Next_20261205.htm",
-      "checked_at_utc": "2026-11-30T08:54:05.404634+00:00",
+      "checked_at_utc": "2026-12-01T16:31:51.333446+00:00",
       "status": "ok",
       "http_status": 200,
-      "captured_at_utc": "2026-11-30T08:54:06.816302+00:00",
+      "captured_at_utc": "2026-12-01T16:31:53.788721+00:00",
       "candidate_count": 7,
-      "content_sha256": "a4ce274d621f883b602916ae8f85cccf1625b4b6140d2b296f770781798ca5e6"
+      "content_sha256": "3567c2b8eb5c2f50303af8e9a7f3238d398a572e82007d7475f4eec1da5a9fa1"
     },
     {
       "url": "https://bf.titan007.com/football/Next_20261206.htm",
-      "checked_at_utc": "2026-11-30T08:54:06.816637+00:00",
+      "checked_at_utc": "2026-12-01T16:31:53.789276+00:00",
       "status": "ok",
       "http_status": 200,
-      "captured_at_utc": "2026-11-30T08:54:07.903764+00:00",
+      "captured_at_utc": "2026-12-01T16:31:55.692109+00:00",
       "candidate_count": 3,
-      "content_sha256": "6380e0debb655556b96b3025cdb1ac1df52d5b168b6e62d61d8cbc92f0f7be5e"
+      "content_sha256": "ab832726b4985b607467cc1746c6ca11ecfb29041a46451b799c61b5727ab797"
     },
     {
       "url": "https://bf.titan007.com/football/Next_20261207.htm",
-      "checked_at_utc": "2026-11-30T08:54:07.904043+00:00",
+      "checked_at_utc": "2026-12-01T16:31:55.692471+00:00",
       "status": "ok",
       "http_status": 200,
-      "captured_at_utc": "2026-11-30T08:54:09.519635+00:00",
+      "captured_at_utc": "2026-12-01T16:31:58.242179+00:00",
       "candidate_count": 0,
-      "content_sha256": "6d2d3b1f66d3040f7160eb3df051ae97a479df1e06643420de12acf62a6fac30"
+      "content_sha256": "fab1aae667e21a6081baa7c41688bfca7d8ed9e8e88995f859503e8754d2bde0"
     }
   ],
   "mapping": {
@@ -132,78 +114,32 @@
     "formal_observation": false,
     "training_eligible": false,
     "counts": {
-      "expected": 31,
-      "unique_expected_match_ids": 31,
-      "mapped": 31,
+      "expected": 30,
+      "unique_expected_match_ids": 30,
+      "mapped": 30,
       "missing": 0,
       "ambiguous": 0,
-      "candidate_rows": 31,
+      "candidate_rows": 30,
       "unused_candidate_rows": 0
     },
     "coverage": [
       {
         "fixture_input_index": 0,
-        "match_id": "espn:401879216",
-        "home_id": "bournemouth",
-        "away_id": "hull-city",
-        "kickoff_at": "2026-12-05T15:00:00Z",
+        "match_id": "espn:401879221",
+        "home_id": "coventry",
+        "away_id": "ipswich",
+        "kickoff_at": "2026-12-01T20:00:00Z",
         "state": "mapped_candidate",
         "mapping_verified": false,
         "requires_ah_detail_validation": true,
         "candidate": {
-          "provider_event_id": "3003979",
+          "provider_event_id": "3003973",
           "league_id": "36",
-          "home_id": "bournemouth",
-          "away_id": "hull-city",
-          "home": "伯恩茅斯",
-          "away": "赫尔城",
-          "kickoff_at": "2026-12-05T15:00:00Z"
-        },
-        "candidate_input_indices": [
-          22
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 1,
-        "match_id": "espn:401879228",
-        "home_id": "fulham",
-        "away_id": "bournemouth",
-        "kickoff_at": "2026-11-29T14:05:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003963",
-          "league_id": "36",
-          "home_id": "fulham",
-          "away_id": "bournemouth",
-          "home": "富勒姆",
-          "away": "伯恩茅斯",
-          "kickoff_at": "2026-11-29T14:05:00Z"
-        },
-        "candidate_input_indices": [
-          8
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 2,
-        "match_id": "espn:401878753",
-        "home_id": "arsenal",
-        "away_id": "man-city",
-        "kickoff_at": "2026-11-29T16:30:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003959",
-          "league_id": "36",
-          "home_id": "arsenal",
-          "away_id": "man-city",
-          "home": "阿森纳",
-          "away": "曼彻斯特城",
-          "kickoff_at": "2026-11-29T16:30:00Z"
+          "home_id": "coventry",
+          "away_id": "ipswich",
+          "home": "考文垂",
+          "away": "伊普斯维奇",
+          "kickoff_at": "2026-12-01T20:00:00Z"
         },
         "candidate_input_indices": [
           10
@@ -211,45 +147,22 @@
         "reasons": []
       },
       {
-        "fixture_input_index": 3,
-        "match_id": "espn:401879213",
-        "home_id": "chelsea",
-        "away_id": "liverpool",
-        "kickoff_at": "2026-12-05T12:30:00Z",
+        "fixture_input_index": 1,
+        "match_id": "espn:401878752",
+        "home_id": "ipswich",
+        "away_id": "aston-villa",
+        "kickoff_at": "2026-11-28T17:30:00Z",
         "state": "mapped_candidate",
         "mapping_verified": false,
         "requires_ah_detail_validation": true,
         "candidate": {
-          "provider_event_id": "3003982",
+          "provider_event_id": "3003964",
           "league_id": "36",
-          "home_id": "chelsea",
-          "away_id": "liverpool",
-          "home": "切尔西",
-          "away": "利物浦",
-          "kickoff_at": "2026-12-05T12:30:00Z"
-        },
-        "candidate_input_indices": [
-          21
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 4,
-        "match_id": "espn:401879226",
-        "home_id": "man-united",
-        "away_id": "brentford",
-        "kickoff_at": "2026-11-28T15:00:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003966",
-          "league_id": "36",
-          "home_id": "man-united",
-          "away_id": "brentford",
-          "home": "曼彻斯特联",
-          "away": "布伦特福德",
-          "kickoff_at": "2026-11-28T15:00:00Z"
+          "home_id": "ipswich",
+          "away_id": "aston-villa",
+          "home": "伊普斯维奇",
+          "away": "阿斯顿维拉",
+          "kickoff_at": "2026-11-28T17:30:00Z"
         },
         "candidate_input_indices": [
           3
@@ -257,53 +170,30 @@
         "reasons": []
       },
       {
-        "fixture_input_index": 5,
-        "match_id": "espn:401879215",
-        "home_id": "aston-villa",
-        "away_id": "crystal-palace",
+        "fixture_input_index": 2,
+        "match_id": "espn:401879210",
+        "home_id": "man-united",
+        "away_id": "coventry",
         "kickoff_at": "2026-12-05T15:00:00Z",
         "state": "mapped_candidate",
         "mapping_verified": false,
         "requires_ah_detail_validation": true,
         "candidate": {
-          "provider_event_id": "3003980",
+          "provider_event_id": "3003985",
           "league_id": "36",
-          "home_id": "aston-villa",
-          "away_id": "crystal-palace",
-          "home": "阿斯顿维拉",
-          "away": "水晶宫",
+          "home_id": "man-united",
+          "away_id": "coventry",
+          "home": "曼彻斯特联",
+          "away": "考文垂",
           "kickoff_at": "2026-12-05T15:00:00Z"
         },
         "candidate_input_indices": [
-          23
+          24
         ],
         "reasons": []
       },
       {
-        "fixture_input_index": 6,
-        "match_id": "espn:401879237",
-        "home_id": "brentford",
-        "away_id": "everton",
-        "kickoff_at": "2026-11-23T20:00:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003951",
-          "league_id": "36",
-          "home_id": "brentford",
-          "away_id": "everton",
-          "home": "布伦特福德",
-          "away": "埃弗顿",
-          "kickoff_at": "2026-11-23T20:00:00Z"
-        },
-        "candidate_input_indices": [
-          0
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 7,
+        "fixture_input_index": 3,
         "match_id": "espn:401879217",
         "home_id": "newcastle",
         "away_id": "man-united",
@@ -321,7 +211,99 @@
           "kickoff_at": "2026-12-02T20:15:00Z"
         },
         "candidate_input_indices": [
-          19
+          18
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 4,
+        "match_id": "espn:401879224",
+        "home_id": "sunderland",
+        "away_id": "tottenham",
+        "kickoff_at": "2026-11-29T14:05:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003968",
+          "league_id": "36",
+          "home_id": "sunderland",
+          "away_id": "tottenham",
+          "home": "桑德兰",
+          "away": "托特纳姆热刺",
+          "kickoff_at": "2026-11-29T14:05:00Z"
+        },
+        "candidate_input_indices": [
+          8
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 5,
+        "match_id": "espn:401879220",
+        "home_id": "hull-city",
+        "away_id": "nottingham-forest",
+        "kickoff_at": "2026-12-02T19:30:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003974",
+          "league_id": "36",
+          "home_id": "hull-city",
+          "away_id": "nottingham-forest",
+          "home": "赫尔城",
+          "away": "诺丁汉森林",
+          "kickoff_at": "2026-12-02T19:30:00Z"
+        },
+        "candidate_input_indices": [
+          12
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 6,
+        "match_id": "espn:401879230",
+        "home_id": "crystal-palace",
+        "away_id": "hull-city",
+        "kickoff_at": "2026-11-29T14:05:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003961",
+          "league_id": "36",
+          "home_id": "crystal-palace",
+          "away_id": "hull-city",
+          "home": "水晶宫",
+          "away": "赫尔城",
+          "kickoff_at": "2026-11-29T14:05:00Z"
+        },
+        "candidate_input_indices": [
+          6
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 7,
+        "match_id": "espn:401878748",
+        "home_id": "newcastle",
+        "away_id": "sunderland",
+        "kickoff_at": "2026-12-06T14:00:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003986",
+          "league_id": "36",
+          "home_id": "newcastle",
+          "away_id": "sunderland",
+          "home": "纽卡斯尔联",
+          "away": "桑德兰",
+          "kickoff_at": "2026-12-06T14:00:00Z"
+        },
+        "candidate_input_indices": [
+          28
         ],
         "reasons": []
       },
@@ -344,265 +326,12 @@
           "kickoff_at": "2026-12-05T15:00:00Z"
         },
         "candidate_input_indices": [
-          24
+          23
         ],
         "reasons": []
       },
       {
         "fixture_input_index": 9,
-        "match_id": "espn:401879220",
-        "home_id": "hull-city",
-        "away_id": "nottingham-forest",
-        "kickoff_at": "2026-12-02T19:30:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003974",
-          "league_id": "36",
-          "home_id": "hull-city",
-          "away_id": "nottingham-forest",
-          "home": "赫尔城",
-          "away": "诺丁汉森林",
-          "kickoff_at": "2026-12-02T19:30:00Z"
-        },
-        "candidate_input_indices": [
-          13
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 10,
-        "match_id": "espn:401878747",
-        "home_id": "nottingham-forest",
-        "away_id": "brighton",
-        "kickoff_at": "2026-12-05T17:30:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003987",
-          "league_id": "36",
-          "home_id": "nottingham-forest",
-          "away_id": "brighton",
-          "home": "诺丁汉森林",
-          "away": "布莱顿",
-          "kickoff_at": "2026-12-05T17:30:00Z"
-        },
-        "candidate_input_indices": [
-          26
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 11,
-        "match_id": "espn:401879224",
-        "home_id": "sunderland",
-        "away_id": "tottenham",
-        "kickoff_at": "2026-11-29T14:05:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003968",
-          "league_id": "36",
-          "home_id": "sunderland",
-          "away_id": "tottenham",
-          "home": "桑德兰",
-          "away": "托特纳姆热刺",
-          "kickoff_at": "2026-11-29T14:05:00Z"
-        },
-        "candidate_input_indices": [
-          9
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 12,
-        "match_id": "espn:401879229",
-        "home_id": "everton",
-        "away_id": "liverpool",
-        "kickoff_at": "2026-11-29T12:00:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003962",
-          "league_id": "36",
-          "home_id": "everton",
-          "away_id": "liverpool",
-          "home": "埃弗顿",
-          "away": "利物浦",
-          "kickoff_at": "2026-11-29T12:00:00Z"
-        },
-        "candidate_input_indices": [
-          5
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 13,
-        "match_id": "espn:401878748",
-        "home_id": "newcastle",
-        "away_id": "sunderland",
-        "kickoff_at": "2026-12-06T14:00:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003986",
-          "league_id": "36",
-          "home_id": "newcastle",
-          "away_id": "sunderland",
-          "home": "纽卡斯尔联",
-          "away": "桑德兰",
-          "kickoff_at": "2026-12-06T14:00:00Z"
-        },
-        "candidate_input_indices": [
-          29
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 14,
-        "match_id": "espn:401879209",
-        "home_id": "tottenham",
-        "away_id": "arsenal",
-        "kickoff_at": "2026-12-06T16:30:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003988",
-          "league_id": "36",
-          "home_id": "tottenham",
-          "away_id": "arsenal",
-          "home": "托特纳姆热刺",
-          "away": "阿森纳",
-          "kickoff_at": "2026-12-06T16:30:00Z"
-        },
-        "candidate_input_indices": [
-          30
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 15,
-        "match_id": "espn:401878752",
-        "home_id": "ipswich",
-        "away_id": "aston-villa",
-        "kickoff_at": "2026-11-28T17:30:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003964",
-          "league_id": "36",
-          "home_id": "ipswich",
-          "away_id": "aston-villa",
-          "home": "伊普斯维奇",
-          "away": "阿斯顿维拉",
-          "kickoff_at": "2026-11-28T17:30:00Z"
-        },
-        "candidate_input_indices": [
-          4
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 16,
-        "match_id": "espn:401879219",
-        "home_id": "liverpool",
-        "away_id": "sunderland",
-        "kickoff_at": "2026-12-02T19:30:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003975",
-          "league_id": "36",
-          "home_id": "liverpool",
-          "away_id": "sunderland",
-          "home": "利物浦",
-          "away": "桑德兰",
-          "kickoff_at": "2026-12-02T19:30:00Z"
-        },
-        "candidate_input_indices": [
-          14
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 17,
-        "match_id": "espn:401879222",
-        "home_id": "chelsea",
-        "away_id": "crystal-palace",
-        "kickoff_at": "2026-12-02T19:30:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003972",
-          "league_id": "36",
-          "home_id": "chelsea",
-          "away_id": "crystal-palace",
-          "home": "切尔西",
-          "away": "水晶宫",
-          "kickoff_at": "2026-12-02T19:30:00Z"
-        },
-        "candidate_input_indices": [
-          12
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 18,
-        "match_id": "espn:401879214",
-        "home_id": "brentford",
-        "away_id": "man-city",
-        "kickoff_at": "2026-12-05T20:00:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003981",
-          "league_id": "36",
-          "home_id": "brentford",
-          "away_id": "man-city",
-          "home": "布伦特福德",
-          "away": "曼彻斯特城",
-          "kickoff_at": "2026-12-05T20:00:00Z"
-        },
-        "candidate_input_indices": [
-          27
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 19,
-        "match_id": "espn:401879218",
-        "home_id": "man-city",
-        "away_id": "leeds",
-        "kickoff_at": "2026-12-02T19:30:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003976",
-          "league_id": "36",
-          "home_id": "man-city",
-          "away_id": "leeds",
-          "home": "曼彻斯特城",
-          "away": "利兹联",
-          "kickoff_at": "2026-12-02T19:30:00Z"
-        },
-        "candidate_input_indices": [
-          15
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 20,
         "match_id": "espn:401878749",
         "home_id": "tottenham",
         "away_id": "fulham",
@@ -620,150 +349,58 @@
           "kickoff_at": "2026-12-03T20:00:00Z"
         },
         "candidate_input_indices": [
-          20
+          19
         ],
         "reasons": []
       },
       {
-        "fixture_input_index": 21,
-        "match_id": "espn:401879210",
-        "home_id": "man-united",
-        "away_id": "coventry",
+        "fixture_input_index": 10,
+        "match_id": "espn:401878753",
+        "home_id": "arsenal",
+        "away_id": "man-city",
+        "kickoff_at": "2026-11-29T16:30:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003959",
+          "league_id": "36",
+          "home_id": "arsenal",
+          "away_id": "man-city",
+          "home": "阿森纳",
+          "away": "曼彻斯特城",
+          "kickoff_at": "2026-11-29T16:30:00Z"
+        },
+        "candidate_input_indices": [
+          9
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 11,
+        "match_id": "espn:401879216",
+        "home_id": "bournemouth",
+        "away_id": "hull-city",
         "kickoff_at": "2026-12-05T15:00:00Z",
         "state": "mapped_candidate",
         "mapping_verified": false,
         "requires_ah_detail_validation": true,
         "candidate": {
-          "provider_event_id": "3003985",
+          "provider_event_id": "3003979",
           "league_id": "36",
-          "home_id": "man-united",
-          "away_id": "coventry",
-          "home": "曼彻斯特联",
-          "away": "考文垂",
+          "home_id": "bournemouth",
+          "away_id": "hull-city",
+          "home": "伯恩茅斯",
+          "away": "赫尔城",
           "kickoff_at": "2026-12-05T15:00:00Z"
         },
         "candidate_input_indices": [
-          25
+          21
         ],
         "reasons": []
       },
       {
-        "fixture_input_index": 22,
-        "match_id": "espn:401879230",
-        "home_id": "crystal-palace",
-        "away_id": "hull-city",
-        "kickoff_at": "2026-11-29T14:05:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003961",
-          "league_id": "36",
-          "home_id": "crystal-palace",
-          "away_id": "hull-city",
-          "home": "水晶宫",
-          "away": "赫尔城",
-          "kickoff_at": "2026-11-29T14:05:00Z"
-        },
-        "candidate_input_indices": [
-          7
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 23,
-        "match_id": "espn:401879231",
-        "home_id": "brighton",
-        "away_id": "newcastle",
-        "kickoff_at": "2026-11-29T14:05:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003960",
-          "league_id": "36",
-          "home_id": "brighton",
-          "away_id": "newcastle",
-          "home": "布莱顿",
-          "away": "纽卡斯尔联",
-          "kickoff_at": "2026-11-29T14:05:00Z"
-        },
-        "candidate_input_indices": [
-          6
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 24,
-        "match_id": "espn:401878750",
-        "home_id": "brentford",
-        "away_id": "arsenal",
-        "kickoff_at": "2026-12-02T20:15:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003971",
-          "league_id": "36",
-          "home_id": "brentford",
-          "away_id": "arsenal",
-          "home": "布伦特福德",
-          "away": "阿森纳",
-          "kickoff_at": "2026-12-02T20:15:00Z"
-        },
-        "candidate_input_indices": [
-          18
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 25,
-        "match_id": "espn:401879212",
-        "home_id": "everton",
-        "away_id": "fulham",
-        "kickoff_at": "2026-12-06T14:00:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003983",
-          "league_id": "36",
-          "home_id": "everton",
-          "away_id": "fulham",
-          "home": "埃弗顿",
-          "away": "富勒姆",
-          "kickoff_at": "2026-12-06T14:00:00Z"
-        },
-        "candidate_input_indices": [
-          28
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 26,
-        "match_id": "espn:401879221",
-        "home_id": "coventry",
-        "away_id": "ipswich",
-        "kickoff_at": "2026-12-01T20:00:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003973",
-          "league_id": "36",
-          "home_id": "coventry",
-          "away_id": "ipswich",
-          "home": "考文垂",
-          "away": "伊普斯维奇",
-          "kickoff_at": "2026-12-01T20:00:00Z"
-        },
-        "candidate_input_indices": [
-          11
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 27,
+        "fixture_input_index": 12,
         "match_id": "espn:401878751",
         "home_id": "aston-villa",
         "away_id": "everton",
@@ -781,7 +418,352 @@
           "kickoff_at": "2026-12-02T20:15:00Z"
         },
         "candidate_input_indices": [
+          16
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 13,
+        "match_id": "espn:401879228",
+        "home_id": "fulham",
+        "away_id": "bournemouth",
+        "kickoff_at": "2026-11-29T14:05:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003963",
+          "league_id": "36",
+          "home_id": "fulham",
+          "away_id": "bournemouth",
+          "home": "富勒姆",
+          "away": "伯恩茅斯",
+          "kickoff_at": "2026-11-29T14:05:00Z"
+        },
+        "candidate_input_indices": [
+          7
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 14,
+        "match_id": "espn:401879226",
+        "home_id": "man-united",
+        "away_id": "brentford",
+        "kickoff_at": "2026-11-28T15:00:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003966",
+          "league_id": "36",
+          "home_id": "man-united",
+          "away_id": "brentford",
+          "home": "曼彻斯特联",
+          "away": "布伦特福德",
+          "kickoff_at": "2026-11-28T15:00:00Z"
+        },
+        "candidate_input_indices": [
+          2
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 15,
+        "match_id": "espn:401878750",
+        "home_id": "brentford",
+        "away_id": "arsenal",
+        "kickoff_at": "2026-12-02T20:15:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003971",
+          "league_id": "36",
+          "home_id": "brentford",
+          "away_id": "arsenal",
+          "home": "布伦特福德",
+          "away": "阿森纳",
+          "kickoff_at": "2026-12-02T20:15:00Z"
+        },
+        "candidate_input_indices": [
           17
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 16,
+        "match_id": "espn:401879215",
+        "home_id": "aston-villa",
+        "away_id": "crystal-palace",
+        "kickoff_at": "2026-12-05T15:00:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003980",
+          "league_id": "36",
+          "home_id": "aston-villa",
+          "away_id": "crystal-palace",
+          "home": "阿斯顿维拉",
+          "away": "水晶宫",
+          "kickoff_at": "2026-12-05T15:00:00Z"
+        },
+        "candidate_input_indices": [
+          22
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 17,
+        "match_id": "espn:401878747",
+        "home_id": "nottingham-forest",
+        "away_id": "brighton",
+        "kickoff_at": "2026-12-05T17:30:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003987",
+          "league_id": "36",
+          "home_id": "nottingham-forest",
+          "away_id": "brighton",
+          "home": "诺丁汉森林",
+          "away": "布莱顿",
+          "kickoff_at": "2026-12-05T17:30:00Z"
+        },
+        "candidate_input_indices": [
+          25
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 18,
+        "match_id": "espn:401879227",
+        "home_id": "leeds",
+        "away_id": "coventry",
+        "kickoff_at": "2026-11-28T15:00:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003965",
+          "league_id": "36",
+          "home_id": "leeds",
+          "away_id": "coventry",
+          "home": "利兹联",
+          "away": "考文垂",
+          "kickoff_at": "2026-11-28T15:00:00Z"
+        },
+        "candidate_input_indices": [
+          1
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 19,
+        "match_id": "espn:401879222",
+        "home_id": "chelsea",
+        "away_id": "crystal-palace",
+        "kickoff_at": "2026-12-02T19:30:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003972",
+          "league_id": "36",
+          "home_id": "chelsea",
+          "away_id": "crystal-palace",
+          "home": "切尔西",
+          "away": "水晶宫",
+          "kickoff_at": "2026-12-02T19:30:00Z"
+        },
+        "candidate_input_indices": [
+          11
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 20,
+        "match_id": "espn:401879214",
+        "home_id": "brentford",
+        "away_id": "man-city",
+        "kickoff_at": "2026-12-05T20:00:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003981",
+          "league_id": "36",
+          "home_id": "brentford",
+          "away_id": "man-city",
+          "home": "布伦特福德",
+          "away": "曼彻斯特城",
+          "kickoff_at": "2026-12-05T20:00:00Z"
+        },
+        "candidate_input_indices": [
+          26
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 21,
+        "match_id": "espn:401879209",
+        "home_id": "tottenham",
+        "away_id": "arsenal",
+        "kickoff_at": "2026-12-06T16:30:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003988",
+          "league_id": "36",
+          "home_id": "tottenham",
+          "away_id": "arsenal",
+          "home": "托特纳姆热刺",
+          "away": "阿森纳",
+          "kickoff_at": "2026-12-06T16:30:00Z"
+        },
+        "candidate_input_indices": [
+          29
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 22,
+        "match_id": "espn:401879223",
+        "home_id": "bournemouth",
+        "away_id": "brighton",
+        "kickoff_at": "2026-12-02T20:15:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003969",
+          "league_id": "36",
+          "home_id": "bournemouth",
+          "away_id": "brighton",
+          "home": "伯恩茅斯",
+          "away": "布莱顿",
+          "kickoff_at": "2026-12-02T20:15:00Z"
+        },
+        "candidate_input_indices": [
+          15
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 23,
+        "match_id": "espn:401879229",
+        "home_id": "everton",
+        "away_id": "liverpool",
+        "kickoff_at": "2026-11-29T12:00:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003962",
+          "league_id": "36",
+          "home_id": "everton",
+          "away_id": "liverpool",
+          "home": "埃弗顿",
+          "away": "利物浦",
+          "kickoff_at": "2026-11-29T12:00:00Z"
+        },
+        "candidate_input_indices": [
+          4
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 24,
+        "match_id": "espn:401879212",
+        "home_id": "everton",
+        "away_id": "fulham",
+        "kickoff_at": "2026-12-06T14:00:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003983",
+          "league_id": "36",
+          "home_id": "everton",
+          "away_id": "fulham",
+          "home": "埃弗顿",
+          "away": "富勒姆",
+          "kickoff_at": "2026-12-06T14:00:00Z"
+        },
+        "candidate_input_indices": [
+          27
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 25,
+        "match_id": "espn:401879219",
+        "home_id": "liverpool",
+        "away_id": "sunderland",
+        "kickoff_at": "2026-12-02T19:30:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003975",
+          "league_id": "36",
+          "home_id": "liverpool",
+          "away_id": "sunderland",
+          "home": "利物浦",
+          "away": "桑德兰",
+          "kickoff_at": "2026-12-02T19:30:00Z"
+        },
+        "candidate_input_indices": [
+          13
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 26,
+        "match_id": "espn:401879231",
+        "home_id": "brighton",
+        "away_id": "newcastle",
+        "kickoff_at": "2026-11-29T14:05:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003960",
+          "league_id": "36",
+          "home_id": "brighton",
+          "away_id": "newcastle",
+          "home": "布莱顿",
+          "away": "纽卡斯尔联",
+          "kickoff_at": "2026-11-29T14:05:00Z"
+        },
+        "candidate_input_indices": [
+          5
+        ],
+        "reasons": []
+      },
+      {
+        "fixture_input_index": 27,
+        "match_id": "espn:401879218",
+        "home_id": "man-city",
+        "away_id": "leeds",
+        "kickoff_at": "2026-12-02T19:30:00Z",
+        "state": "mapped_candidate",
+        "mapping_verified": false,
+        "requires_ah_detail_validation": true,
+        "candidate": {
+          "provider_event_id": "3003976",
+          "league_id": "36",
+          "home_id": "man-city",
+          "away_id": "leeds",
+          "home": "曼彻斯特城",
+          "away": "利兹联",
+          "kickoff_at": "2026-12-02T19:30:00Z"
+        },
+        "candidate_input_indices": [
+          14
         ],
         "reasons": []
       },
@@ -804,53 +786,30 @@
           "kickoff_at": "2026-11-27T20:00:00Z"
         },
         "candidate_input_indices": [
-          1
+          0
         ],
         "reasons": []
       },
       {
         "fixture_input_index": 29,
-        "match_id": "espn:401879227",
-        "home_id": "leeds",
-        "away_id": "coventry",
-        "kickoff_at": "2026-11-28T15:00:00Z",
+        "match_id": "espn:401879213",
+        "home_id": "chelsea",
+        "away_id": "liverpool",
+        "kickoff_at": "2026-12-05T12:30:00Z",
         "state": "mapped_candidate",
         "mapping_verified": false,
         "requires_ah_detail_validation": true,
         "candidate": {
-          "provider_event_id": "3003965",
+          "provider_event_id": "3003982",
           "league_id": "36",
-          "home_id": "leeds",
-          "away_id": "coventry",
-          "home": "利兹联",
-          "away": "考文垂",
-          "kickoff_at": "2026-11-28T15:00:00Z"
+          "home_id": "chelsea",
+          "away_id": "liverpool",
+          "home": "切尔西",
+          "away": "利物浦",
+          "kickoff_at": "2026-12-05T12:30:00Z"
         },
         "candidate_input_indices": [
-          2
-        ],
-        "reasons": []
-      },
-      {
-        "fixture_input_index": 30,
-        "match_id": "espn:401879223",
-        "home_id": "bournemouth",
-        "away_id": "brighton",
-        "kickoff_at": "2026-12-02T20:15:00Z",
-        "state": "mapped_candidate",
-        "mapping_verified": false,
-        "requires_ah_detail_validation": true,
-        "candidate": {
-          "provider_event_id": "3003969",
-          "league_id": "36",
-          "home_id": "bournemouth",
-          "away_id": "brighton",
-          "home": "伯恩茅斯",
-          "away": "布莱顿",
-          "kickoff_at": "2026-12-02T20:15:00Z"
-        },
-        "candidate_input_indices": [
-          16
+          20
         ],
         "reasons": []
       }
@@ -858,186 +817,180 @@
     "candidate_diagnostics": [
       {
         "candidate_input_index": 0,
-        "provider_event_id": "3003951",
-        "selected_as_candidate": true,
-        "issues": []
-      },
-      {
-        "candidate_input_index": 1,
         "provider_event_id": "3003967",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 2,
+        "candidate_input_index": 1,
         "provider_event_id": "3003965",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 3,
+        "candidate_input_index": 2,
         "provider_event_id": "3003966",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 4,
+        "candidate_input_index": 3,
         "provider_event_id": "3003964",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 5,
+        "candidate_input_index": 4,
         "provider_event_id": "3003962",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 6,
+        "candidate_input_index": 5,
         "provider_event_id": "3003960",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 7,
+        "candidate_input_index": 6,
         "provider_event_id": "3003961",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 8,
+        "candidate_input_index": 7,
         "provider_event_id": "3003963",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 9,
+        "candidate_input_index": 8,
         "provider_event_id": "3003968",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 10,
+        "candidate_input_index": 9,
         "provider_event_id": "3003959",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 11,
+        "candidate_input_index": 10,
         "provider_event_id": "3003973",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 12,
+        "candidate_input_index": 11,
         "provider_event_id": "3003972",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 13,
+        "candidate_input_index": 12,
         "provider_event_id": "3003974",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 14,
+        "candidate_input_index": 13,
         "provider_event_id": "3003975",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 15,
+        "candidate_input_index": 14,
         "provider_event_id": "3003976",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 16,
+        "candidate_input_index": 15,
         "provider_event_id": "3003969",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 17,
+        "candidate_input_index": 16,
         "provider_event_id": "3003970",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 18,
+        "candidate_input_index": 17,
         "provider_event_id": "3003971",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 19,
+        "candidate_input_index": 18,
         "provider_event_id": "3003977",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 20,
+        "candidate_input_index": 19,
         "provider_event_id": "3003978",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 21,
+        "candidate_input_index": 20,
         "provider_event_id": "3003982",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 22,
+        "candidate_input_index": 21,
         "provider_event_id": "3003979",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 23,
+        "candidate_input_index": 22,
         "provider_event_id": "3003980",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 24,
+        "candidate_input_index": 23,
         "provider_event_id": "3003984",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 25,
+        "candidate_input_index": 24,
         "provider_event_id": "3003985",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 26,
+        "candidate_input_index": 25,
         "provider_event_id": "3003987",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 27,
+        "candidate_input_index": 26,
         "provider_event_id": "3003981",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 28,
+        "candidate_input_index": 27,
         "provider_event_id": "3003983",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 29,
+        "candidate_input_index": 28,
         "provider_event_id": "3003986",
         "selected_as_candidate": true,
         "issues": []
       },
       {
-        "candidate_input_index": 30,
+        "candidate_input_index": 29,
         "provider_event_id": "3003988",
         "selected_as_candidate": true,
         "issues": []
@@ -1048,6 +1001,126 @@
   "training_eligible": false,
   "bookmaker_first_opening_certified": false,
   "targets": [
+    {
+      "provider_event_id": "3003970",
+      "home": "阿斯顿维拉",
+      "away": "埃弗顿",
+      "kickoff_display": "2026-12-03 04:15",
+      "company_ids": [
+        "3"
+      ],
+      "canonical_match_id": "espn:401878751",
+      "home_id": "aston-villa",
+      "away_id": "everton",
+      "independent_fixture_kickoff_at": "2026-12-02T20:15:00Z",
+      "mapping_source_evidence": {
+        "url": "https://bf.titan007.com/football/Next_20261202.htm",
+        "checked_at_utc": "2026-12-01T16:31:46.799623+00:00",
+        "status": "ok",
+        "http_status": 200,
+        "captured_at_utc": "2026-12-01T16:31:48.602679+00:00",
+        "candidate_count": 8,
+        "content_sha256": "3bbfb1d9bcb688e8fd4ee1e053f770b50661f4fcb1bb91a8f469e58fc8377d67"
+      },
+      "independent_fixture_last_seen_at": "2026-12-01T12:11:05.634750Z",
+      "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+    },
+    {
+      "provider_event_id": "3003977",
+      "home": "纽卡斯尔联",
+      "away": "曼彻斯特联",
+      "kickoff_display": "2026-12-03 04:15",
+      "company_ids": [
+        "3"
+      ],
+      "canonical_match_id": "espn:401879217",
+      "home_id": "newcastle",
+      "away_id": "man-united",
+      "independent_fixture_kickoff_at": "2026-12-02T20:15:00Z",
+      "mapping_source_evidence": {
+        "url": "https://bf.titan007.com/football/Next_20261202.htm",
+        "checked_at_utc": "2026-12-01T16:31:46.799623+00:00",
+        "status": "ok",
+        "http_status": 200,
+        "captured_at_utc": "2026-12-01T16:31:48.602679+00:00",
+        "candidate_count": 8,
+        "content_sha256": "3bbfb1d9bcb688e8fd4ee1e053f770b50661f4fcb1bb91a8f469e58fc8377d67"
+      },
+      "independent_fixture_last_seen_at": "2026-12-01T12:11:05.634750Z",
+      "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+    },
+    {
+      "provider_event_id": "3003969",
+      "home": "伯恩茅斯",
+      "away": "布莱顿",
+      "kickoff_display": "2026-12-03 04:15",
+      "company_ids": [
+        "3"
+      ],
+      "canonical_match_id": "espn:401879223",
+      "home_id": "bournemouth",
+      "away_id": "brighton",
+      "independent_fixture_kickoff_at": "2026-12-02T20:15:00Z",
+      "mapping_source_evidence": {
+        "url": "https://bf.titan007.com/football/Next_20261202.htm",
+        "checked_at_utc": "2026-12-01T16:31:46.799623+00:00",
+        "status": "ok",
+        "http_status": 200,
+        "captured_at_utc": "2026-12-01T16:31:48.602679+00:00",
+        "candidate_count": 8,
+        "content_sha256": "3bbfb1d9bcb688e8fd4ee1e053f770b50661f4fcb1bb91a8f469e58fc8377d67"
+      },
+      "independent_fixture_last_seen_at": "2026-12-01T12:11:05.634750Z",
+      "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+    },
+    {
+      "provider_event_id": "3003971",
+      "home": "布伦特福德",
+      "away": "阿森纳",
+      "kickoff_display": "2026-12-03 04:15",
+      "company_ids": [
+        "3"
+      ],
+      "canonical_match_id": "espn:401878750",
+      "home_id": "brentford",
+      "away_id": "arsenal",
+      "independent_fixture_kickoff_at": "2026-12-02T20:15:00Z",
+      "mapping_source_evidence": {
+        "url": "https://bf.titan007.com/football/Next_20261202.htm",
+        "checked_at_utc": "2026-12-01T16:31:46.799623+00:00",
+        "status": "ok",
+        "http_status": 200,
+        "captured_at_utc": "2026-12-01T16:31:48.602679+00:00",
+        "candidate_count": 8,
+        "content_sha256": "3bbfb1d9bcb688e8fd4ee1e053f770b50661f4fcb1bb91a8f469e58fc8377d67"
+      },
+      "independent_fixture_last_seen_at": "2026-12-01T12:11:05.634750Z",
+      "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+    },
+    {
+      "provider_event_id": "3003975",
+      "home": "利物浦",
+      "away": "桑德兰",
+      "kickoff_display": "2026-12-03 03:30",
+      "company_ids": [
+        "3"
+      ],
+      "canonical_match_id": "espn:401879219",
+      "home_id": "liverpool",
+      "away_id": "sunderland",
+      "independent_fixture_kickoff_at": "2026-12-02T19:30:00Z",
+      "mapping_source_evidence": {
+        "url": "https://bf.titan007.com/football/Next_20261202.htm",
+        "checked_at_utc": "2026-12-01T16:31:46.799623+00:00",
+        "status": "ok",
+        "http_status": 200,
+        "captured_at_utc": "2026-12-01T16:31:48.602679+00:00",
+        "candidate_count": 8,
+        "content_sha256": "3bbfb1d9bcb688e8fd4ee1e053f770b50661f4fcb1bb91a8f469e58fc8377d67"
+      },
+      "independent_fixture_last_seen_at": "2026-12-01T12:11:05.634750Z",
+      "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+    },
     {
       "provider_event_id": "3003973",
       "home": "考文垂",
@@ -1062,158 +1135,14 @@
       "independent_fixture_kickoff_at": "2026-12-01T20:00:00Z",
       "mapping_source_evidence": {
         "url": "https://bf.titan007.com/football/Next_20261201.htm",
-        "checked_at_utc": "2026-11-30T08:53:59.643865+00:00",
+        "checked_at_utc": "2026-12-01T16:31:45.822779+00:00",
         "status": "ok",
         "http_status": 200,
-        "captured_at_utc": "2026-11-30T08:54:01.419802+00:00",
+        "captured_at_utc": "2026-12-01T16:31:46.799421+00:00",
         "candidate_count": 1,
-        "content_sha256": "8a0cd664d6cab3b1820b575b2b774036bc02aeeda7ed8a3e467441a1ca086328"
+        "content_sha256": "29bc2706051f835d11afcd5126a1f548be13eae4b604da875860d39298a217ff"
       },
-      "independent_fixture_last_seen_at": "2026-11-30T08:04:15.351081Z",
-      "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
-    },
-    {
-      "provider_event_id": "3003980",
-      "home": "阿斯顿维拉",
-      "away": "水晶宫",
-      "kickoff_display": "2026-12-05 23:00",
-      "company_ids": [
-        "3"
-      ],
-      "canonical_match_id": "espn:401879215",
-      "home_id": "aston-villa",
-      "away_id": "crystal-palace",
-      "independent_fixture_kickoff_at": "2026-12-05T15:00:00Z",
-      "mapping_source_evidence": {
-        "url": "https://bf.titan007.com/football/Next_20261205.htm",
-        "checked_at_utc": "2026-11-30T08:54:05.404634+00:00",
-        "status": "ok",
-        "http_status": 200,
-        "captured_at_utc": "2026-11-30T08:54:06.816302+00:00",
-        "candidate_count": 7,
-        "content_sha256": "a4ce274d621f883b602916ae8f85cccf1625b4b6140d2b296f770781798ca5e6"
-      },
-      "independent_fixture_last_seen_at": "2026-11-30T04:30:21.665828Z",
-      "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
-    },
-    {
-      "provider_event_id": "3003987",
-      "home": "诺丁汉森林",
-      "away": "布莱顿",
-      "kickoff_display": "2026-12-06 01:30",
-      "company_ids": [
-        "3"
-      ],
-      "canonical_match_id": "espn:401878747",
-      "home_id": "nottingham-forest",
-      "away_id": "brighton",
-      "independent_fixture_kickoff_at": "2026-12-05T17:30:00Z",
-      "mapping_source_evidence": {
-        "url": "https://bf.titan007.com/football/Next_20261205.htm",
-        "checked_at_utc": "2026-11-30T08:54:05.404634+00:00",
-        "status": "ok",
-        "http_status": 200,
-        "captured_at_utc": "2026-11-30T08:54:06.816302+00:00",
-        "candidate_count": 7,
-        "content_sha256": "a4ce274d621f883b602916ae8f85cccf1625b4b6140d2b296f770781798ca5e6"
-      },
-      "independent_fixture_last_seen_at": "2026-11-30T04:30:21.665828Z",
-      "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
-    },
-    {
-      "provider_event_id": "3003981",
-      "home": "布伦特福德",
-      "away": "曼彻斯特城",
-      "kickoff_display": "2026-12-06 04:00",
-      "company_ids": [
-        "3"
-      ],
-      "canonical_match_id": "espn:401879214",
-      "home_id": "brentford",
-      "away_id": "man-city",
-      "independent_fixture_kickoff_at": "2026-12-05T20:00:00Z",
-      "mapping_source_evidence": {
-        "url": "https://bf.titan007.com/football/Next_20261205.htm",
-        "checked_at_utc": "2026-11-30T08:54:05.404634+00:00",
-        "status": "ok",
-        "http_status": 200,
-        "captured_at_utc": "2026-11-30T08:54:06.816302+00:00",
-        "candidate_count": 7,
-        "content_sha256": "a4ce274d621f883b602916ae8f85cccf1625b4b6140d2b296f770781798ca5e6"
-      },
-      "independent_fixture_last_seen_at": "2026-11-30T04:30:21.665828Z",
-      "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
-    },
-    {
-      "provider_event_id": "3003986",
-      "home": "纽卡斯尔联",
-      "away": "桑德兰",
-      "kickoff_display": "2026-12-06 22:00",
-      "company_ids": [
-        "3"
-      ],
-      "canonical_match_id": "espn:401878748",
-      "home_id": "newcastle",
-      "away_id": "sunderland",
-      "independent_fixture_kickoff_at": "2026-12-06T14:00:00Z",
-      "mapping_source_evidence": {
-        "url": "https://bf.titan007.com/football/Next_20261206.htm",
-        "checked_at_utc": "2026-11-30T08:54:06.816637+00:00",
-        "status": "ok",
-        "http_status": 200,
-        "captured_at_utc": "2026-11-30T08:54:07.903764+00:00",
-        "candidate_count": 3,
-        "content_sha256": "6380e0debb655556b96b3025cdb1ac1df52d5b168b6e62d61d8cbc92f0f7be5e"
-      },
-      "independent_fixture_last_seen_at": "2026-11-30T04:30:21.665828Z",
-      "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
-    },
-    {
-      "provider_event_id": "3003983",
-      "home": "埃弗顿",
-      "away": "富勒姆",
-      "kickoff_display": "2026-12-06 22:00",
-      "company_ids": [
-        "3"
-      ],
-      "canonical_match_id": "espn:401879212",
-      "home_id": "everton",
-      "away_id": "fulham",
-      "independent_fixture_kickoff_at": "2026-12-06T14:00:00Z",
-      "mapping_source_evidence": {
-        "url": "https://bf.titan007.com/football/Next_20261206.htm",
-        "checked_at_utc": "2026-11-30T08:54:06.816637+00:00",
-        "status": "ok",
-        "http_status": 200,
-        "captured_at_utc": "2026-11-30T08:54:07.903764+00:00",
-        "candidate_count": 3,
-        "content_sha256": "6380e0debb655556b96b3025cdb1ac1df52d5b168b6e62d61d8cbc92f0f7be5e"
-      },
-      "independent_fixture_last_seen_at": "2026-11-30T04:30:21.665828Z",
-      "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
-    },
-    {
-      "provider_event_id": "3003988",
-      "home": "托特纳姆热刺",
-      "away": "阿森纳",
-      "kickoff_display": "2026-12-07 00:30",
-      "company_ids": [
-        "3"
-      ],
-      "canonical_match_id": "espn:401879209",
-      "home_id": "tottenham",
-      "away_id": "arsenal",
-      "independent_fixture_kickoff_at": "2026-12-06T16:30:00Z",
-      "mapping_source_evidence": {
-        "url": "https://bf.titan007.com/football/Next_20261206.htm",
-        "checked_at_utc": "2026-11-30T08:54:06.816637+00:00",
-        "status": "ok",
-        "http_status": 200,
-        "captured_at_utc": "2026-11-30T08:54:07.903764+00:00",
-        "candidate_count": 3,
-        "content_sha256": "6380e0debb655556b96b3025cdb1ac1df52d5b168b6e62d61d8cbc92f0f7be5e"
-      },
-      "independent_fixture_last_seen_at": "2026-11-30T04:30:21.665828Z",
+      "independent_fixture_last_seen_at": "2026-12-01T12:11:05.634750Z",
       "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
     },
     {
@@ -1230,14 +1159,14 @@
       "independent_fixture_kickoff_at": "2026-12-02T19:30:00Z",
       "mapping_source_evidence": {
         "url": "https://bf.titan007.com/football/Next_20261202.htm",
-        "checked_at_utc": "2026-11-30T08:54:01.419938+00:00",
+        "checked_at_utc": "2026-12-01T16:31:46.799623+00:00",
         "status": "ok",
         "http_status": 200,
-        "captured_at_utc": "2026-11-30T08:54:02.458805+00:00",
+        "captured_at_utc": "2026-12-01T16:31:48.602679+00:00",
         "candidate_count": 8,
-        "content_sha256": "9712bc89a85b31b57d4a65af74e76795b5141db379259b0c65a02bfb5e765698"
+        "content_sha256": "3bbfb1d9bcb688e8fd4ee1e053f770b50661f4fcb1bb91a8f469e58fc8377d67"
       },
-      "independent_fixture_last_seen_at": "2026-11-30T04:30:21.665828Z",
+      "independent_fixture_last_seen_at": "2026-12-01T12:11:05.634750Z",
       "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
     },
     {
@@ -1254,14 +1183,14 @@
       "independent_fixture_kickoff_at": "2026-12-02T19:30:00Z",
       "mapping_source_evidence": {
         "url": "https://bf.titan007.com/football/Next_20261202.htm",
-        "checked_at_utc": "2026-11-30T08:54:01.419938+00:00",
+        "checked_at_utc": "2026-12-01T16:31:46.799623+00:00",
         "status": "ok",
         "http_status": 200,
-        "captured_at_utc": "2026-11-30T08:54:02.458805+00:00",
+        "captured_at_utc": "2026-12-01T16:31:48.602679+00:00",
         "candidate_count": 8,
-        "content_sha256": "9712bc89a85b31b57d4a65af74e76795b5141db379259b0c65a02bfb5e765698"
+        "content_sha256": "3bbfb1d9bcb688e8fd4ee1e053f770b50661f4fcb1bb91a8f469e58fc8377d67"
       },
-      "independent_fixture_last_seen_at": "2026-11-30T04:30:21.665828Z",
+      "independent_fixture_last_seen_at": "2026-12-01T12:11:05.634750Z",
       "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
     },
     {
@@ -1278,101 +1207,125 @@
       "independent_fixture_kickoff_at": "2026-12-02T19:30:00Z",
       "mapping_source_evidence": {
         "url": "https://bf.titan007.com/football/Next_20261202.htm",
-        "checked_at_utc": "2026-11-30T08:54:01.419938+00:00",
+        "checked_at_utc": "2026-12-01T16:31:46.799623+00:00",
         "status": "ok",
         "http_status": 200,
-        "captured_at_utc": "2026-11-30T08:54:02.458805+00:00",
+        "captured_at_utc": "2026-12-01T16:31:48.602679+00:00",
         "candidate_count": 8,
-        "content_sha256": "9712bc89a85b31b57d4a65af74e76795b5141db379259b0c65a02bfb5e765698"
+        "content_sha256": "3bbfb1d9bcb688e8fd4ee1e053f770b50661f4fcb1bb91a8f469e58fc8377d67"
       },
-      "independent_fixture_last_seen_at": "2026-11-30T04:30:21.665828Z",
+      "independent_fixture_last_seen_at": "2026-12-01T12:11:05.634750Z",
+      "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+    },
+    {
+      "provider_event_id": "3003967",
+      "home": "诺丁汉森林",
+      "away": "切尔西",
+      "kickoff_display": "2026-11-28 04:00",
+      "company_ids": [
+        "3"
+      ],
+      "canonical_match_id": "espn:401879225",
+      "home_id": "nottingham-forest",
+      "away_id": "chelsea",
+      "independent_fixture_kickoff_at": "2026-11-27T20:00:00Z",
+      "mapping_source_evidence": {
+        "url": "https://bf.titan007.com/football/Next_20261127.htm",
+        "checked_at_utc": "2026-12-01T16:31:39.035846+00:00",
+        "status": "ok",
+        "http_status": 200,
+        "captured_at_utc": "2026-12-01T16:31:41.175302+00:00",
+        "candidate_count": 1,
+        "content_sha256": "e4034f6a43924eca383473e58f9e6240a015606b439988e7fbaa8793df146424"
+      },
+      "independent_fixture_last_seen_at": "2026-11-28T04:56:51.053396Z",
       "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
     }
   ],
   "results": [
     {
+      "provider_event_id": "3003970",
+      "match_id": "espn:401878751",
+      "captured_at_utc": "2026-12-01T16:32:13.389656+00:00",
+      "status": "summary_identity_or_opening_failed",
+      "archive_path": "data/f4/titan-history/observations/3003970/20261201T163139-aab2b78704425883e3f4.json",
+      "company_history_counts": {}
+    },
+    {
+      "provider_event_id": "3003977",
+      "match_id": "espn:401879217",
+      "captured_at_utc": "2026-12-01T16:32:13.390109+00:00",
+      "status": "summary_identity_or_opening_failed",
+      "archive_path": "data/f4/titan-history/observations/3003977/20261201T163139-bce11d5237b188fefa71.json",
+      "company_history_counts": {}
+    },
+    {
+      "provider_event_id": "3003969",
+      "match_id": "espn:401879223",
+      "captured_at_utc": "2026-12-01T16:32:13.390366+00:00",
+      "status": "summary_identity_or_opening_failed",
+      "archive_path": "data/f4/titan-history/observations/3003969/20261201T163139-e36c865e718ec7e8fa89.json",
+      "company_history_counts": {}
+    },
+    {
+      "provider_event_id": "3003971",
+      "match_id": "espn:401878750",
+      "captured_at_utc": "2026-12-01T16:32:13.390572+00:00",
+      "status": "summary_identity_or_opening_failed",
+      "archive_path": "data/f4/titan-history/observations/3003971/20261201T163139-7dcd90150a6b814dc58f.json",
+      "company_history_counts": {}
+    },
+    {
+      "provider_event_id": "3003975",
+      "match_id": "espn:401879219",
+      "captured_at_utc": "2026-12-01T16:32:13.390819+00:00",
+      "status": "summary_identity_or_opening_failed",
+      "archive_path": "data/f4/titan-history/observations/3003975/20261201T163139-5e751f2af990926547a4.json",
+      "company_history_counts": {}
+    },
+    {
       "provider_event_id": "3003973",
       "match_id": "espn:401879221",
-      "captured_at_utc": "2026-11-30T08:54:19.420593+00:00",
+      "captured_at_utc": "2026-12-01T16:32:13.390997+00:00",
       "status": "summary_identity_or_opening_failed",
-      "archive_path": "data/f4/titan-history/observations/3003973/20261130T085351-1cbe727fe93739a821b5.json",
-      "company_history_counts": {}
-    },
-    {
-      "provider_event_id": "3003980",
-      "match_id": "espn:401879215",
-      "captured_at_utc": "2026-11-30T08:54:19.421323+00:00",
-      "status": "summary_identity_or_opening_failed",
-      "archive_path": "data/f4/titan-history/observations/3003980/20261130T085351-c9503d32677d1a1fa08e.json",
-      "company_history_counts": {}
-    },
-    {
-      "provider_event_id": "3003987",
-      "match_id": "espn:401878747",
-      "captured_at_utc": "2026-11-30T08:54:19.421650+00:00",
-      "status": "summary_identity_or_opening_failed",
-      "archive_path": "data/f4/titan-history/observations/3003987/20261130T085351-bd588f39f287f3e5fa21.json",
-      "company_history_counts": {}
-    },
-    {
-      "provider_event_id": "3003981",
-      "match_id": "espn:401879214",
-      "captured_at_utc": "2026-11-30T08:54:19.421865+00:00",
-      "status": "summary_identity_or_opening_failed",
-      "archive_path": "data/f4/titan-history/observations/3003981/20261130T085351-b1b0967adb17d837c62d.json",
-      "company_history_counts": {}
-    },
-    {
-      "provider_event_id": "3003986",
-      "match_id": "espn:401878748",
-      "captured_at_utc": "2026-11-30T08:54:19.422081+00:00",
-      "status": "summary_identity_or_opening_failed",
-      "archive_path": "data/f4/titan-history/observations/3003986/20261130T085351-33f67904c2127b16f15d.json",
-      "company_history_counts": {}
-    },
-    {
-      "provider_event_id": "3003983",
-      "match_id": "espn:401879212",
-      "captured_at_utc": "2026-11-30T08:54:19.422265+00:00",
-      "status": "summary_identity_or_opening_failed",
-      "archive_path": "data/f4/titan-history/observations/3003983/20261130T085351-a3d62806bc23fe67de4a.json",
-      "company_history_counts": {}
-    },
-    {
-      "provider_event_id": "3003988",
-      "match_id": "espn:401879209",
-      "captured_at_utc": "2026-11-30T08:54:19.422436+00:00",
-      "status": "summary_identity_or_opening_failed",
-      "archive_path": "data/f4/titan-history/observations/3003988/20261130T085351-a9a8dc71278afb5c9e84.json",
+      "archive_path": "data/f4/titan-history/observations/3003973/20261201T163139-1d1f10b045d27f8fd375.json",
       "company_history_counts": {}
     },
     {
       "provider_event_id": "3003976",
       "match_id": "espn:401879218",
-      "captured_at_utc": "2026-11-30T08:54:19.422609+00:00",
+      "captured_at_utc": "2026-12-01T16:32:13.391167+00:00",
       "status": "summary_identity_or_opening_failed",
-      "archive_path": "data/f4/titan-history/observations/3003976/20261130T085351-875f96e001197c0bd5ce.json",
+      "archive_path": "data/f4/titan-history/observations/3003976/20261201T163139-e09ccb175e95c3b3b60d.json",
       "company_history_counts": {}
     },
     {
       "provider_event_id": "3003974",
       "match_id": "espn:401879220",
-      "captured_at_utc": "2026-11-30T08:54:19.422920+00:00",
+      "captured_at_utc": "2026-12-01T16:32:13.391330+00:00",
       "status": "summary_identity_or_opening_failed",
-      "archive_path": "data/f4/titan-history/observations/3003974/20261130T085351-9f3affa32bd971ce6731.json",
+      "archive_path": "data/f4/titan-history/observations/3003974/20261201T163139-2a029b4ad1bd7d1823a6.json",
       "company_history_counts": {}
     },
     {
       "provider_event_id": "3003972",
       "match_id": "espn:401879222",
-      "captured_at_utc": "2026-11-30T08:54:19.423286+00:00",
+      "captured_at_utc": "2026-12-01T16:32:13.391490+00:00",
       "status": "summary_identity_or_opening_failed",
-      "archive_path": "data/f4/titan-history/observations/3003972/20261130T085351-d24ca05fa6c82472ef39.json",
+      "archive_path": "data/f4/titan-history/observations/3003972/20261201T163139-910719bc239a69b0de0f.json",
+      "company_history_counts": {}
+    },
+    {
+      "provider_event_id": "3003967",
+      "match_id": "espn:401879225",
+      "captured_at_utc": "2026-12-01T16:32:13.391733+00:00",
+      "status": "summary_identity_or_opening_failed",
+      "archive_path": "data/f4/titan-history/observations/3003967/20261201T163139-8a142b8442ef6e1dc256.json",
       "company_history_counts": {}
     }
   ],
-  "finished_at_utc": "2026-11-30T08:54:19.425480+00:00",
+  "finished_at_utc": "2026-12-01T16:32:13.391924+00:00",
   "planned": 10,
   "reconciled": 0,
-  "deferred_by_daily_budget": 21
+  "deferred_by_daily_budget": 20
 }
