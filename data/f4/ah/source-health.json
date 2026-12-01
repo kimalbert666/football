@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-11-30T04:30:23.439492Z",
+  "checked_at": "2026-12-01T07:10:10.188390Z",
   "markets": {},
   "sources": [
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/bookmakers",
       "status": "ok",
-      "captured_at": "2026-11-30T04:30:22.524652Z",
+      "captured_at": "2026-12-01T07:10:09.199749Z",
       "content_sha256": "fc8e1504c438752e17d383cd25144da69e6631b05dc6bd6ba5350ca0c57bd394"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/health",
       "status": "ok",
-      "captured_at": "2026-11-30T04:30:23.018723Z",
-      "content_sha256": "b8da98348642d0dd353c53b0b6ecb198744c02dc0a0d9328c7f42c1e83a3f95c"
+      "captured_at": "2026-12-01T07:10:09.730427Z",
+      "content_sha256": "5fb3e038ca4f7223ea078fcdaaae92e710e7856b2ae3609eb119da32b4e1540e"
     },
     {
       "name": "infersports-crown-ah-quotes",
@@ -25,11 +25,11 @@
       "name": "hkjc-direct-ah",
       "url": "https://info.cld.hkjc.com/graphql/base/",
       "status": "ok",
-      "captured_at": "2026-11-30T04:30:23.435585Z",
-      "response_at": "2026-11-30T04:30:23Z",
-      "content_sha256": "6fed717bae75704f10ad107ac7a9034d28e20af6055deececdb172482a5255d5",
-      "match_count": 42,
-      "epl_match_count": 1
+      "captured_at": "2026-12-01T07:10:10.182590Z",
+      "response_at": "2026-12-01T07:10:10Z",
+      "content_sha256": "83b568ce25e63f2d41d0cead652a0a24ac4a5de3973e56ad950b2bc8fd88ced9",
+      "match_count": 87,
+      "epl_match_count": 10
     }
   ],
   "problems": [],
@@ -40,9 +40,9 @@
   "primary_provider_health": {
     "status": "ok",
     "feed_live": true,
-    "as_of": "2026-11-30T04:30:14Z",
+    "as_of": "2026-12-01T07:10:01Z",
     "as_of_stale": false,
-    "checked_at": "2026-11-30T04:30:23.018723Z"
+    "checked_at": "2026-12-01T07:10:09.730427Z"
   },
   "fallback_matches": [],
   "unresolved_matches": [],

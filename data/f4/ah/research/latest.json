@@ -1,14 +1,14 @@
 {
   "schema_version": "f4-ah-research-v2",
   "status": "insufficient_data",
-  "created_at": "2026-11-01T01:02:48.681216+00:00",
+  "created_at": "2026-12-01T07:10:10.233674+00:00",
   "weight": 0,
   "auto_promote": false,
-  "input_rows": 36,
-  "accepted_matches": 36,
+  "input_rows": 59,
+  "accepted_matches": 59,
   "rejected_rows": [],
   "duplicate_snapshots_removed": 0,
-  "data_sha256": "e0900b6fd51b5a58fabd0418e568a628fe2b2f33aa2fb281c0b468dc6b278883",
+  "data_sha256": "3646bd16bc689f16b562f0c4f2aa7f8a7305d21ba7f4b4416f9de336fb2b8bf2",
   "minimum_samples": {
     "train": 120,
     "validation": 40,
@@ -20,7 +20,7 @@
       "validation": 0
     },
     "train": {
-      "count": 17,
+      "count": 37,
       "match_ids": [
         "espn:401879268",
         "espn:401878772",
@@ -38,14 +38,7 @@
         "espn:401879260",
         "espn:401879261",
         "espn:401879263",
-        "espn:401878769"
-      ],
-      "kickoff_from": "2026-10-10T11:30:00Z",
-      "kickoff_to": "2026-10-18T15:30:00Z"
-    },
-    "validation": {
-      "count": 11,
-      "match_ids": [
+        "espn:401878769",
         "espn:401879257",
         "espn:401879253",
         "espn:401879256",
@@ -56,14 +49,7 @@
         "espn:401878766",
         "espn:401879252",
         "espn:401879254",
-        "espn:401878764"
-      ],
-      "kickoff_from": "2026-10-19T19:00:00Z",
-      "kickoff_to": "2026-10-25T16:30:00Z"
-    },
-    "test": {
-      "count": 8,
-      "match_ids": [
+        "espn:401878764",
         "espn:401879248",
         "espn:401878763",
         "espn:401879245",
@@ -71,10 +57,47 @@
         "espn:401879249",
         "espn:401879251",
         "espn:401878761",
-        "espn:401879250"
+        "espn:401879250",
+        "espn:401879246"
       ],
-      "kickoff_from": "2026-10-31T12:30:00Z",
-      "kickoff_to": "2026-10-31T20:00:00Z"
+      "kickoff_from": "2026-10-10T11:30:00Z",
+      "kickoff_to": "2026-11-01T16:30:00Z"
+    },
+    "validation": {
+      "count": 2,
+      "match_ids": [
+        "espn:401878762",
+        "espn:401879242"
+      ],
+      "kickoff_from": "2026-11-02T20:00:00Z",
+      "kickoff_to": "2026-11-06T20:00:00Z"
+    },
+    "test": {
+      "count": 20,
+      "match_ids": [
+        "espn:401879233",
+        "espn:401878754",
+        "espn:401878756",
+        "espn:401879235",
+        "espn:401879236",
+        "espn:401879238",
+        "espn:401879232",
+        "espn:401879234",
+        "espn:401878755",
+        "espn:401879237",
+        "espn:401879225",
+        "espn:401879226",
+        "espn:401879227",
+        "espn:401878752",
+        "espn:401879229",
+        "espn:401879224",
+        "espn:401879228",
+        "espn:401879230",
+        "espn:401879231",
+        "espn:401878753"
+      ],
+      "kickoff_from": "2026-11-21T12:30:00Z",
+      "kickoff_to": "2026-11-29T16:30:00Z"
     }
   },
   "candidates": {
@@ -83,9 +106,9 @@
       "weight": 0,
       "reason": "insufficient chronological samples with required features",
       "counts": {
-        "train": 17,
-        "validation": 11,
-        "test": 8
+        "train": 37,
+        "validation": 2,
+        "test": 20
       },
       "feature_names": [
         "home_handicap",
@@ -118,9 +141,9 @@
       "weight": 0,
       "reason": "insufficient chronological samples with required features",
       "counts": {
-        "train": 9,
-        "validation": 11,
-        "test": 8
+        "train": 29,
+        "validation": 2,
+        "test": 20
       },
       "feature_names": [
         "home_handicap",
@@ -187,9 +210,9 @@
       "weight": 0,
       "reason": "insufficient chronological samples with required features",
       "counts": {
-        "train": 14,
-        "validation": 11,
-        "test": 8
+        "train": 34,
+        "validation": 2,
+        "test": 20
       },
       "feature_names": [
         "home_handicap",
@@ -264,8 +287,8 @@
     10.0
   ],
   "common_test_comparisons": {},
-  "evaluated_at": "2026-11-01T01:02:48.691392Z",
-  "research_month": "2026-11",
+  "evaluated_at": "2026-12-01T07:10:10.250393Z",
+  "research_month": "2026-12",
   "prospective_evidence": false,
   "automatic_promotion": false,
   "note": "Rolling retrospective model development, not proof of a prospective advantage"

@@ -1,25 +1,19 @@
 {
-  "checked_at": "2026-11-30T04:30:23.530937Z",
+  "checked_at": "2026-12-01T07:10:10.267746Z",
   "status": "checked",
   "sources": {
     "strength": {
-      "available_for_historical_decisions": false,
-      "coverage_scope": "all_past_dates_in_espn_declared_current_season_calendar",
-      "metadata_source": {
-        "captured_at": "2026-11-30T00:04:15.785860Z",
-        "content_sha256": "61aba76fbe8272b01b69f2d9267f94b0ac830ef026280f3e883cbce7b52045ae",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130"
-      },
-      "method": "verified-espn-season-results-elo-k20-ha60-v1",
-      "missing_dates": [],
-      "observed_at": "2026-11-30T00:04:15.963567Z",
-      "problems": [],
-      "rated_requested_fixtures": 26,
-      "requested_dates": 38,
-      "requested_fixtures": 26,
-      "result_count": 120,
       "schema": "f4-strength-observed-v1",
+      "method": "verified-espn-season-results-elo-k20-ha60-v1",
+      "status": "ready",
+      "coverage_scope": "all_past_dates_in_espn_declared_current_season_calendar",
+      "available_for_historical_decisions": false,
+      "problems": [],
       "season": {
+        "year": 2026,
+        "start_at": "2026-06-01T04:00:00Z",
+        "end_at": "2027-06-01T03:59:00Z",
+        "name": "2026-27 English Premier League",
         "days": [
           "20260821",
           "20260822",
@@ -58,33 +52,42 @@
           "20261123",
           "20261127",
           "20261128",
-          "20261129"
-        ],
-        "end_at": "2027-06-01T03:59:00Z",
-        "name": "2026-27 English Premier League",
-        "start_at": "2026-06-01T04:00:00Z",
-        "year": 2026
+          "20261129",
+          "20261201"
+        ]
       },
-      "snapshot_path": "data/f4/strength/snapshots/2a263cfacadba9436aa4000e28fd810f1784fa6c8e37077a09dac492c83c134a.json",
-      "snapshot_sha256": "2a263cfacadba9436aa4000e28fd810f1784fa6c8e37077a09dac492c83c134a",
-      "status": "ready",
+      "metadata_source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201",
+        "captured_at": "2026-12-01T07:10:10.322385Z",
+        "content_sha256": "cf60366da6fdbd88aca4466952b39ae1fd9050df040ddfb63f43235888a10a32"
+      },
+      "observed_at": "2026-12-01T07:10:10.398927Z",
+      "requested_dates": 39,
+      "verified_dates": 39,
+      "missing_dates": [],
+      "snapshot_path": "data/f4/strength/snapshots/47464e8cfaaa0ad2f3617fadab152eaebbbd1cc94f69ad4a0440eba10800aaf1.json",
+      "snapshot_sha256": "47464e8cfaaa0ad2f3617fadab152eaebbbd1cc94f69ad4a0440eba10800aaf1",
+      "result_count": 120,
       "teams": 20,
       "teams_with_five_games": 20,
-      "verified_dates": 38,
-      "refresh": "cached_same_utc_day"
+      "requested_fixtures": 20,
+      "rated_requested_fixtures": 20
     },
     "context": {
-      "model_feature_status": "context_only_not_used_in_current_M1_M2_M3",
-      "observed_at": "2026-11-30T00:04:17.959534Z",
-      "problems": [
-        "Understat lagged xG missing or unverified: Expecting value: line 1 column 1 (char 0)"
-      ],
-      "requested_clubs": 20,
       "schema": "f4-prematch-context-observed-v1",
+      "status": "ready",
+      "observed_at": "2026-12-01T07:10:12.686550Z",
       "season_year": 2026,
-      "snapshot_path": "data/f4/context/snapshots/873e0b6f8b9d27e9507bec9228302819d75c34b5feed9f966eae8a5e4b535384.json",
-      "snapshot_sha256": "873e0b6f8b9d27e9507bec9228302819d75c34b5feed9f966eae8a5e4b535384",
+      "snapshot_sha256": "8b40ee8e23122155a9a4955fd3a769e353c9123535b8c759f06a4ca1d7c0bdb3",
+      "snapshot_path": "data/f4/context/snapshots/8b40ee8e23122155a9a4955fd3a769e353c9123535b8c759f06a4ca1d7c0bdb3.json",
+      "teams_xg": 0,
+      "teams_availability": 20,
+      "teams_club_schedule": 20,
+      "requested_clubs": 20,
+      "unresolved_clubs": [],
       "source_statuses": {
+        "fpl": "available",
+        "understat": "unavailable",
         "espn-rest:arsenal": "available",
         "espn-rest:aston-villa": "available",
         "espn-rest:bournemouth": "available",
@@ -104,65 +107,32 @@
         "espn-rest:newcastle": "available",
         "espn-rest:nottingham-forest": "available",
         "espn-rest:sunderland": "available",
-        "espn-rest:tottenham": "available",
-        "fpl": "available",
-        "understat": "unavailable"
+        "espn-rest:tottenham": "available"
       },
-      "status": "ready",
-      "teams_availability": 20,
-      "teams_club_schedule": 20,
-      "teams_xg": 0,
-      "unresolved_clubs": [],
-      "refresh": "cached_same_utc_day"
+      "problems": [
+        "Understat lagged xG missing or unverified: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "model_feature_status": "context_only_not_used_in_current_M1_M2_M3"
     },
     "first_observed_quotes": {
-      "status": "cached",
-      "checked_at": "2026-11-30T00:04:18.203123Z",
+      "status": "partial",
+      "checked_at": "2026-12-01T07:10:12.873263Z",
       "due_fixtures": 20,
-      "new_records": 0,
-      "saved_matches": [],
-      "stored_first_observations": 60,
+      "new_records": 10,
+      "saved_matches": [
+        "espn:401879221",
+        "espn:401879218",
+        "espn:401879219",
+        "espn:401879220",
+        "espn:401879222",
+        "espn:401878750",
+        "espn:401878751",
+        "espn:401879217",
+        "espn:401879223",
+        "espn:401878749"
+      ],
+      "stored_first_observations": 70,
       "missing": [
-        {
-          "match_id": "espn:401879221",
-          "reason": "missing Asian handicap quote"
-        },
-        {
-          "match_id": "espn:401879218",
-          "reason": "missing Asian handicap quote"
-        },
-        {
-          "match_id": "espn:401879219",
-          "reason": "missing Asian handicap quote"
-        },
-        {
-          "match_id": "espn:401879220",
-          "reason": "missing Asian handicap quote"
-        },
-        {
-          "match_id": "espn:401879222",
-          "reason": "missing Asian handicap quote"
-        },
-        {
-          "match_id": "espn:401878750",
-          "reason": "missing Asian handicap quote"
-        },
-        {
-          "match_id": "espn:401878751",
-          "reason": "missing Asian handicap quote"
-        },
-        {
-          "match_id": "espn:401879217",
-          "reason": "missing Asian handicap quote"
-        },
-        {
-          "match_id": "espn:401879223",
-          "reason": "missing Asian handicap quote"
-        },
-        {
-          "match_id": "espn:401878749",
-          "reason": "missing Asian handicap quote"
-        },
         {
           "match_id": "espn:401879213",
           "reason": "missing Asian handicap quote"
@@ -206,16 +176,6 @@
       ],
       "provider_faults": {},
       "source_problems": [
-        "espn:401879221: HKJC AH unavailable (unique EPL identity not published or not matched)",
-        "espn:401879218: HKJC AH unavailable (unique EPL identity not published or not matched)",
-        "espn:401879219: HKJC AH unavailable (unique EPL identity not published or not matched)",
-        "espn:401879220: HKJC AH unavailable (unique EPL identity not published or not matched)",
-        "espn:401879222: HKJC AH unavailable (unique EPL identity not published or not matched)",
-        "espn:401878750: HKJC AH unavailable (unique EPL identity not published or not matched)",
-        "espn:401878751: HKJC AH unavailable (unique EPL identity not published or not matched)",
-        "espn:401879217: HKJC AH unavailable (unique EPL identity not published or not matched)",
-        "espn:401879223: HKJC AH unavailable (unique EPL identity not published or not matched)",
-        "espn:401878749: HKJC AH unavailable (unique EPL identity not published or not matched)",
         "espn:401879213: HKJC AH unavailable (unique EPL identity not published or not matched)",
         "espn:401879210: HKJC AH unavailable (unique EPL identity not published or not matched)",
         "espn:401879211: HKJC AH unavailable (unique EPL identity not published or not matched)",
@@ -231,5 +191,5 @@
       "opening_certified": false
     }
   },
-  "completed_at": "2026-11-30T04:30:23.533252Z"
+  "completed_at": "2026-12-01T07:10:12.873709Z"
 }

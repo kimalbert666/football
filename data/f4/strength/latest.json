@@ -2,17 +2,17 @@
   "available_for_historical_decisions": false,
   "coverage_scope": "all_past_dates_in_espn_declared_current_season_calendar",
   "metadata_source": {
-    "captured_at": "2026-11-30T00:04:15.785860Z",
-    "content_sha256": "61aba76fbe8272b01b69f2d9267f94b0ac830ef026280f3e883cbce7b52045ae",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130"
+    "captured_at": "2026-12-01T07:10:10.322385Z",
+    "content_sha256": "cf60366da6fdbd88aca4466952b39ae1fd9050df040ddfb63f43235888a10a32",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201"
   },
   "method": "verified-espn-season-results-elo-k20-ha60-v1",
   "missing_dates": [],
-  "observed_at": "2026-11-30T00:04:15.963567Z",
+  "observed_at": "2026-12-01T07:10:10.398927Z",
   "problems": [],
-  "rated_requested_fixtures": 26,
-  "requested_dates": 38,
-  "requested_fixtures": 26,
+  "rated_requested_fixtures": 20,
+  "requested_dates": 39,
+  "requested_fixtures": 20,
   "result_count": 120,
   "schema": "f4-strength-observed-v1",
   "season": {
@@ -54,17 +54,18 @@
       "20261123",
       "20261127",
       "20261128",
-      "20261129"
+      "20261129",
+      "20261201"
     ],
     "end_at": "2027-06-01T03:59:00Z",
     "name": "2026-27 English Premier League",
     "start_at": "2026-06-01T04:00:00Z",
     "year": 2026
   },
-  "snapshot_path": "data/f4/strength/snapshots/2a263cfacadba9436aa4000e28fd810f1784fa6c8e37077a09dac492c83c134a.json",
-  "snapshot_sha256": "2a263cfacadba9436aa4000e28fd810f1784fa6c8e37077a09dac492c83c134a",
+  "snapshot_path": "data/f4/strength/snapshots/47464e8cfaaa0ad2f3617fadab152eaebbbd1cc94f69ad4a0440eba10800aaf1.json",
+  "snapshot_sha256": "47464e8cfaaa0ad2f3617fadab152eaebbbd1cc94f69ad4a0440eba10800aaf1",
   "status": "ready",
   "teams": 20,
   "teams_with_five_games": 20,
-  "verified_dates": 38
+  "verified_dates": 39
 }
