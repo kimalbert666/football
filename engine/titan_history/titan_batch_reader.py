@@ -25,6 +25,7 @@ PROJECTION = (DOM_PROJECTION.replace('(scope) => {', '({scope, home, away}) => {
 
 
 RECONCILED_STATUSES = {'displayed_history_reconciled', 'displayed_history_reconciled_with_exclusions'}
+TABLE_RENDER_WAIT_SECONDS = 4
 
 
 def archive_acceptance(archive):
@@ -89,7 +90,7 @@ async def read_page(context, url, scope, fixture):
     meta = {'url': url, 'checked_at_utc': stamp(), 'transport_ok': False,
             'transport': 'default_playwright_chromium', 'navigation_attempts': 1}
     try:
-        response = await page.goto(url, wait_until='domcontentloaded', timeout=40000)
+        response = await page.goto(url, wait_until='domcontentloaded', timeout=35000)
         status = response.status if response else None
         meta.update(http_status=status, final_url=page.url)
         denial = restriction_reason(status, {})
@@ -99,13 +100,27 @@ async def read_page(context, url, scope, fixture):
         if not same_destination(url, page.url):
             meta['error'] = 'unexpected_navigation_destination'
             return meta, None
-        projection = await page.evaluate(PROJECTION, {'scope': scope, 'home': fixture['home'], 'away': fixture['away']})
-        meta.update(captured_at_utc=stamp(), page_title=projection.get('title'),
-                    visible_row_count=projection.get('row_count', 0))
-        denial = restriction_reason(status, projection)
-        if denial:
-            meta['stop_reason'] = denial
-            return meta, None
+        args = {'scope': scope, 'home': fixture['home'], 'away': fixture['away']}
+        clock = asyncio.get_running_loop().time
+        render_deadline = clock() + TABLE_RENDER_WAIT_SECONDS
+        # The visible quote rows may render after the initial page markup.
+        while True:
+            projection = await page.evaluate(PROJECTION, args)
+            row_count = projection.get('row_count', 0)
+            meta.update(captured_at_utc=stamp(), final_url=page.url,
+                        page_title=projection.get('title'), visible_row_count=row_count)
+            denial = restriction_reason(status, projection)
+            if scope == 'history' and not row_count and '登录免费查看数据' in projection.get('body', ''):
+                denial = denial or 'history_login_required'
+            if denial:
+                meta['stop_reason'] = denial
+                return meta, None
+            if not same_destination(url, page.url):
+                meta['error'] = 'unexpected_navigation_destination'
+                return meta, None
+            if status != 200 or row_count or clock() >= render_deadline:
+                break
+            await asyncio.sleep(0.25)
         if status != 200 or not projection.get('table_found'):
             meta['error'] = 'expected_quote_table_unavailable'
             return meta, None

@@ -140,10 +140,13 @@ def dispatch_continuation():
     return True
 
 
-def watch(root, *, max_minutes=300, arm_minutes=300, clock=lambda: datetime.now(timezone.utc),
+def watch(root, *, max_minutes=300, arm_minutes=300, scheduled_report=None,
+          clock=lambda: datetime.now(timezone.utc),
           sleeper=time.sleep, run=None, persist=checkpoint, dispatch=dispatch_continuation):
     if not 0 <= max_minutes <= 300 or not 0 <= arm_minutes <= 300:
         raise ValueError('worker duration/arming exceeds configured bounds')
+    if scheduled_report not in (None, 'daily', 'monthly'):
+        raise ValueError('unsupported scheduled report')
     started = clock()
     deadline = started + timedelta(minutes=max_minutes)
     prior = read(root / 'data/f4/status/watch-latest.json', {})
@@ -166,6 +169,14 @@ def watch(root, *, max_minutes=300, arm_minutes=300, clock=lambda: datetime.now(
         def run(path, command, *, clock):
             return cloud_run(path, command, clock=clock,
                              capture_checkpoint=early_capture_checkpoint)
+
+    def finish():
+        if scheduled_report and not status['continuation_requested']:
+            run(root, scheduled_report, clock=clock)
+            status['scheduled_report_completed'] = scheduled_report
+            save(status['state'])
+        persist(root)
+        return status
 
     # Immediate normal capture also refreshes today's/tomorrow's ESPN calendar.
     # Do this before slower result backfills so an already due window is first.
@@ -202,7 +213,8 @@ def watch(root, *, max_minutes=300, arm_minutes=300, clock=lambda: datetime.now(
     # Queued cron ticks can replace daily/monthly ticks while a worker is alive.
     # Catch up once when it cannot displace a window in the next ten minutes.
     settled = read(root / 'data/f4/status/last-settlement.json', {})
-    if ((not settled.get('checked_at') or clock() - instant(settled['checked_at']) >= timedelta(hours=20))
+    if (not scheduled_report
+            and (not settled.get('checked_at') or clock() - instant(settled['checked_at']) >= timedelta(hours=20))
             and (not targets or targets[0]['at'] > clock() + timedelta(minutes=10))):
         save('catching_up_settlement')
         run(root, 'daily', clock=clock)
@@ -212,8 +224,7 @@ def watch(root, *, max_minutes=300, arm_minutes=300, clock=lambda: datetime.now(
         targets = fixture_targets(root, clock())
     if not targets or targets[0]['at'] > clock() + timedelta(minutes=arm_minutes):
         save('no_nearby_unrecorded_window')
-        persist(root)
-        return status
+        return finish()
     last_refresh = clock()
     failures = 0
     while clock() < deadline:
@@ -272,20 +283,21 @@ def watch(root, *, max_minutes=300, arm_minutes=300, clock=lambda: datetime.now(
             persist(root)
             status['continuation_requested'] = dispatch()
         save('duration_limit')
-    persist(root)
-    return status
+    return finish()
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=ROOT)
     parser.add_argument('--max-minutes', type=float, default=300)
+    parser.add_argument('--scheduled-report', choices=('daily', 'monthly'),
+                        help='Run the scheduled report after capture windows are clear')
     parser.add_argument('--save-only', action='store_true', help='Persist records without capture or notice delivery')
     args = parser.parse_args()
     if args.save_only:
         checkpoint(args.root, publish_notice=False)
     else:
-        watch(args.root, max_minutes=args.max_minutes)
+        watch(args.root, max_minutes=args.max_minutes, scheduled_report=args.scheduled_report)
 
 
 if __name__ == '__main__':

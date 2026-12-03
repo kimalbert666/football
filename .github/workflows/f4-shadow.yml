@@ -36,6 +36,7 @@ jobs:
       PYTHONUTF8: '1'
       TZ: UTC
       GH_TOKEN: ${{ github.token }}
+      F4_EVENT: ${{ github.event_name }}
       F4_COMMAND: ${{ inputs.command || (github.event.schedule == '43 23 * * *' && 'daily') || (github.event.schedule == '13 2 1 * *' && 'monthly') || 'capture' }}
     steps:
       - uses: actions/checkout@v4
@@ -61,6 +62,9 @@ jobs:
           mkdir -p .github/run-logs
           if [ "$F4_COMMAND" = capture ] || [ "$F4_COMMAND" = watch ]; then
             python -u engine/scripts/f4_watch.py 2>&1 | tee .github/run-logs/f4.log
+          elif [ "$F4_EVENT" = schedule ]; then
+            # Delayed report events can arrive inside a real odds window.
+            python -u engine/scripts/f4_watch.py --scheduled-report "$F4_COMMAND" 2>&1 | tee .github/run-logs/f4.log
           else
             python -u engine/scripts/f4_cloud.py "$F4_COMMAND" 2>&1 | tee .github/run-logs/f4.log
           fi

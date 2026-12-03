@@ -1,7 +1,39 @@
 import json
 from pathlib import Path
+from types import SimpleNamespace
 import unittest
-from titan_batch_reader import same_destination, validate_targets, prepare_archive, PROJECTION, archive_acceptance
+from unittest.mock import AsyncMock
+from titan_batch_reader import same_destination, validate_targets, prepare_archive, PROJECTION, archive_acceptance, read_page
+
+
+class BrowserRenderTests(unittest.IsolatedAsyncioTestCase):
+    async def test_waits_for_quote_rows_after_document_load(self):
+        url = 'https://vip.titan007.com/AsianOdds_n.aspx?id=42'
+        populated = {'table_found': True, 'row_count': 19}
+        page = SimpleNamespace(url=url, goto=AsyncMock(return_value=SimpleNamespace(status=200)),
+                               evaluate=AsyncMock(side_effect=[{'table_found': True, 'row_count': 0}, populated]),
+                               close=AsyncMock())
+        context = SimpleNamespace(new_page=AsyncMock(return_value=page))
+        meta, projection = await read_page(context, url, 'summary', {'home': 'A', 'away': 'B'})
+        self.assertEqual(projection, populated)
+        self.assertEqual(meta['visible_row_count'], 19)
+        self.assertTrue(meta['transport_ok'])
+        page.goto.assert_awaited_once()
+        page.close.assert_awaited_once()
+
+    async def test_stops_on_history_login_gate_after_document_load(self):
+        url = 'https://vip.titan007.com/changeDetail/handicap.aspx?id=42&companyID=3&l=0'
+        page = SimpleNamespace(url=url, goto=AsyncMock(return_value=SimpleNamespace(status=200)),
+                               evaluate=AsyncMock(side_effect=[{'table_found': True, 'row_count': 0},
+                                   {'table_found': False, 'row_count': 0, 'body': '登录免费查看数据'}]),
+                               close=AsyncMock())
+        context = SimpleNamespace(new_page=AsyncMock(return_value=page))
+        meta, projection = await read_page(context, url, 'history', {'home': 'A', 'away': 'B'})
+        self.assertIsNone(projection)
+        self.assertEqual(meta['stop_reason'], 'history_login_required')
+        self.assertFalse(meta['transport_ok'])
+        page.goto.assert_awaited_once()
+        page.close.assert_awaited_once()
 
 
 class BatchContractTests(unittest.TestCase):

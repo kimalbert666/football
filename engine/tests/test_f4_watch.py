@@ -140,6 +140,37 @@ def test_worker_holds_runner_and_captures_target_without_cron(setup):
     dispatch.assert_not_called()
 
 
+@pytest.mark.parametrize('report', ['daily', 'monthly'])
+def test_delayed_scheduled_report_captures_before_settlement(setup, report):
+    root, cfg, fixture = setup
+    cfg['windows'] = {'180': 20, '60': 10, '15': 5}
+    write(root / 'data/f4/config.json', {'asian_handicap': cfg})
+    later = {**fixture, 'match_id': 'espn:second-batch', 'kickoff_at': '2026-10-10T11:45:00Z'}
+    write(root / 'data/f4/fixtures/later.json', later)
+    clock = FakeClock('2026-10-10T10:00:00Z')
+    calls = []
+
+    def run(path, command, *, clock):
+        calls.append((command, clock()))
+        if command == 'capture':
+            saved = {(row['match_id'], row['horizon']) for row in load_observations(path)}
+            for match in (fixture, later):
+                horizon = stage(match, clock(), cfg)
+                if horizon and (match['match_id'], horizon) not in saved:
+                    observation(path, cfg, match, clock(), {'synthetic': True}, horizon)
+        else:
+            assert command == report
+            assert {(row['match_id'], row['horizon']) for row in load_observations(path)} == {
+                (match['match_id'], horizon) for match in (fixture, later) for horizon in ('T-60m', 'T-15m')
+            }
+
+    status = worker.watch(root, scheduled_report=report, clock=clock, sleeper=clock.sleep,
+                          run=run, persist=Mock(), dispatch=Mock())
+    assert calls[0] == ('capture', instant('2026-10-10T10:00:00Z'))
+    assert [at for command, at in calls if command == report] == [instant('2026-10-10T11:31:00Z')]
+    assert status['scheduled_report_completed'] == report
+
+
 def test_default_arming_fits_single_fixture_all_windows_in_one_worker(setup):
     root, cfg, fixture = setup
     cfg['windows'] = {'180': 20, '60': 10, '15': 5}
