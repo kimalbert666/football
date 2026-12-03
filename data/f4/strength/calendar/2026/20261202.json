@@ -1,0 +1,128 @@
+{
+  "day": "20261202",
+  "events_seen": 8,
+  "pending_results": [],
+  "record_sha256": "caa1ed25dbb1e31c0bdf8dc07ddaedba0a4e7b66e9a8a2dfb7638a84e029a49e",
+  "results": [
+    {
+      "away": "Crystal Palace",
+      "away_id": "crystal-palace",
+      "away_provider_id": "384",
+      "home": "Chelsea",
+      "home_id": "chelsea",
+      "home_provider_id": "363",
+      "kickoff_at": "2026-12-02T19:30:00Z",
+      "match_id": "espn:401879222",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "away": "Nottingham Forest",
+      "away_id": "nottingham-forest",
+      "away_provider_id": "393",
+      "home": "Hull City",
+      "home_id": "hull-city",
+      "home_provider_id": "306",
+      "kickoff_at": "2026-12-02T19:30:00Z",
+      "match_id": "espn:401879220",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "away": "Sunderland",
+      "away_id": "sunderland",
+      "away_provider_id": "366",
+      "home": "Liverpool",
+      "home_id": "liverpool",
+      "home_provider_id": "364",
+      "kickoff_at": "2026-12-02T19:30:00Z",
+      "match_id": "espn:401879219",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "away": "Leeds United",
+      "away_id": "leeds",
+      "away_provider_id": "357",
+      "home": "Manchester City",
+      "home_id": "man-city",
+      "home_provider_id": "382",
+      "kickoff_at": "2026-12-02T19:30:00Z",
+      "match_id": "espn:401879218",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "away": "Brighton & Hove Albion",
+      "away_id": "brighton",
+      "away_provider_id": "331",
+      "home": "AFC Bournemouth",
+      "home_id": "bournemouth",
+      "home_provider_id": "349",
+      "kickoff_at": "2026-12-02T20:15:00Z",
+      "match_id": "espn:401879223",
+      "score": [
+        0,
+        0
+      ]
+    },
+    {
+      "away": "Everton",
+      "away_id": "everton",
+      "away_provider_id": "368",
+      "home": "Aston Villa",
+      "home_id": "aston-villa",
+      "home_provider_id": "362",
+      "kickoff_at": "2026-12-02T20:15:00Z",
+      "match_id": "espn:401878751",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "away": "Arsenal",
+      "away_id": "arsenal",
+      "away_provider_id": "359",
+      "home": "Brentford",
+      "home_id": "brentford",
+      "home_provider_id": "337",
+      "kickoff_at": "2026-12-02T20:15:00Z",
+      "match_id": "espn:401878750",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "away": "Manchester United",
+      "away_id": "man-united",
+      "away_provider_id": "360",
+      "home": "Newcastle United",
+      "home_id": "newcastle",
+      "home_provider_id": "361",
+      "kickoff_at": "2026-12-02T20:15:00Z",
+      "match_id": "espn:401879217",
+      "score": [
+        2,
+        1
+      ]
+    }
+  ],
+  "schema": "f4-strength-observed-v1",
+  "season_year": 2026,
+  "source": {
+    "captured_at": "2026-12-03T04:11:06.498162Z",
+    "content_sha256": "69b57c2ea69b0bd9bb0ff00dffa7fa6e44791a5172361f8dbec5c23a075cd408",
+    "name": "espn",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202&limit=1000"
+  }
+}

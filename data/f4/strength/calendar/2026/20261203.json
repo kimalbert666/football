@@ -1,0 +1,21 @@
+{
+  "day": "20261203",
+  "events_seen": 1,
+  "pending_results": [
+    {
+      "kickoff_at": "2026-12-03T20:00:00Z",
+      "match_id": "espn:401878749",
+      "status": "scheduled"
+    }
+  ],
+  "record_sha256": "d91579431200ea848de1e5c1701d152fb4a67d374ed81d3de3cda4149dfa96d9",
+  "results": [],
+  "schema": "f4-strength-observed-v1",
+  "season_year": 2026,
+  "source": {
+    "captured_at": "2026-12-03T04:11:06.508073Z",
+    "content_sha256": "0c6f855eee96e3972df91b3dfe501d9aed27ef60e76c65dc7de486e2ef35d89f",
+    "name": "espn",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203&limit=1000"
+  }
+}

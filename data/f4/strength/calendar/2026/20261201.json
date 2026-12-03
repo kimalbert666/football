@@ -1,20 +1,29 @@
 {
   "day": "20261201",
   "events_seen": 1,
-  "pending_results": [
+  "pending_results": [],
+  "record_sha256": "31fbad940dffddb93692bd324b7ae3dfc602215cf886e5b221cbb359f66f484c",
+  "results": [
     {
+      "away": "Ipswich Town",
+      "away_id": "ipswich",
+      "away_provider_id": "373",
+      "home": "Coventry City",
+      "home_id": "coventry",
+      "home_provider_id": "388",
       "kickoff_at": "2026-12-01T20:00:00Z",
       "match_id": "espn:401879221",
-      "status": "scheduled"
+      "score": [
+        2,
+        0
+      ]
     }
   ],
-  "record_sha256": "fbd3c29cd3bd997228a4ae5fa045191b556e0dcd2cbda1775445304bfed4e548",
-  "results": [],
   "schema": "f4-strength-observed-v1",
   "season_year": 2026,
   "source": {
-    "captured_at": "2026-12-01T07:10:10.366879Z",
-    "content_sha256": "cf60366da6fdbd88aca4466952b39ae1fd9050df040ddfb63f43235888a10a32",
+    "captured_at": "2026-12-03T04:11:06.744400Z",
+    "content_sha256": "4d85471c24a3faba0226b05248ffefbd986b506f5081f15a6982a201b04f10fa",
     "name": "espn",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201&limit=1000"
   }
