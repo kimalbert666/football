@@ -1,5 +1,5 @@
 {
-  "evaluated_at": "2026-12-03T04:11:06.154357Z",
+  "evaluated_at": "2026-12-03T04:17:05.492038Z",
   "new_valid": 0,
   "new_attempts": 0,
   "valid_observations": 172,
@@ -7772,19 +7772,16 @@
   "quote_availability": "not_tested_no_due_matches",
   "window_coverage": {
     "scope": "fixtures_in_current_source_check",
-    "fixtures": 19,
+    "fixtures": 1,
     "windows": {
       "T-180m": {
-        "missed_window": 8,
-        "awaiting_window": 11
+        "awaiting_window": 1
       },
       "T-60m": {
-        "missed_window": 8,
-        "awaiting_window": 11
+        "awaiting_window": 1
       },
       "T-15m": {
-        "missed_window": 8,
-        "awaiting_window": 11
+        "awaiting_window": 1
       }
     }
   },
