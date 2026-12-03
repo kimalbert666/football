@@ -1,0 +1,31 @@
+{
+  "captured_at_utc": "2026-12-03T04:18:22.352417+00:00",
+  "run_id": "47034028015",
+  "fixture": {
+    "provider_event_id": "3003988",
+    "home": "托特纳姆热刺",
+    "away": "阿森纳",
+    "kickoff_display": "2026-12-07 00:30",
+    "company_ids": [
+      "3"
+    ],
+    "canonical_match_id": "espn:401879209",
+    "home_id": "tottenham",
+    "away_id": "arsenal",
+    "independent_fixture_kickoff_at": "2026-12-06T16:30:00Z",
+    "mapping_source_evidence": {
+      "url": "https://bf.titan007.com/football/Next_20261206.htm",
+      "checked_at_utc": "2026-12-03T04:18:07.428406+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "captured_at_utc": "2026-12-03T04:18:08.492240+00:00",
+      "candidate_count": 3,
+      "content_sha256": "40884cb6c2b774f64a4a856d7f16ad6b0756ab878e3cd9b69434ee9c50fd5f4c"
+    },
+    "independent_fixture_last_seen_at": "2026-12-03T04:11:03.768736Z",
+    "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+  },
+  "status": "skipped_after_source_restriction",
+  "histories": {},
+  "pages": []
+}

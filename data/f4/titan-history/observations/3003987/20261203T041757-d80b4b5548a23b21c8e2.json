@@ -1,0 +1,31 @@
+{
+  "captured_at_utc": "2026-12-03T04:18:22.351782+00:00",
+  "run_id": "47034028015",
+  "fixture": {
+    "provider_event_id": "3003987",
+    "home": "诺丁汉森林",
+    "away": "布莱顿",
+    "kickoff_display": "2026-12-06 01:30",
+    "company_ids": [
+      "3"
+    ],
+    "canonical_match_id": "espn:401878747",
+    "home_id": "nottingham-forest",
+    "away_id": "brighton",
+    "independent_fixture_kickoff_at": "2026-12-05T17:30:00Z",
+    "mapping_source_evidence": {
+      "url": "https://bf.titan007.com/football/Next_20261205.htm",
+      "checked_at_utc": "2026-12-03T04:18:06.328992+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "captured_at_utc": "2026-12-03T04:18:07.427901+00:00",
+      "candidate_count": 7,
+      "content_sha256": "132df614774ea51ddc901e4dc2c3fdacf289b99742c47b85695b9820e71f6d38"
+    },
+    "independent_fixture_last_seen_at": "2026-12-03T04:11:03.768736Z",
+    "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+  },
+  "status": "skipped_after_source_restriction",
+  "histories": {},
+  "pages": []
+}
