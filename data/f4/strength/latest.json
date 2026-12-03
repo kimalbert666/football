@@ -2,18 +2,18 @@
   "available_for_historical_decisions": false,
   "coverage_scope": "all_past_dates_in_espn_declared_current_season_calendar",
   "metadata_source": {
-    "captured_at": "2026-12-03T04:11:06.312640Z",
-    "content_sha256": "0c6f855eee96e3972df91b3dfe501d9aed27ef60e76c65dc7de486e2ef35d89f",
+    "captured_at": "2026-12-03T22:18:32.681140Z",
+    "content_sha256": "c4dd757fd55ab485eaac13c6bc97ec24bfc6360ea453da30b200c2968cc04812",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203"
   },
   "method": "verified-espn-season-results-elo-k20-ha60-v1",
   "missing_dates": [],
-  "observed_at": "2026-12-03T04:11:06.746161Z",
+  "observed_at": "2026-12-03T22:18:32.786590Z",
   "problems": [],
   "rated_requested_fixtures": 19,
   "requested_dates": 41,
   "requested_fixtures": 19,
-  "result_count": 129,
+  "result_count": 130,
   "schema": "f4-strength-observed-v1",
   "season": {
     "days": [
@@ -64,8 +64,8 @@
     "start_at": "2026-06-01T04:00:00Z",
     "year": 2026
   },
-  "snapshot_path": "data/f4/strength/snapshots/16a8a8251e406da9c8fc6927b78fef55a4f3c50d43cb43f7dea5577b58a51319.json",
-  "snapshot_sha256": "16a8a8251e406da9c8fc6927b78fef55a4f3c50d43cb43f7dea5577b58a51319",
+  "snapshot_path": "data/f4/strength/snapshots/954f1125c3c400d8fa58bfaeb748e8fdbde62fc15dd3b659ccb4e955efc1ab00.json",
+  "snapshot_sha256": "954f1125c3c400d8fa58bfaeb748e8fdbde62fc15dd3b659ccb4e955efc1ab00",
   "status": "ready",
   "teams": 20,
   "teams_with_five_games": 20,
