@@ -1,62 +1,23 @@
 {
-  "status": "partial",
-  "checked_at": "2026-12-03T04:11:08.886569Z",
-  "due_fixtures": 10,
-  "new_records": 1,
+  "status": "complete",
+  "checked_at": "2026-12-04T11:40:52.505412Z",
+  "due_fixtures": 9,
+  "new_records": 9,
   "saved_matches": [
-    "espn:401879213"
+    "espn:401879210",
+    "espn:401879211",
+    "espn:401879215",
+    "espn:401879216",
+    "espn:401878747",
+    "espn:401879214",
+    "espn:401878748",
+    "espn:401879212",
+    "espn:401879209"
   ],
-  "stored_first_observations": 71,
-  "missing": [
-    {
-      "match_id": "espn:401879210",
-      "reason": "missing Asian handicap quote"
-    },
-    {
-      "match_id": "espn:401879211",
-      "reason": "missing Asian handicap quote"
-    },
-    {
-      "match_id": "espn:401879215",
-      "reason": "missing Asian handicap quote"
-    },
-    {
-      "match_id": "espn:401879216",
-      "reason": "missing Asian handicap quote"
-    },
-    {
-      "match_id": "espn:401878747",
-      "reason": "missing Asian handicap quote"
-    },
-    {
-      "match_id": "espn:401879214",
-      "reason": "missing Asian handicap quote"
-    },
-    {
-      "match_id": "espn:401878748",
-      "reason": "missing Asian handicap quote"
-    },
-    {
-      "match_id": "espn:401879212",
-      "reason": "missing Asian handicap quote"
-    },
-    {
-      "match_id": "espn:401879209",
-      "reason": "missing Asian handicap quote"
-    }
-  ],
+  "stored_first_observations": 80,
+  "missing": [],
   "provider_faults": {},
-  "source_problems": [
-    "espn:401879210: HKJC AH unavailable (unique EPL identity not published or not matched)",
-    "espn:401879211: HKJC AH unavailable (unique EPL identity not published or not matched)",
-    "espn:401879215: HKJC AH unavailable (unique EPL identity not published or not matched)",
-    "espn:401879216: HKJC AH unavailable (unique EPL identity not published or not matched)",
-    "espn:401878747: HKJC AH unavailable (unique EPL identity not published or not matched)",
-    "espn:401879214: HKJC AH unavailable (unique EPL identity not published or not matched)",
-    "espn:401878748: HKJC AH unavailable (unique EPL identity not published or not matched)",
-    "espn:401879212: HKJC AH unavailable (unique EPL identity not published or not matched)",
-    "espn:401879209: HKJC AH unavailable (unique EPL identity not published or not matched)"
-  ],
+  "source_problems": [],
   "source_policy": "independent_bulk_scout_no_formal_primary_quota",
   "opening_certified": false
 }

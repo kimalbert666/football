@@ -1,0 +1,103 @@
+{
+  "match_id": "espn:401879216",
+  "provider": "espn",
+  "source_event_id": "401879216",
+  "home_id": "bournemouth",
+  "away_id": "hull-city",
+  "home": "AFC Bournemouth",
+  "away": "Hull City",
+  "kickoff_at": "2026-12-05T15:00:00Z",
+  "league": "england-premier",
+  "schema_version": 1,
+  "experiment_id": "f4-epl-ah-research-v1",
+  "observed_at": "2026-12-04T11:40:52.504138Z",
+  "generated_at": "2026-12-04T11:40:52.504156Z",
+  "horizon": "first-observed",
+  "quote": {
+    "bookmaker": "hkjc",
+    "captured_at": "2026-12-04T11:40:52.492966Z",
+    "snapshot_at": "2026-12-04T11:40:52Z",
+    "source": "hkjc-direct",
+    "url": "https://info.cld.hkjc.com/graphql/base/",
+    "content_sha256": "386e46ae6e7d110e764c0340d30f2920353126ee5b099e62b153248433dee179",
+    "provider_event_id": "50081736",
+    "provider_kickoff_at": "2026-12-05T23:00:00.000+08:00",
+    "home_handicap": -1.25,
+    "odds": [
+      1.82,
+      1.95
+    ],
+    "published_at": "2026-12-03T11:30:01.519000Z",
+    "raw_condition": "-1.0/-1.5",
+    "provider_main": true,
+    "market": "90min_asian_handicap",
+    "lines": [
+      {
+        "home_handicap": -1.25,
+        "odds": [
+          1.82,
+          1.95
+        ],
+        "published_at": "2026-12-03T11:30:01.519000Z",
+        "raw_condition": "-1.0/-1.5",
+        "provider_main": true
+      }
+    ],
+    "line_selection": "provider_main",
+    "market_1x2": {
+      "bookmaker": "hkjc",
+      "captured_at": "2026-12-04T11:40:52.492966Z",
+      "snapshot_at": "2026-12-04T11:40:52Z",
+      "source": "hkjc-direct",
+      "url": "https://info.cld.hkjc.com/graphql/base/",
+      "content_sha256": "386e46ae6e7d110e764c0340d30f2920353126ee5b099e62b153248433dee179",
+      "provider_event_id": "50081736",
+      "provider_kickoff_at": "2026-12-05T23:00:00.000+08:00",
+      "market": "90min_1x2",
+      "odds": [
+        1.28,
+        4.65,
+        7.5
+      ],
+      "published_at": "2026-12-03T11:30:01.519000Z"
+    },
+    "opening_lines": [],
+    "market_status": "official_provider_reports_selling",
+    "freshness_evidence": "current official HTTP response, cache <=60s, PREEVENT and selling pool status",
+    "provenance": "HKJC public website response; publication time is last pool change, no execution guarantee"
+  },
+  "bookmaker": "hkjc",
+  "p_1x2": [
+    0.6915937890415849,
+    0.19037420429531796,
+    0.11803200666309716
+  ],
+  "quote_1x2": {
+    "bookmaker": "hkjc",
+    "captured_at": "2026-12-04T11:40:52.492966Z",
+    "snapshot_at": "2026-12-04T11:40:52Z",
+    "source": "hkjc-direct",
+    "url": "https://info.cld.hkjc.com/graphql/base/",
+    "content_sha256": "386e46ae6e7d110e764c0340d30f2920353126ee5b099e62b153248433dee179",
+    "provider_event_id": "50081736",
+    "provider_kickoff_at": "2026-12-05T23:00:00.000+08:00",
+    "market": "90min_1x2",
+    "odds": [
+      1.28,
+      4.65,
+      7.5
+    ],
+    "published_at": "2026-12-03T11:30:01.519000Z"
+  },
+  "actual_minutes": 1639.1249310333333,
+  "selected": false,
+  "candidate_weight": 0,
+  "opening_certified": false,
+  "provenance": {
+    "kind": "prospective_first_observed_quote",
+    "note": "First quote observed by this collector, not certified bookmaker opening",
+    "source": "https://info.cld.hkjc.com/graphql/base/",
+    "market": "90min_asian_handicap"
+  },
+  "observation_id": "487271ab039b59cd65e5b628df3889a755af69381aef50b002df32cabdd62d99"
+}

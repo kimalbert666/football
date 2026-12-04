@@ -1,22 +1,89 @@
 {
-  "captured_at": "2026-12-04T11:40:43.593116Z",
+  "captured_at": "2026-12-04T11:40:47.315069Z",
   "sources": [
     {
       "name": "espn-calendar",
       "status": "ok",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203",
+      "captured_at": "2026-12-04T11:40:46.680159Z",
+      "content_sha256": "581e5b7e82e74e878333ddd93db977cff9f122f288c1f75198743c3c8565cb31"
+    },
+    {
+      "name": "espn-calendar",
+      "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261204",
-      "captured_at": "2026-12-04T11:40:43.525631Z",
+      "captured_at": "2026-12-04T11:40:46.725826Z",
       "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
     },
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
-      "captured_at": "2026-12-04T11:40:43.591582Z",
+      "captured_at": "2026-12-04T11:40:46.817130Z",
       "content_sha256": "5d0804558f7f6c59d0b5d641f62f8461b886ae723bae50a50af09fb6f7b33e51"
+    },
+    {
+      "name": "espn-calendar",
+      "status": "ok",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
+      "captured_at": "2026-12-04T11:40:46.873619Z",
+      "content_sha256": "a6d8be79994826f37dd674db9f0ab9b12849bb81dce72071e8acf03d758c6ba6"
+    },
+    {
+      "name": "espn-calendar",
+      "status": "ok",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261207",
+      "captured_at": "2026-12-04T11:40:46.921690Z",
+      "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
+    },
+    {
+      "name": "espn-calendar",
+      "status": "ok",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261208",
+      "captured_at": "2026-12-04T11:40:47.133406Z",
+      "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
+    },
+    {
+      "name": "espn-calendar",
+      "status": "ok",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261209",
+      "captured_at": "2026-12-04T11:40:47.181757Z",
+      "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
+    },
+    {
+      "name": "espn-calendar",
+      "status": "ok",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261210",
+      "captured_at": "2026-12-04T11:40:47.233875Z",
+      "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
+    },
+    {
+      "name": "espn-calendar",
+      "status": "ok",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261211",
+      "captured_at": "2026-12-04T11:40:47.314983Z",
+      "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
     }
   ],
   "fixtures": [
+    {
+      "match_id": "espn:401878749",
+      "source_event_id": "401878749",
+      "provider": "espn",
+      "league": "england-premier",
+      "home_id": "tottenham",
+      "away_id": "fulham",
+      "home": "Tottenham Hotspur",
+      "away": "Fulham",
+      "kickoff_at": "2026-12-03T20:00:00Z",
+      "status": "completed",
+      "score": [
+        1,
+        1
+      ],
+      "market": null,
+      "problems": []
+    },
     {
       "match_id": "espn:401879213",
       "source_event_id": "401879213",
@@ -121,14 +188,59 @@
       "score": null,
       "market": null,
       "problems": []
+    },
+    {
+      "match_id": "espn:401878748",
+      "source_event_id": "401878748",
+      "provider": "espn",
+      "league": "england-premier",
+      "home_id": "newcastle",
+      "away_id": "sunderland",
+      "home": "Newcastle United",
+      "away": "Sunderland",
+      "kickoff_at": "2026-12-06T14:00:00Z",
+      "status": "scheduled",
+      "score": null,
+      "market": null,
+      "problems": []
+    },
+    {
+      "match_id": "espn:401879212",
+      "source_event_id": "401879212",
+      "provider": "espn",
+      "league": "england-premier",
+      "home_id": "everton",
+      "away_id": "fulham",
+      "home": "Everton",
+      "away": "Fulham",
+      "kickoff_at": "2026-12-06T14:00:00Z",
+      "status": "scheduled",
+      "score": null,
+      "market": null,
+      "problems": []
+    },
+    {
+      "match_id": "espn:401879209",
+      "source_event_id": "401879209",
+      "provider": "espn",
+      "league": "england-premier",
+      "home_id": "tottenham",
+      "away_id": "arsenal",
+      "home": "Tottenham Hotspur",
+      "away": "Arsenal",
+      "kickoff_at": "2026-12-06T16:30:00Z",
+      "status": "scheduled",
+      "score": null,
+      "market": null,
+      "problems": []
     }
   ],
   "coverage": {
     "complete": true,
     "scope": {
       "league": "england-premier",
-      "from": "2026-12-04",
-      "through": "2026-12-05",
+      "from": "2026-12-03",
+      "through": "2026-12-11",
       "provider": "espn",
       "pending_lookup_limit": 20
     },
