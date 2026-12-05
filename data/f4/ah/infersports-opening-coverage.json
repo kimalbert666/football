@@ -1,0 +1,394 @@
+{
+  "version": "f4-infersports-first-seen-v1",
+  "evaluated_at": "2026-12-05T08:21:28.012695Z",
+  "experiment_id": "f4-epl-ah-research-v1",
+  "scope": "provider_first_seen_prices_per_bookmaker_and_handicap_line",
+  "paired_t15_matches": 59,
+  "matches_with_opening": 42,
+  "same_handicap_matches": 22,
+  "opening_response_digest_matches": 0,
+  "pairing_issues": {},
+  "rejected": {
+    "T15 provider has no InferSports opening": 17
+  },
+  "records": [
+    {
+      "match_id": "espn:401879257",
+      "observation_path": "data/f4/ah/observations/2026-10-19/ffe95dbe14d6cc551122eb819206d993523c760cf88b0a52290d1d12b2505f34.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_NSZFMJGJ",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879253",
+      "observation_path": "data/f4/ah/observations/2026-10-23/24f5b20ad4ebd18fe082f451ca29960b7d85ef67b4ba21b94dde83d12ad116a1.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_G5J06NY6",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879256",
+      "observation_path": "data/f4/ah/observations/2026-10-24/112be68b28ab7481b124a632f6a9e75cf1dc3fcc50cd7e299aae8369911379df.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_G5J068Y6",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401878768",
+      "observation_path": "data/f4/ah/observations/2026-10-24/9424bc6a8bb488edf417074eda2a3bf7018820f4ec86e25c8046cca52357279f.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_WBMJSXR6",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879255",
+      "observation_path": "data/f4/ah/observations/2026-10-24/ec301dd587f7912001c917dfa23db7d9c58a9239d961850e55defd2a453167ad.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_E2WGX7F3",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401878767",
+      "observation_path": "data/f4/ah/observations/2026-10-24/b8a2b831e5879b1c19352e9a6280898904e8455292c0a71da35e25a0cb5da642.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_B61QFGVP",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401878765",
+      "observation_path": "data/f4/ah/observations/2026-10-25/a4b42ff99dfcab8890c79d19cddf75a36b2040e75de7f05887fd6cb983685bcf.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_B61QP7VP",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401878766",
+      "observation_path": "data/f4/ah/observations/2026-10-25/54fbb7dfb6620d1b026beda23c2cfd7e67128d3c2701626a46d7f112bfe2b498.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_PY8Z36WS",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879252",
+      "observation_path": "data/f4/ah/observations/2026-10-25/3b90b081dc2d4a1743dd0c72299d2788f39a505706dc4cbec3e87036c95cc1a8.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_DJ5EKW8P",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879254",
+      "observation_path": "data/f4/ah/observations/2026-10-25/d91f27ea8a8ecf7ed0cf9bff1a8a9fc9b3e475e64543c8fb1b6b3513855e337a.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_H8YSTZ26",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401878764",
+      "observation_path": "data/f4/ah/observations/2026-10-25/e8c10acf08f58826975d692f20cc886e16ae76d5180bc523fc9916b9a6ee8ee1.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_YT34C9BW",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879248",
+      "observation_path": "data/f4/ah/observations/2026-10-31/2c60a83e22b855c27fd43c193e8809ad324fe9cc96974c2e163ff80f7113eff0.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_9DGF82H2",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401878763",
+      "observation_path": "data/f4/ah/observations/2026-10-31/27dd25bd6c415c18599797fd86f8bb87fcd08763ce97f37df3d501b760108913.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_4RA1RMQV",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879245",
+      "observation_path": "data/f4/ah/observations/2026-10-31/7ae2cb3aa120b73f4ed495573377d0e07140f66d68184dbea2a9238bd0d93ee8.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_YT3NTYBW",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879247",
+      "observation_path": "data/f4/ah/observations/2026-10-31/816afee288194b8ca4cfb6862383e1bc5cf49f5f2e2230c38252748300a0e58d.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_XZS2ZHDH",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879249",
+      "observation_path": "data/f4/ah/observations/2026-10-31/fef53cce5d8c8caf3776a5067abf43374bd599638febe0c1085bc29dfd26e7b7.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_PY8QY3WS",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879251",
+      "observation_path": "data/f4/ah/observations/2026-10-31/6671fd30977be922a6debc727d5aa21100d8642c43090188a4fefb9144ba1c4f.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_T9CS9Y68",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401878761",
+      "observation_path": "data/f4/ah/observations/2026-10-31/362566047665521e907b3f325e8bd1487a60b9e6de94b3295128ca3c96b8a390.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_M16D187T",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879250",
+      "observation_path": "data/f4/ah/observations/2026-10-31/af4fd03712ab4dcca4885154277c421b98ba01a96aab8da18f6f7cafd8ad60d4.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_CGD4G4P3",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879246",
+      "observation_path": "data/f4/ah/observations/2026-11-01/5db85d2fcb3ce2d774b34eb16a025b78fe9367ffb28fa724c4597eb13a2b69fa.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_4RA1MTQV",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401878762",
+      "observation_path": "data/f4/ah/observations/2026-11-02/93d8105e52eba723a32cebe626b21f5667be487dca8d6c8f922ecf662459b6f8.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_G5JNFQY6",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879242",
+      "observation_path": "data/f4/ah/observations/2026-11-06/20d8a0dd20eecbdd315f8004def416a1f22d0fe05dd326d486ca6189af30363c.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_H8BD9A26",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879233",
+      "observation_path": "data/f4/ah/observations/2026-11-21/fbe8370d8521914263a89f16bab3ffa3697c2b1855b6a75fb652276725546156.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_M1EN3B7T",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401878754",
+      "observation_path": "data/f4/ah/observations/2026-11-21/28b63d7861ee89ad410cff0666fab147a2ce1e732a71b94251d7ce54a18117b2.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_H8B4DK26",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401878756",
+      "observation_path": "data/f4/ah/observations/2026-11-21/3877a5e107291a99f9b246d62b93ae9efc8713e7f7d02ce6b478f4eac1e7610b.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_WB7KY0R6",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879235",
+      "observation_path": "data/f4/ah/observations/2026-11-21/bd0bf914454aa19197b1453950ab34110b028e373c2b1d5c2e4bee9c984e08ad.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_5KCMFSTH",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879236",
+      "observation_path": "data/f4/ah/observations/2026-11-21/a9549f89af81c5d55a9803e0cf54ca8b7bbd248d26c8dbf640b397d4f766a85c.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_YT1A5YBW",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879238",
+      "observation_path": "data/f4/ah/observations/2026-11-21/a48fc7f8ceb2aba8cfde26fbcb3f4fd24d9705bad2e8e4ae5910fd13966b165c.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_G532SQY6",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879232",
+      "observation_path": "data/f4/ah/observations/2026-11-21/9876435ee4511b5678b0ff19b018020aa31b88378e511887c92c3dd4ec34555b.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_QND6R1CS",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879234",
+      "observation_path": "data/f4/ah/observations/2026-11-22/c0c7ec6e336410b42e6701147aa91db820c04b14f2466ea51167133c05bea3c0.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_XZ5PZRDH",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401878755",
+      "observation_path": "data/f4/ah/observations/2026-11-22/c205f58858aea4851d9c31ad77b6b68e96efe30596fab2e42c751114976e0d63.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_CG8EGFP3",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879237",
+      "observation_path": "data/f4/ah/observations/2026-11-23/b0a35a63b8b16de8adf36c5865ce9baf75879e92e37dc88fb90af2c773d68a7c.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_T9P79768",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879225",
+      "observation_path": "data/f4/ah/observations/2026-11-27/14e82635d4d2c5b38081703d0774ede1d918ee74cee8a33b5285e3a2e5286cd3.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_QND9HYCS",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879226",
+      "observation_path": "data/f4/ah/observations/2026-11-28/ffd20db8ce54f134e1065f96143cd0afdbdc1f224c28b4c55663468d7981ab74.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_5KC31ATH",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879227",
+      "observation_path": "data/f4/ah/observations/2026-11-28/8aabb5b377114845859d1b90e15fafe2cbce9e94d80fd328ba3fbc768fd3772e.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_H8BWRZ26",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401878752",
+      "observation_path": "data/f4/ah/observations/2026-11-28/702704c3809cb260bcb71486e230b68128df0a3ae02bca0dbf31410a45daa837.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_YT1M79BW",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879229",
+      "observation_path": "data/f4/ah/observations/2026-11-29/6a851b63664a3300f8939c077feb48a9b19754390fbd90d2580ca451f8a3061d.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_PYM2A6WS",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879224",
+      "observation_path": "data/f4/ah/observations/2026-11-29/63d6d05ed84630d4dc7e650afad6f9f3e2860c8bdf209ebcb44d9988dcbd59c6.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_DJTYBW8P",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879228",
+      "observation_path": "data/f4/ah/observations/2026-11-29/a81cdcef59a8e64dc72961f223225a0ad35fd29297cc89898520ddde103612db.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_VE4ZJXS2",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879230",
+      "observation_path": "data/f4/ah/observations/2026-11-29/9a541926ad69af124a08cb4fbf4e974c011503fbda7b659c99e8d7b75217c436.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_NSJD8AGJ",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401879231",
+      "observation_path": "data/f4/ah/observations/2026-11-29/8e016e357b5665e882897908ad3147d4045d269fac74b39d8dd9a2125b17addc.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_B607ZDVP",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": true,
+      "opening_response_sha256": null
+    },
+    {
+      "match_id": "espn:401878753",
+      "observation_path": "data/f4/ah/observations/2026-11-29/50871b11fd65feb885b558834017ed833da427259e441d638becafd6e6f26a1e.json",
+      "bookmaker": "crown",
+      "provider_event_id": "evt_VE4ZJ7S2",
+      "opening_line_count": 1,
+      "same_handicap_as_t15": false,
+      "opening_response_sha256": null
+    }
+  ]
+}

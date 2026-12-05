@@ -1,0 +1,31 @@
+{
+  "captured_at_utc": "2026-12-05T08:21:54.720559+00:00",
+  "run_id": "47498607205",
+  "fixture": {
+    "provider_event_id": "3003959",
+    "home": "阿森纳",
+    "away": "曼彻斯特城",
+    "kickoff_display": "2026-11-30 00:30",
+    "company_ids": [
+      "3"
+    ],
+    "canonical_match_id": "espn:401878753",
+    "home_id": "arsenal",
+    "away_id": "man-city",
+    "independent_fixture_kickoff_at": "2026-11-29T16:30:00Z",
+    "mapping_source_evidence": {
+      "url": "https://bf.titan007.com/football/Next_20261129.htm",
+      "checked_at_utc": "2026-12-05T08:21:33.148478+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "captured_at_utc": "2026-12-05T08:21:34.581035+00:00",
+      "candidate_count": 6,
+      "content_sha256": "0bbbcd354c5c57273492fe7cb0c170c86e33568edb699de6c09598a66c76ac89"
+    },
+    "independent_fixture_last_seen_at": "2026-11-30T04:30:21.665828Z",
+    "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+  },
+  "status": "skipped_after_source_restriction",
+  "histories": {},
+  "pages": []
+}
