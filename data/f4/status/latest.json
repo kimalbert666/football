@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-05T11:30:08.863530Z",
+  "checked_at": "2026-12-05T12:00:12.436857Z",
   "command": "capture",
   "mode": "shadow",
-  "new_predictions": 1,
+  "new_predictions": 4,
   "new_valid_predictions": 0,
   "new_outcomes": 0,
-  "due_fixtures": 1,
+  "due_fixtures": 4,
   "tracked_fixtures_seen": 10,
   "skipped": [],
   "legacy_deferred": null,
@@ -173,22 +173,22 @@
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
-        "captured_at": "2026-12-05T11:30:00.201092Z",
-        "content_sha256": "4c45f6ea687db74509d1bab96ee822dbecc4d101b1fb7978618de5e45681998f"
+        "captured_at": "2026-12-05T12:00:00.219689Z",
+        "content_sha256": "466ea58286ed9d47591bfe103c3425a1678a894a1eebb36f4951293c0cc7bd9e"
       },
       {
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
-        "captured_at": "2026-12-05T11:30:00.272560Z",
-        "content_sha256": "586893b6555313d08343341b05a710179732c6b4c7a2357b370880dbde84f9b3"
+        "captured_at": "2026-12-05T12:00:00.409537Z",
+        "content_sha256": "d80c9a3f60b50739119b56115492c7d24c74b09ed6f2e7c3169fc345cbbae75c"
       },
       {
         "name": "titan007-crown",
         "url": "https://1x2.titan007.com/Company.js",
         "status": "ok",
-        "captured_at": "2026-12-05T11:30:07.441765Z",
-        "content_sha256": "8ffeb7953dcf04220e3728ab3ec6f98d3ef3287d9cce9b54076b6e01962f1ed2"
+        "captured_at": "2026-12-05T12:00:10.438867Z",
+        "content_sha256": "b0c3243dc741d72f16d713e75f8d126d05eaf23078d451a823ea2fe02f59ab2b"
       },
       {
         "name": "titan007-crown",
@@ -214,9 +214,9 @@
   "automatic_promotion": false,
   "automatic_wagering": false,
   "asian_handicap": {
-    "new_valid": 1,
-    "new_attempts": 1,
-    "distinct_matches": 60,
+    "new_valid": 4,
+    "new_attempts": 4,
+    "distinct_matches": 64,
     "paired_matches": 59,
     "problems": [],
     "provider_faults": {
