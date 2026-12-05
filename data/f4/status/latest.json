@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-05T09:38:01.619052Z",
-  "command": "daily",
+  "checked_at": "2026-12-05T10:08:04.847477Z",
+  "command": "capture",
   "mode": "shadow",
   "new_predictions": 0,
   "new_valid_predictions": 0,
   "new_outcomes": 0,
   "due_fixtures": 0,
-  "tracked_fixtures_seen": 14,
+  "tracked_fixtures_seen": 10,
   "skipped": [],
   "legacy_deferred": null,
   "enrichment": {
@@ -151,16 +151,15 @@
         "opening_certified": false
       }
     },
-    "completed_at": "2026-12-04T11:40:52.506013Z",
-    "refresh_status": "deferred_capture_window"
+    "completed_at": "2026-12-04T11:40:52.506013Z"
   },
   "source_health": {
     "coverage": {
       "complete": true,
       "scope": {
         "league": "england-premier",
-        "from": "2026-12-04",
-        "through": "2026-12-12",
+        "from": "2026-12-05",
+        "through": "2026-12-06",
         "provider": "espn",
         "pending_lookup_limit": 20
       },
@@ -171,65 +170,16 @@
       {
         "name": "espn-calendar",
         "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261204",
-        "captured_at": "2026-12-05T09:37:59.021715Z",
-        "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
-        "captured_at": "2026-12-05T09:37:59.141088Z",
-        "content_sha256": "217a471a90655707be4a74ed7e737da4a76e6f8912831dc39b250a8aa34a9bcd"
+        "captured_at": "2026-12-05T10:08:04.539095Z",
+        "content_sha256": "8eee40efdf4de987e00559e788eafcb466312a958c03906576b80d818e78b7d8"
       },
       {
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
-        "captured_at": "2026-12-05T09:37:59.205681Z",
-        "content_sha256": "019155e8a101fe88e154af709e63580470409f611bb0b7ec317cb4791c1fd70e"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261207",
-        "captured_at": "2026-12-05T09:37:59.276107Z",
-        "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261208",
-        "captured_at": "2026-12-05T09:37:59.326818Z",
-        "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261209",
-        "captured_at": "2026-12-05T09:37:59.486285Z",
-        "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261210",
-        "captured_at": "2026-12-05T09:37:59.565363Z",
-        "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261211",
-        "captured_at": "2026-12-05T09:37:59.624408Z",
-        "content_sha256": "0e1ea63df5170b546aa068099abd33d21e60543ed14a6c2478fbc134e6f79d20"
-      },
-      {
-        "name": "espn-calendar",
-        "status": "ok",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261212",
-        "captured_at": "2026-12-05T09:37:59.736043Z",
-        "content_sha256": "0e6fccdfb3ab2a947d057726ec93d820e6186cf1aee75f6c7600fbdf7f4bb0d2"
+        "captured_at": "2026-12-05T10:08:04.635885Z",
+        "content_sha256": "736194e9f6831e46ec984173a209d0850f0cb66c15f1399db4c846db33284415"
       }
     ]
   },
