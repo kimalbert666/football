@@ -1,4 +1,5 @@
 import copy
+import hashlib
 import json
 import sys
 import tempfile
@@ -64,6 +65,7 @@ class SourceTests(unittest.TestCase):
                               _stamp(self.now), 'https://example.invalid/synthetic', 'a'*64, opening)
         self.assertEqual(result['opening_lines'][0]['home_handicap'], -2.75)
         self.assertIn('not independently certified', result['opening_lines'][0]['provenance'])
+        self.assertNotIn('opening_source', result)
 
     def test_invalid_optional_opening_is_quarantined_without_losing_current_prices(self):
         valid = {**self.quote, 'opened_at': '2026-09-30T00:00:00Z'}
@@ -85,7 +87,7 @@ class SourceTests(unittest.TestCase):
                 self.assertIn('Declared opening rejected:', result['opening_warning'])
                 self.assertEqual({k: v for k, v in result.items() if k != 'opening_warning'}, baseline)
 
-    def attach(self, events, opening=None):
+    def attach(self, events, opening=None, *, opening_captured=None):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             path = root / 'data/01-teams/_aliases.json'
@@ -93,6 +95,7 @@ class SourceTests(unittest.TestCase):
             path.write_text(json.dumps({'england': {'arsenal': {'en': 'Arsenal'},
                                                     'leeds': {'en': 'Leeds'}}}), encoding='utf-8')
             def fetch(url):
+                captured = self.now
                 if url.endswith('/bookmakers'):
                     payload = {'data': [{'key': 'crown', 'name': 'Crown'}]}
                 elif url.endswith('/health'):
@@ -101,9 +104,10 @@ class SourceTests(unittest.TestCase):
                     payload = {'data': events}
                 elif '/opening?' in url:
                     payload = opening if opening is not None else {'event_id': self.event['id'], 'opening': []}
+                    captured = opening_captured or self.now
                 else:
                     payload = self.payload
-                return {'payload': payload, 'captured_at': _stamp(self.now)}
+                return {'payload': payload, 'captured_at': _stamp(captured)}
             return attach_crown_ah(root, [self.fixture], self.now, fetch=fetch)
 
     def test_malformed_unrelated_events_do_not_suppress_verified_match(self):
@@ -124,6 +128,26 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(market['market_1x2']['odds'], [1.5, 4.0, 6.0])
         self.assertEqual(market['opening_lines'], [])
         self.assertIn('opening event conflict', market['opening_warning'])
+        self.assertNotIn('opening_source', market)
+
+    def test_preserves_separately_captured_opening_response_evidence(self):
+        opening = {'event_id': self.event['id'],
+                   'opening': [{**self.quote, 'opened_at': '2026-09-30T00:00:00Z'}]}
+        captured = self.now + timedelta(seconds=3)
+        result = self.attach([self.event], opening, opening_captured=captured)
+        market = result['markets'][self.fixture['match_id']]
+        expected_digest = hashlib.sha256(json.dumps(opening, sort_keys=True, allow_nan=False).encode()).hexdigest()
+        self.assertEqual(market['opening_source'], {
+            'url': 'https://api.infersports.dev/v1/events/evt_test/opening?bookmakers=crown'
+                   '&markets=asian_handicap%2C1x2&period=full_time&format=decimal',
+            'content_sha256': expected_digest,
+            'captured_at': _stamp(captured),
+            'provider_event_id': self.event['id'],
+            'bookmaker': 'crown',
+        })
+        self.assertEqual(market['opening_lines'][0]['captured_at'], _stamp(captured))
+        self.assertEqual(market['captured_at'], _stamp(self.now))
+        self.assertNotEqual(market['content_sha256'], expected_digest)
 
     def test_unchanged_prices_keep_original_timestamp_with_fresh_health_evidence(self):
         old = {**self.payload, 'as_of': '2026-10-01T09:00:00Z'}

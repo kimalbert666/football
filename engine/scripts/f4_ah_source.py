@@ -278,9 +278,10 @@ def attach_crown_ah(root, fixtures, now, fetch=None, *, probe=False):
                 payload, captured, content_hash = get(url)
                 opening = None
                 opening_warning = None
+                opening_url = BASE + '/events/' + event['id'] + '/opening' + query
                 try:
-                    opening, opened_captured, opening_hash = get(BASE + '/events/' + event['id'] + '/opening' + query)
-                    opening = {**opening, '_captured_at': opened_captured, '_content_sha256': opening_hash}
+                    opening, opened_captured, opening_hash = get(opening_url)
+                    opening = {**opening, '_captured_at': opened_captured}
                 except Exception as exc:
                     opening_warning = 'Declared opening unavailable: ' + type(exc).__name__
                 quote, errors = None, []
@@ -293,6 +294,14 @@ def attach_crown_ah(root, fixtures, now, fetch=None, *, probe=False):
                         errors.append(company + ': ' + str(exc))
                 if quote is None:
                     raise ValueError('; '.join(errors))
+                if opening is not None and quote['opening_lines']:
+                    quote['opening_source'] = {
+                        'url': opening_url,
+                        'content_sha256': opening_hash,
+                        'captured_at': quote['opening_lines'][0]['captured_at'],
+                        'provider_event_id': event['id'],
+                        'bookmaker': quote['bookmaker'],
+                    }
                 quote['bookmaker_priority'] = allowed
                 quote['earlier_bookmaker_rejections'] = errors
                 if opening_warning:
