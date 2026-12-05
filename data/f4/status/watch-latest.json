@@ -7,6 +7,12 @@
       "target_at": "2026-12-05T14:45:00Z",
       "delay_seconds": 0.020159,
       "completed_at": "2026-12-05T14:45:12.435799Z"
+    },
+    {
+      "requested_at": "2026-12-05T16:30:00.021574Z",
+      "target_at": "2026-12-05T16:30:00Z",
+      "delay_seconds": 0.021574,
+      "completed_at": "2026-12-05T16:30:09.309091Z"
     }
   ],
   "mode": "bounded_match_window_worker",
@@ -15,8 +21,8 @@
   "arm_minutes": 350,
   "previous_worker_started_at": "2026-12-05T09:37:53.507615Z",
   "continuation_requested": false,
-  "state": "ah_saved_legacy_pending",
-  "checked_at": "2026-12-05T16:30:02.944140Z",
-  "next_window_at": "2026-12-05T16:30:00Z",
-  "next_window_closes_at": "2026-12-05T16:40:00Z"
+  "state": "waiting",
+  "checked_at": "2026-12-05T16:30:09.343231Z",
+  "next_window_at": "2026-12-05T17:00:00Z",
+  "next_window_closes_at": "2026-12-05T17:20:00Z"
 }
