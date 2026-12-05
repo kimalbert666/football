@@ -1,0 +1,106 @@
+{
+  "actual_minutes": 164.80188193333333,
+  "away": "Ipswich Town",
+  "away_id": "ipswich",
+  "baseline_version": "titan007-crown-1x2-inverse-normalized-v1",
+  "candidate_reason": null,
+  "candidate_source_sha256": "18bae91698fd21b2d9e2ef5f4635de511148d6c7d85777a6791dec30cb300124",
+  "candidate_training_evidence": "legacy_model_declared_unverified",
+  "candidate_version": "dc-shadow-18bae91698fd",
+  "candidate_weight": 0,
+  "captured_at": "2026-12-05T12:15:10.483417Z",
+  "champion_version": "market-reference-v1",
+  "coverage": {
+    "complete": true,
+    "reason": "Independent daily EPL calendar verified",
+    "scope": {
+      "from": "2026-12-05",
+      "league": "england-premier",
+      "pending_lookup_limit": 20,
+      "provider": "espn",
+      "through": "2026-12-06"
+    }
+  },
+  "decision_at": "2026-12-05T12:15:11.887084Z",
+  "experiment_id": "f4-forward-epl-crown-v1",
+  "f2": null,
+  "generated_at": "2026-12-05T12:15:11.888658Z",
+  "home": "Leeds United",
+  "home_id": "leeds",
+  "horizon": "T-180m",
+  "horizon_tolerance_minutes": 20,
+  "kickoff_at": "2026-12-05T15:00:00Z",
+  "league": "england-premier",
+  "market": "90min_1x2",
+  "match_id": "espn:401879211",
+  "origin": {
+    "commit": "ebe4e54cbcebe86e1da968d48c49077f5af9d362",
+    "kind": "github-actions",
+    "run_id": "47505197118"
+  },
+  "p_baseline": null,
+  "p_candidate": [
+    0.6827804141897087,
+    0.19137985099209484,
+    0.12583973481819638
+  ],
+  "p_champion": null,
+  "provider": "espn",
+  "quote": null,
+  "reason": "缺少匹配的赛前胜平负报价",
+  "rejected_candidate_cutoff": null,
+  "schema_version": 1,
+  "selected": false,
+  "source_event_id": "401879211",
+  "source_problems": [
+    "Crown source unavailable: RuntimeError: HTTPError HTTP 404",
+    "f2 row 0 rejected: an explicit kickoff/decision time is required",
+    "f2 row 1 rejected: an explicit kickoff/decision time is required",
+    "f2 row 2 rejected: an explicit kickoff/decision time is required",
+    "f2 row 3 rejected: an explicit kickoff/decision time is required",
+    "f2 row 4 rejected: an explicit kickoff/decision time is required",
+    "f2 row 5 rejected: unknown or ambiguous source teams",
+    "f2 row 6 rejected: an explicit kickoff/decision time is required",
+    "f2 row 7 rejected: an explicit kickoff/decision time is required",
+    "f2 row 8 rejected: an explicit kickoff/decision time is required",
+    "f2 row 9 rejected: an explicit kickoff/decision time is required"
+  ],
+  "sources": [
+    {
+      "captured_at": "2026-12-05T12:15:00.201473Z",
+      "content_sha256": "e6883f969ba0e93c500e66d5da1bbca6cc4758effb449ec166bfbda1181412dc",
+      "name": "espn-calendar",
+      "status": "ok",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205"
+    },
+    {
+      "captured_at": "2026-12-05T12:15:00.251496Z",
+      "content_sha256": "bfed03b4f617cdd960e9b1fcb11c37e858af7a40e38ec95dee2a34f5a27497c3",
+      "name": "espn-calendar",
+      "status": "ok",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206"
+    },
+    {
+      "captured_at": "2026-12-05T12:15:06.830562Z",
+      "content_sha256": "b0c3243dc741d72f16d713e75f8d126d05eaf23078d451a823ea2fe02f59ab2b",
+      "name": "titan007-crown",
+      "status": "ok",
+      "url": "https://1x2.titan007.com/Company.js"
+    },
+    {
+      "error": "HTTPError HTTP 404",
+      "http_status": 404,
+      "name": "titan007-crown",
+      "status": "error",
+      "url": "https://1x2.titan007.com/index_vip.aspx"
+    },
+    {
+      "captured_at": "2026-12-05T12:15:11.883620+00:00",
+      "content_sha256": "e8c372390f2cd04725fe7dc41b31c14c3501198516c6fca3e329b661ef4e9b90",
+      "endpoint": "https://ru7m5svay1.execute-api.eu-central-1.amazonaws.com/prod/mcp",
+      "provider_match_count": 10,
+      "source": "f2-footballbin"
+    }
+  ],
+  "trained_through": "2026-09-10T15:59:59.999999Z"
+}
