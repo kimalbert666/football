@@ -1,33 +1,19 @@
 {
-  "captured_at": "2026-12-05T19:00:07.679341Z",
+  "captured_at": "2026-12-05T19:30:11.753749Z",
   "sources": [
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
-      "captured_at": "2026-12-05T19:00:00.175603Z",
-      "content_sha256": "34a79763b8597fd4cc9546c051642296c291cbfb0800496ef9e2b8c3243ad12a"
+      "captured_at": "2026-12-05T19:30:11.488903Z",
+      "content_sha256": "aa371f0c7a399272e07a084ef95ccb86abb8f1e70add6b6e5e48107ad63ef33a"
     },
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
-      "captured_at": "2026-12-05T19:00:00.249835Z",
-      "content_sha256": "9b48e419a69a0448459afe7d70cbc968bba4e73f9c03c327de1994884cde5e1e"
-    },
-    {
-      "name": "titan007-crown",
-      "url": "https://1x2.titan007.com/Company.js",
-      "status": "ok",
-      "captured_at": "2026-12-05T19:00:06.111390Z",
-      "content_sha256": "b0c3243dc741d72f16d713e75f8d126d05eaf23078d451a823ea2fe02f59ab2b"
-    },
-    {
-      "name": "titan007-crown",
-      "url": "https://1x2.titan007.com/index_vip.aspx",
-      "status": "error",
-      "http_status": 404,
-      "error": "HTTPError HTTP 404"
+      "captured_at": "2026-12-05T19:30:11.753018Z",
+      "content_sha256": "adb45c8c7455e59baf6e000b1dbc34b9f80818812b729dab334675170ca69c27"
     }
   ],
   "fixtures": [
@@ -131,8 +117,11 @@
       "home": "Nottingham Forest",
       "away": "Brighton & Hove Albion",
       "kickoff_at": "2026-12-05T17:30:00Z",
-      "status": "live",
-      "score": null,
+      "status": "completed",
+      "score": [
+        0,
+        0
+      ],
       "market": null,
       "problems": []
     },
@@ -208,7 +197,5 @@
     },
     "reason": "Independent daily EPL calendar verified"
   },
-  "problems": [
-    "Crown source unavailable: RuntimeError: HTTPError HTTP 404"
-  ]
+  "problems": []
 }
