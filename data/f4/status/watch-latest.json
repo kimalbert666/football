@@ -1,46 +1,15 @@
 {
-  "started_at": "2026-12-05T09:37:53.507615Z",
-  "run_id": "47505197118",
-  "captures": [
-    {
-      "requested_at": "2026-12-05T11:30:00.023308Z",
-      "target_at": "2026-12-05T11:30:00Z",
-      "delay_seconds": 0.023308,
-      "completed_at": "2026-12-05T11:30:08.970447Z"
-    },
-    {
-      "requested_at": "2026-12-05T12:00:00.022568Z",
-      "target_at": "2026-12-05T12:00:00Z",
-      "delay_seconds": 0.022568,
-      "completed_at": "2026-12-05T12:00:12.543769Z"
-    },
-    {
-      "requested_at": "2026-12-05T12:15:00.023196Z",
-      "target_at": "2026-12-05T12:15:00Z",
-      "delay_seconds": 0.023196,
-      "completed_at": "2026-12-05T12:15:12.004101Z"
-    },
-    {
-      "requested_at": "2026-12-05T14:00:00.023394Z",
-      "target_at": "2026-12-05T14:00:00Z",
-      "delay_seconds": 0.023394,
-      "completed_at": "2026-12-05T14:00:12.574288Z"
-    },
-    {
-      "requested_at": "2026-12-05T14:30:00.024864Z",
-      "target_at": "2026-12-05T14:30:00Z",
-      "delay_seconds": 0.024864,
-      "completed_at": "2026-12-05T14:30:09.070118Z"
-    }
-  ],
+  "started_at": "2026-12-05T14:38:35.102278Z",
+  "run_id": "47531619016",
+  "captures": [],
   "mode": "bounded_match_window_worker",
   "timing_guaranteed": false,
   "max_minutes": 300,
   "arm_minutes": 350,
-  "previous_worker_started_at": "2026-12-05T04:37:19.645740Z",
-  "continuation_requested": true,
-  "state": "duration_limit",
-  "checked_at": "2026-12-05T14:37:56.626423Z",
-  "settlement_catchup_at": "2026-12-05T09:38:01.720880Z",
-  "next_window_at": "2026-12-05T14:45:00Z"
+  "previous_worker_started_at": "2026-12-05T09:37:53.507615Z",
+  "continuation_requested": false,
+  "state": "planning",
+  "checked_at": "2026-12-05T14:38:40.522778Z",
+  "next_window_at": "2026-12-05T14:45:00Z",
+  "next_window_closes_at": "2026-12-05T14:50:00Z"
 }
