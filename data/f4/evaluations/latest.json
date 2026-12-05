@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "evaluated_at": "2026-12-05T12:15:11.892638Z",
+  "evaluated_at": "2026-12-05T12:45:15.036598Z",
   "mode": "shadow",
   "candidate_weight": 0,
   "automatic_promotion": false,
@@ -40,9 +40,9 @@
     "excluded_future": 0,
     "distinct_match_count": 58,
     "known_tracked_fixtures": 103,
-    "closed_windows": 162,
+    "closed_windows": 166,
     "covered_windows": 113,
-    "missing_windows": 49,
+    "missing_windows": 53,
     "late_discovered_windows": 18
   },
   "baseline": {
@@ -203,10 +203,10 @@
     "scope": "locally discovered target fixtures only; source completeness is not established",
     "known_tracked_fixtures": 103,
     "unresolved_fixtures": 0,
-    "closed_windows": 162,
+    "closed_windows": 166,
     "covered_windows": 113,
-    "missing_windows": 49,
-    "missing_baseline_windows": 2,
+    "missing_windows": 53,
+    "missing_baseline_windows": 6,
     "late_discovered_windows": 18,
     "unknown_discovery_windows": 0,
     "excluded_cancelled_or_postponed_fixtures": 0
