@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "evaluated_at": "2026-12-05T17:00:11.059397Z",
+  "evaluated_at": "2026-12-05T17:15:07.585493Z",
   "mode": "shadow",
   "candidate_weight": 0,
   "automatic_promotion": false,
@@ -24,9 +24,9 @@
     "log_loss_floor": 1e-15
   },
   "counts": {
-    "raw_snapshots": 175,
+    "raw_snapshots": 176,
     "effective_valid": 113,
-    "missing_baseline": 62,
+    "missing_baseline": 63,
     "missing_baseline_groups": 13,
     "redundant_snapshots": 0,
     "pending": 0,
@@ -87,9 +87,9 @@
       "candidate_version": "dc-shadow-18bae91698fd",
       "experiment_id": "f4-forward-epl-crown-v1",
       "counts": {
-        "raw_snapshots": 69,
+        "raw_snapshots": 70,
         "effective_valid": 55,
-        "missing_baseline": 14,
+        "missing_baseline": 15,
         "missing_baseline_groups": 7,
         "redundant_snapshots": 0,
         "pending": 0,
