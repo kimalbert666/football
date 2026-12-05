@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "evaluated_at": "2026-12-05T14:00:12.467690Z",
+  "evaluated_at": "2026-12-05T14:30:08.960748Z",
   "mode": "shadow",
   "candidate_weight": 0,
   "automatic_promotion": false,
@@ -24,10 +24,10 @@
     "log_loss_floor": 1e-15
   },
   "counts": {
-    "raw_snapshots": 169,
+    "raw_snapshots": 170,
     "effective_valid": 113,
-    "missing_baseline": 56,
-    "missing_baseline_groups": 10,
+    "missing_baseline": 57,
+    "missing_baseline_groups": 11,
     "redundant_snapshots": 0,
     "pending": 0,
     "settled": 113,
@@ -40,9 +40,9 @@
     "excluded_future": 0,
     "distinct_match_count": 58,
     "known_tracked_fixtures": 103,
-    "closed_windows": 166,
+    "closed_windows": 170,
     "covered_windows": 113,
-    "missing_windows": 53,
+    "missing_windows": 57,
     "late_discovered_windows": 18
   },
   "baseline": {
@@ -87,10 +87,10 @@
       "candidate_version": "dc-shadow-18bae91698fd",
       "experiment_id": "f4-forward-epl-crown-v1",
       "counts": {
-        "raw_snapshots": 65,
+        "raw_snapshots": 66,
         "effective_valid": 55,
-        "missing_baseline": 10,
-        "missing_baseline_groups": 5,
+        "missing_baseline": 11,
+        "missing_baseline_groups": 6,
         "redundant_snapshots": 0,
         "pending": 0,
         "settled": 55,
@@ -203,10 +203,10 @@
     "scope": "locally discovered target fixtures only; source completeness is not established",
     "known_tracked_fixtures": 103,
     "unresolved_fixtures": 0,
-    "closed_windows": 166,
+    "closed_windows": 170,
     "covered_windows": 113,
-    "missing_windows": 53,
-    "missing_baseline_windows": 6,
+    "missing_windows": 57,
+    "missing_baseline_windows": 10,
     "late_discovered_windows": 18,
     "unknown_discovery_windows": 0,
     "excluded_cancelled_or_postponed_fixtures": 0
