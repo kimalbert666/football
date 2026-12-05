@@ -221,8 +221,36 @@ def test_default_arming_covers_observed_four_hour_cron_gap_and_hands_off(setup):
     assert instant('2026-10-17T08:10:00Z') <= instant(rows[0]['observed_at']) < instant('2026-10-17T08:50:00Z')
     assert clock() == instant('2026-10-17T09:16:00Z')
     assert status['state'] == 'duration_limit' and status['continuation_requested'] is True
-    assert status['arm_minutes'] == status['max_minutes'] == 300
+    assert status['arm_minutes'] == 350
+    assert status['max_minutes'] == 300
     assert events[-3:] == [('persist', 'checkpoint_before_handoff'), ('dispatch', None), ('persist', 'duration_limit')]
+
+
+def test_evening_worker_hands_off_before_overnight_window_without_another_tick(setup):
+    root, cfg, fixture = setup
+    cfg['windows'] = {'180': 20, '60': 10, '15': 5}
+    fixture = {**fixture, 'kickoff_at': '2026-12-03T20:00:00Z'}
+    write(root / 'data/f4/config.json', {'asian_handicap': cfg})
+    write(root / 'data/f4/fixtures/synthetic.json', fixture)
+    clock = FakeClock('2026-12-03T11:26:38Z')
+    run, _ = capture_stub(root, cfg, fixture)
+    dispatch = Mock(return_value=True)
+
+    first = worker.watch(root, clock=clock, sleeper=clock.sleep, run=run,
+                         persist=Mock(), dispatch=dispatch)
+    assert first['state'] == 'duration_limit'
+    assert first['continuation_requested']
+    dispatch.assert_called_once()
+    assert clock() == instant('2026-12-03T16:26:38Z')
+    assert not load_observations(root)
+
+    # Continue on a new runner after ordinary dispatch and startup latency.
+    clock.now += timedelta(minutes=4)
+    second = worker.watch(root, clock=clock, sleeper=clock.sleep, run=run,
+                          persist=Mock(), dispatch=dispatch)
+    assert second['state'] == 'complete_or_no_nearby_window'
+    assert {row['horizon'] for row in load_observations(root)} == {'T-180m', 'T-60m', 'T-15m'}
+    dispatch.assert_called_once()
 
 
 def test_calendar_refresh_can_cancel_target_without_phantom_capture(setup):
@@ -431,7 +459,7 @@ def test_repeated_capture_exceptions_stop_after_three_retries(setup):
 
 
 @pytest.mark.parametrize('field,value', [('max_minutes', -1), ('max_minutes', 301),
-                                         ('arm_minutes', -1), ('arm_minutes', 301)])
+                                         ('arm_minutes', -1), ('arm_minutes', 351)])
 def test_reject_unbounded_worker_before_side_effects(setup, field, value):
     root, _, _ = setup
     run = Mock()

@@ -6,7 +6,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from f4_scheduler import HEALTH_PATH, WORKERS, run
+from f4_scheduler import HEALTH_PATH, WORKERS, run, wake_capture
 
 NOW = datetime(2026, 11, 10, 1, 30, tzinfo=timezone.utc)
 
@@ -79,6 +79,51 @@ class SchedulerTests(unittest.TestCase):
         health = self.check(api)
         self.assertEqual(health['status'], 'error')
         self.assertEqual(len([c for c in api.calls if c[0] == 'POST']), 2)
+
+
+class CaptureFallbackTests(unittest.TestCase):
+    # Four Team ran at 21:21 HK, while the next F4 run was after kickoff.
+    RESCUE_AT = datetime(2026, 12, 3, 13, 21, tzinfo=timezone.utc)
+    TARGET = {
+        'at': datetime(2026, 12, 3, 17, tzinfo=timezone.utc),
+        'closes_at': datetime(2026, 12, 3, 17, 20, tzinfo=timezone.utc),
+    }
+
+    def check(self, api, targets=None):
+        return wake_capture('owner/test', 'fake', now=self.RESCUE_AT,
+                            targets=[self.TARGET] if targets is None else targets,
+                            arm_minutes=350, request=api)
+
+    def test_four_team_event_requests_only_capture_without_health_write(self):
+        api = FakeAPI(age=60)
+        result = self.check(api)
+        self.assertEqual(result, {'action': 'dispatch_requested', 'completion_verified': False})
+        self.assertEqual(api.calls, [
+            ('GET', '/actions/workflows/f4-shadow.yml/runs?branch=main&per_page=20', None),
+            ('POST', '/actions/workflows/f4-shadow.yml/dispatches', {'ref': 'main', 'inputs': {'command': 'capture'}}),
+        ])
+
+    def test_each_active_or_pending_state_prevents_duplicate(self):
+        for status in ('queued', 'in_progress', 'waiting', 'requested', 'pending'):
+            with self.subTest(status=status):
+                calls = []
+
+                def request(method, path, body):
+                    calls.append(method)
+                    return {'workflow_runs': [{'id': 9, 'status': status}]}
+
+                result = self.check(request)
+                self.assertEqual(result, {'action': 'skip_active', 'active_run_ids': [9]})
+                self.assertEqual(calls, ['GET'])
+
+    def test_empty_closed_or_far_window_does_not_contact_github(self):
+        for targets in ([], [{**self.TARGET, 'closes_at': self.RESCUE_AT}],
+                        [{'at': self.RESCUE_AT + timedelta(minutes=351),
+                          'closes_at': self.RESCUE_AT + timedelta(minutes=371)}]):
+            with self.subTest(targets=targets):
+                api = FakeAPI()
+                self.assertEqual(self.check(api, targets), {'action': 'skip_no_nearby_window'})
+                self.assertEqual(api.calls, [])
 
 
 if __name__ == '__main__':

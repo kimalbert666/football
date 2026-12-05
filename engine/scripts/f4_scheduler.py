@@ -1,10 +1,12 @@
 """Bounded scheduler health check and repository-local recovery requests."""
 from __future__ import annotations
 
+import argparse
 import base64
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import json
 import os
+from pathlib import Path
 import re
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
@@ -52,6 +54,10 @@ class Client:
         except (URLError, TimeoutError):
             raise RuntimeError('GitHub network request failed') from None
 
+    def active_runs(self, workflow):
+        runs = self.call('GET', '/actions/workflows/' + workflow + '/runs?branch=main&per_page=20')['workflow_runs']
+        return [r['id'] for r in runs if r.get('status') in ACTIVE]
+
     def content(self, path):
         record = self.call('GET', '/contents/' + path + '?ref=main')
         if record is None:
@@ -67,6 +73,22 @@ class Client:
         self.call('PUT', '/contents/' + HEALTH_PATH, body)
 
 
+def wake_capture(repo, token, *, now, targets, arm_minutes, request=None):
+    """Request just the F4 capture worker from an existing prematch runner."""
+    deadline = now + timedelta(minutes=arm_minutes)
+    if not any(t['at'] <= deadline and now < t['closes_at'] for t in targets):
+        return {'action': 'skip_no_nearby_window'}
+    client = Client(repo, token, request)
+    workflow, _, _, _, inputs = WORKERS[0]
+    active = client.active_runs(workflow)
+    if active:
+        return {'action': 'skip_active', 'active_run_ids': active}
+    # A recent run can have exited before a fixture came into range. The
+    # current window and active runs matter more than that old checkpoint.
+    client.call('POST', '/actions/workflows/' + workflow + '/dispatches', {'ref': 'main', 'inputs': inputs})
+    return {'action': 'dispatch_requested', 'completion_verified': False}
+
+
 def run(repo, token, *, now=None, request=None, run_id=None, event_name=None):
     now = now or datetime.now(timezone.utc)
     if now.utcoffset() is None:
@@ -78,8 +100,7 @@ def run(repo, token, *, now=None, request=None, run_id=None, event_name=None):
         record = {'workflow': workflow, 'checkpoint_path': path}
         health['workers'].append(record)
         try:
-            runs = client.call('GET', '/actions/workflows/' + workflow + '/runs?branch=main&per_page=20')['workflow_runs']
-            active = [r['id'] for r in runs if r.get('status') in ACTIVE]
+            active = client.active_runs(workflow)
             if active:
                 record.update(action='skip_active', active_run_ids=active)
                 continue
@@ -103,8 +124,20 @@ def run(repo, token, *, now=None, request=None, run_id=None, event_name=None):
 
 
 if __name__ == '__main__':
-    result = run(os.environ['GITHUB_REPOSITORY'], os.environ['GITHUB_TOKEN'],
-                 run_id=os.environ.get('GITHUB_RUN_ID'), event_name=os.environ.get('GITHUB_EVENT_NAME'))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--capture-fallback', action='store_true')
+    args = parser.parse_args()
+    repo, token = os.environ['GITHUB_REPOSITORY'], os.environ['GITHUB_TOKEN']
+    if args.capture_fallback:
+        from f4_watch import F4_WATCH_ARM_MINUTES, fixture_targets
+
+        now = datetime.now(timezone.utc)
+        root = Path(__file__).resolve().parents[2]
+        result = wake_capture(repo, token, now=now, targets=fixture_targets(root, now),
+                              arm_minutes=F4_WATCH_ARM_MINUTES)
+    else:
+        result = run(repo, token, run_id=os.environ.get('GITHUB_RUN_ID'),
+                     event_name=os.environ.get('GITHUB_EVENT_NAME'))
     print(json.dumps(result, ensure_ascii=False))
     # Operational failures stay explicit in the saved health record. Repeated
     # hourly API failures must not create a stream of failure emails.

@@ -16,6 +16,8 @@ from f4_ah import instant, stamp, read, write, load_observations
 from f4_cloud import run as cloud_run
 
 ROOT = Path(__file__).resolve().parents[2]
+F4_WATCH_MAX_MINUTES = 300
+F4_WATCH_ARM_MINUTES = 350
 
 
 def fixture_targets(root, now):
@@ -135,15 +137,16 @@ def dispatch_continuation():
                                       'Accept': 'application/vnd.github+json'},
                              json={'ref': 'main', 'inputs': {'command': 'watch'}}, timeout=25,
                              allow_redirects=False)
-    if response.status_code != 204:
+    if response.status_code not in (200, 204):
         raise RuntimeError(f'Worker continuation rejected: HTTP {response.status_code}')
     return True
 
 
-def watch(root, *, max_minutes=300, arm_minutes=300, scheduled_report=None,
+def watch(root, *, max_minutes=F4_WATCH_MAX_MINUTES,
+          arm_minutes=F4_WATCH_ARM_MINUTES, scheduled_report=None,
           clock=lambda: datetime.now(timezone.utc),
           sleeper=time.sleep, run=None, persist=checkpoint, dispatch=dispatch_continuation):
-    if not 0 <= max_minutes <= 300 or not 0 <= arm_minutes <= 300:
+    if not 0 <= max_minutes <= F4_WATCH_MAX_MINUTES or not 0 <= arm_minutes <= F4_WATCH_ARM_MINUTES:
         raise ValueError('worker duration/arming exceeds configured bounds')
     if scheduled_report not in (None, 'daily', 'monthly'):
         raise ValueError('unsupported scheduled report')
@@ -289,7 +292,7 @@ def watch(root, *, max_minutes=300, arm_minutes=300, scheduled_report=None,
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=ROOT)
-    parser.add_argument('--max-minutes', type=float, default=300)
+    parser.add_argument('--max-minutes', type=float, default=F4_WATCH_MAX_MINUTES)
     parser.add_argument('--scheduled-report', choices=('daily', 'monthly'),
                         help='Run the scheduled report after capture windows are clear')
     parser.add_argument('--save-only', action='store_true', help='Persist records without capture or notice delivery')
