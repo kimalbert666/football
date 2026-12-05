@@ -1,19 +1,33 @@
 {
-  "captured_at": "2026-12-05T18:15:13.015387Z",
+  "captured_at": "2026-12-05T18:45:17.737903Z",
   "sources": [
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
-      "captured_at": "2026-12-05T18:15:12.971068Z",
-      "content_sha256": "1f612ecef0aaafcd03f65c36d8edafd4a74bc5f017af1a5101e1e7792a8dd6c7"
+      "captured_at": "2026-12-05T18:45:15.662971Z",
+      "content_sha256": "392c05ea0fe534927a30c5887f800786606796cdd1452e0971b2be9a6d130b29"
     },
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
-      "captured_at": "2026-12-05T18:15:13.014680Z",
-      "content_sha256": "f44faeed73e447f67f852f78529e4e00a7ed21a33b4383fa6d2d0b03a21b1a31"
+      "captured_at": "2026-12-05T18:45:15.715255Z",
+      "content_sha256": "9b48e419a69a0448459afe7d70cbc968bba4e73f9c03c327de1994884cde5e1e"
+    },
+    {
+      "name": "titan007-crown",
+      "url": "https://1x2.titan007.com/Company.js",
+      "status": "ok",
+      "captured_at": "2026-12-05T18:45:17.175260Z",
+      "content_sha256": "b0c3243dc741d72f16d713e75f8d126d05eaf23078d451a823ea2fe02f59ab2b"
+    },
+    {
+      "name": "titan007-crown",
+      "url": "https://1x2.titan007.com/index_vip.aspx",
+      "status": "error",
+      "http_status": 404,
+      "error": "HTTPError HTTP 404"
     }
   ],
   "fixtures": [
@@ -99,8 +113,11 @@
       "home": "Manchester United",
       "away": "Coventry City",
       "kickoff_at": "2026-12-05T16:35:00Z",
-      "status": "live",
-      "score": null,
+      "status": "completed",
+      "score": [
+        3,
+        1
+      ],
       "market": null,
       "problems": []
     },
@@ -191,5 +208,7 @@
     },
     "reason": "Independent daily EPL calendar verified"
   },
-  "problems": []
+  "problems": [
+    "Crown source unavailable: RuntimeError: HTTPError HTTP 404"
+  ]
 }

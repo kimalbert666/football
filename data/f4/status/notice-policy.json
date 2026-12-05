@@ -2,13 +2,13 @@
   "schema_version": 1,
   "incidents": {
     "f5c4e13bbd491a564ea48f3a": {
-      "episode": 5,
-      "active": false,
-      "first_seen_at": "2026-12-05T16:15:31.563556Z",
+      "episode": 6,
+      "active": true,
+      "first_seen_at": "2026-12-05T18:45:18.832499Z",
       "code": "source_unavailable",
       "source": "f4-primary",
       "detail": "Crown source unavailable: RuntimeError: HTTPError HTTP 404",
-      "last_seen_at": "2026-12-05T17:15:07.585493Z",
+      "last_seen_at": "2026-12-05T18:45:18.832499Z",
       "acknowledged_episode": 2,
       "last_notified_at": "2026-12-05T09:37:56.641770Z",
       "recovered_at": "2026-12-05T17:45:10.329165Z"
@@ -32,5 +32,5 @@
     "2026-10",
     "2026-11"
   ],
-  "updated_at": "2026-12-05T18:15:13.089334Z"
+  "updated_at": "2026-12-05T18:45:18.832499Z"
 }
