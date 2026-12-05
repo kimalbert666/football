@@ -1,11 +1,13 @@
 {
-  "evaluated_at": "2026-12-05T12:00:06.191034Z",
-  "new_valid": 4,
-  "new_attempts": 4,
-  "valid_observations": 178,
+  "evaluated_at": "2026-12-05T12:15:02.948066Z",
+  "new_valid": 1,
+  "new_attempts": 1,
+  "valid_observations": 179,
   "distinct_matches": 64,
   "paired_matches": 59,
-  "pairing_issues": {},
+  "pairing_issues": {
+    "awaiting_regulation_result": 1
+  },
   "titan_research": {
     "version": "f4-ah-titan-opening-v1",
     "experiment_id": "f4-epl-ah-research-v1",
@@ -7927,78 +7929,36 @@
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/bookmakers",
       "status": "ok",
-      "captured_at": "2026-12-05T12:00:00.960613Z",
+      "captured_at": "2026-12-05T12:15:00.780272Z",
       "content_sha256": "fc8e1504c438752e17d383cd25144da69e6631b05dc6bd6ba5350ca0c57bd394"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/health",
       "status": "ok",
-      "captured_at": "2026-12-05T12:00:01.450232Z",
-      "content_sha256": "0bb2297cb9bf96e7cdba9846eca36784400c5ad1d941bd57f6908ca3ee39eb56"
+      "captured_at": "2026-12-05T12:15:01.270621Z",
+      "content_sha256": "b89d1a92532a43c120f91a43a981e98a958c4287b2fc231098dc33225d530e22"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/events?sport=football&league=lg_T9268DXK&status=scheduled&date=2026-12-05&limit=100",
       "status": "ok",
-      "captured_at": "2026-12-05T12:00:01.885088Z",
+      "captured_at": "2026-12-05T12:15:01.811570Z",
       "content_sha256": "8529d8a03251fd90795ca552d1220bd03aff104c740f027f310a04f6ca8ad518"
     },
     {
       "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_G53RFPY6/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "url": "https://api.infersports.dev/v1/events/evt_FAN6MTKC/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
       "status": "ok",
-      "captured_at": "2026-12-05T12:00:02.383957Z",
-      "content_sha256": "29cb2c98c24a7a177bac6fd6b93bd6805641b06ae7d6dec366c8cc64de82ff46"
+      "captured_at": "2026-12-05T12:15:02.334878Z",
+      "content_sha256": "921c741226e5f3fcb80d4b47f1ac274b0a2bd8d56404f6e711c69dd421176ac3"
     },
     {
       "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_G53RFPY6/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "url": "https://api.infersports.dev/v1/events/evt_FAN6MTKC/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
       "status": "ok",
-      "captured_at": "2026-12-05T12:00:02.873174Z",
-      "content_sha256": "9c24ebd535743a33dd77e8edd19d93468c532174f8f65d8257d8d2933a94852f"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_B60G9WVP/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-12-05T12:00:03.386917Z",
-      "content_sha256": "1a33eaf7671a12591b7f8f5a3f56344cfddb0438d0a180a5a2ac8341028ce85a"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_B60G9WVP/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-12-05T12:00:03.877383Z",
-      "content_sha256": "561e67b14f850e0659b665e820e5c72914dce359bbfab1af913bd1057b33fcac"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_NSJWE0GJ/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-12-05T12:00:04.364265Z",
-      "content_sha256": "b8b0e9b278c137ad0d4ef9cac5c693ea7247b74c436783865ff90fe745e03783"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_NSJWE0GJ/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-12-05T12:00:04.893564Z",
-      "content_sha256": "0ff7c68f515ef8eab215c2ff07073d59727e50a75045ac1019959f7097361df5"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_VE4YHWS2/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-12-05T12:00:05.402241Z",
-      "content_sha256": "dcb2a56b49526ac74c8cfe379631eb8996d146ab352d6dfe35677b37766ea1a8"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_VE4YHWS2/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-12-05T12:00:05.912934Z",
-      "content_sha256": "f6f9546f6525bdb5b033700e509dcba8850db2765652bfd286ac39e558e7d82c"
+      "captured_at": "2026-12-05T12:15:02.844894Z",
+      "content_sha256": "50ecee128dfae99094275750b3bc2c0c8b47bb098cbf059f4f2e4e42e6842e66"
     }
   ],
   "provider_faults": {
@@ -8008,9 +7968,9 @@
   "primary_provider_health": {
     "status": "ok",
     "feed_live": true,
-    "as_of": "2026-12-05T11:59:52Z",
+    "as_of": "2026-12-05T12:14:53Z",
     "as_of_stale": false,
-    "checked_at": "2026-12-05T12:00:01.450232Z"
+    "checked_at": "2026-12-05T12:15:01.270621Z"
   },
   "fallback_matches": [],
   "quote_availability": "complete",
@@ -8029,7 +7989,9 @@
         "awaiting_window": 9
       },
       "T-15m": {
-        "awaiting_window": 10
+        "recorded_research_only": 1,
+        "complete_joint_market": 1,
+        "awaiting_window": 9
       }
     }
   },
