@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-05T14:45:12.343553Z",
+  "checked_at": "2026-12-05T15:15:15.302145Z",
   "command": "capture",
   "mode": "shadow",
-  "new_predictions": 1,
+  "new_predictions": 0,
   "new_valid_predictions": 0,
   "new_outcomes": 0,
-  "due_fixtures": 1,
+  "due_fixtures": 0,
   "tracked_fixtures_seen": 10,
   "skipped": [],
   "legacy_deferred": null,
@@ -165,57 +165,30 @@
       },
       "reason": "Independent daily EPL calendar verified"
     },
-    "problems": [
-      "Crown source unavailable: RuntimeError: HTTPError HTTP 404"
-    ],
+    "problems": [],
     "sources": [
       {
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
-        "captured_at": "2026-12-05T14:45:00.126844Z",
-        "content_sha256": "b45abfe2860b2e8da9f7ab70e78f9001157a4681acbee54bf2421f4b29aaa32b"
+        "captured_at": "2026-12-05T15:15:15.149952Z",
+        "content_sha256": "0af79eb149889a0ef0435f3834a7e5a2fd05238448b122216cd0ddc1f3784e2a"
       },
       {
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
-        "captured_at": "2026-12-05T14:45:00.204630Z",
-        "content_sha256": "4417390d19ee95c4c8f3c13b666c6fa5462567bd90ab7a593ad4fed1d803e3b4"
-      },
-      {
-        "name": "titan007-crown",
-        "url": "https://1x2.titan007.com/Company.js",
-        "status": "ok",
-        "captured_at": "2026-12-05T14:45:11.069311Z",
-        "content_sha256": "b0c3243dc741d72f16d713e75f8d126d05eaf23078d451a823ea2fe02f59ab2b"
-      },
-      {
-        "name": "titan007-crown",
-        "url": "https://1x2.titan007.com/index_vip.aspx",
-        "status": "error",
-        "http_status": 404,
-        "error": "HTTPError HTTP 404"
+        "captured_at": "2026-12-05T15:15:15.230707Z",
+        "content_sha256": "f143d9b3f081de34551ecbf721e744c8f5320175ee03389b456a25f42560f8e9"
       }
     ]
   },
-  "f2_problems": [
-    "f2 row 0 rejected: an explicit kickoff/decision time is required",
-    "f2 row 1 rejected: an explicit kickoff/decision time is required",
-    "f2 row 2 rejected: an explicit kickoff/decision time is required",
-    "f2 row 3 rejected: an explicit kickoff/decision time is required",
-    "f2 row 4 rejected: an explicit kickoff/decision time is required",
-    "f2 row 5 rejected: unknown or ambiguous source teams",
-    "f2 row 6 rejected: an explicit kickoff/decision time is required",
-    "f2 row 7 rejected: an explicit kickoff/decision time is required",
-    "f2 row 8 rejected: an explicit kickoff/decision time is required",
-    "f2 row 9 rejected: an explicit kickoff/decision time is required"
-  ],
+  "f2_problems": [],
   "automatic_promotion": false,
   "automatic_wagering": false,
   "asian_handicap": {
-    "new_valid": 4,
-    "new_attempts": 4,
+    "new_valid": 0,
+    "new_attempts": 0,
     "distinct_matches": 65,
     "paired_matches": 59,
     "problems": [],
