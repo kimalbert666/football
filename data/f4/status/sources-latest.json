@@ -1,33 +1,19 @@
 {
-  "captured_at": "2026-12-05T14:00:11.034345Z",
+  "captured_at": "2026-12-05T14:30:00.387214Z",
   "sources": [
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
-      "captured_at": "2026-12-05T14:00:00.180560Z",
-      "content_sha256": "f1559d391e0ad5ef6d530aa6800b106b378d63e2e09d2f9475522853d9deb892"
+      "captured_at": "2026-12-05T14:30:00.283984Z",
+      "content_sha256": "f6c3cfe2757770e146ade8198ba3be757c15c9a5fd9864a3f74eb6a1d73ed9c7"
     },
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
-      "captured_at": "2026-12-05T14:00:00.232994Z",
-      "content_sha256": "e82e5b38392eb9a935e897696169af5a68dc4c67d078c555b69ebef0b71ddb16"
-    },
-    {
-      "name": "titan007-crown",
-      "url": "https://1x2.titan007.com/Company.js",
-      "status": "ok",
-      "captured_at": "2026-12-05T14:00:10.295540Z",
-      "content_sha256": "b0c3243dc741d72f16d713e75f8d126d05eaf23078d451a823ea2fe02f59ab2b"
-    },
-    {
-      "name": "titan007-crown",
-      "url": "https://1x2.titan007.com/index_vip.aspx",
-      "status": "error",
-      "http_status": 404,
-      "error": "HTTPError HTTP 404"
+      "captured_at": "2026-12-05T14:30:00.386417Z",
+      "content_sha256": "c1f27b604504c92b28e113d5f8d1f0ec5358972c47854527bd264ef7cab987db"
     }
   ],
   "fixtures": [
@@ -41,8 +27,11 @@
       "home": "Chelsea",
       "away": "Liverpool",
       "kickoff_at": "2026-12-05T12:30:00Z",
-      "status": "live",
-      "score": null,
+      "status": "completed",
+      "score": [
+        3,
+        0
+      ],
       "market": null,
       "problems": []
     },
@@ -193,7 +182,5 @@
     },
     "reason": "Independent daily EPL calendar verified"
   },
-  "problems": [
-    "Crown source unavailable: RuntimeError: HTTPError HTTP 404"
-  ]
+  "problems": []
 }

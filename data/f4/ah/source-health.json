@@ -1,66 +1,66 @@
 {
-  "checked_at": "2026-12-05T14:00:05.676261Z",
+  "checked_at": "2026-12-05T14:30:02.889790Z",
   "markets": {
-    "espn:401879210": {
-      "home_handicap": -1.0,
+    "espn:401878747": {
+      "home_handicap": 0.25,
       "odds": [
-        2.06,
-        1.83
+        1.91,
+        1.98
       ],
-      "published_at": "2026-12-05T13:59:19Z",
+      "published_at": "2026-12-05T11:54:32Z",
       "bookmaker": "crown",
       "market": "90min_asian_handicap",
-      "captured_at": "2026-12-05T14:00:02.306867Z",
-      "snapshot_at": "2026-12-05T13:59:51Z",
+      "captured_at": "2026-12-05T14:30:02.392348Z",
+      "snapshot_at": "2026-12-05T14:26:37Z",
       "source": "infersports-crown",
-      "url": "https://api.infersports.dev/v1/events/evt_G53RFPY6/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "content_sha256": "8333f8d829dc2fd303649179b48c2161616acf6b835a0195d19cc5d41de638ee",
-      "provider_event_id": "evt_G53RFPY6",
-      "provider_kickoff_at": "2026-12-05T15:00:00Z",
+      "url": "https://api.infersports.dev/v1/events/evt_B60G9QVP/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "content_sha256": "d4a839151ed0f258b15f89c2ac8df3c9c1a110f310381bf4cb11c12e5ca188a3",
+      "provider_event_id": "evt_B60G9QVP",
+      "provider_kickoff_at": "2026-12-05T17:30:00Z",
       "market_status": "provider_reports_open",
       "lines": [
         {
-          "home_handicap": -1.25,
+          "home_handicap": -0.25,
           "odds": [
-            2.36,
-            1.62
+            2.66,
+            1.49
           ],
-          "published_at": "2026-12-05T13:57:57Z"
+          "published_at": "2026-12-05T11:30:22Z"
         },
         {
-          "home_handicap": -1.0,
+          "home_handicap": 0.0,
           "odds": [
-            2.06,
-            1.83
+            2.33,
+            1.64
           ],
-          "published_at": "2026-12-05T13:59:19Z"
+          "published_at": "2026-12-05T11:54:32Z"
         },
         {
-          "home_handicap": -0.75,
+          "home_handicap": 0.25,
           "odds": [
-            1.78,
-            2.12
+            1.91,
+            1.98
           ],
-          "published_at": "2026-12-05T13:57:43Z"
+          "published_at": "2026-12-05T11:54:32Z"
         },
         {
-          "home_handicap": -0.5,
+          "home_handicap": 0.5,
           "odds": [
-            1.62,
-            2.36
+            1.65,
+            2.31
           ],
-          "published_at": "2026-12-05T13:57:57Z"
+          "published_at": "2026-12-05T10:55:21Z"
         }
       ],
       "opening_lines": [
         {
-          "home_handicap": -1.25,
+          "home_handicap": 0.0,
           "odds": [
-            2.05,
-            1.83
+            2.11,
+            1.78
           ],
-          "published_at": "2026-11-29T22:58:39Z",
-          "captured_at": "2026-12-05T14:00:02.833916Z",
+          "published_at": "2026-11-29T22:58:42Z",
+          "captured_at": "2026-12-05T14:30:02.888205Z",
           "provenance": "provider-reported opening; not independently certified"
         }
       ],
@@ -69,328 +69,28 @@
         "bookmaker": "crown",
         "market": "90min_1x2",
         "odds": [
-          1.62,
-          4.4,
-          5.0
+          3.25,
+          3.3,
+          2.31
         ],
-        "captured_at": "2026-12-05T14:00:02.306867Z",
-        "published_at": "2026-12-05T13:58:11Z",
+        "captured_at": "2026-12-05T14:30:02.392348Z",
+        "published_at": "2026-12-05T11:06:17Z",
         "source": "infersports-crown",
-        "url": "https://api.infersports.dev/v1/events/evt_G53RFPY6/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-        "provider_event_id": "evt_G53RFPY6",
-        "snapshot_at": "2026-12-05T13:59:51Z",
-        "content_sha256": "8333f8d829dc2fd303649179b48c2161616acf6b835a0195d19cc5d41de638ee",
-        "provider_kickoff_at": "2026-12-05T15:00:00Z"
+        "url": "https://api.infersports.dev/v1/events/evt_B60G9QVP/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+        "provider_event_id": "evt_B60G9QVP",
+        "snapshot_at": "2026-12-05T14:26:37Z",
+        "content_sha256": "d4a839151ed0f258b15f89c2ac8df3c9c1a110f310381bf4cb11c12e5ca188a3",
+        "provider_kickoff_at": "2026-12-05T17:30:00Z"
       },
       "source_delay_seconds": 90,
-      "snapshot_age_seconds": 11.306867,
+      "snapshot_age_seconds": 205.392348,
       "freshness_evidence": "provider stale=false and fresh global feed health",
       "provenance": "Third-party bookmaker attribution; unchanged prices not independently polled at bookmaker",
       "opening_source": {
-        "url": "https://api.infersports.dev/v1/events/evt_G53RFPY6/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-        "content_sha256": "9c24ebd535743a33dd77e8edd19d93468c532174f8f65d8257d8d2933a94852f",
-        "captured_at": "2026-12-05T14:00:02.833916Z",
-        "provider_event_id": "evt_G53RFPY6",
-        "bookmaker": "crown"
-      },
-      "bookmaker_priority": [
-        "crown",
-        "macau",
-        "hkjc",
-        "sbobet"
-      ],
-      "earlier_bookmaker_rejections": []
-    },
-    "espn:401879211": {
-      "home_handicap": -1.25,
-      "odds": [
-        1.99,
-        1.9
-      ],
-      "published_at": "2026-12-05T13:58:08Z",
-      "bookmaker": "crown",
-      "market": "90min_asian_handicap",
-      "captured_at": "2026-12-05T14:00:03.361722Z",
-      "snapshot_at": "2026-12-05T13:59:44Z",
-      "source": "infersports-crown",
-      "url": "https://api.infersports.dev/v1/events/evt_B60G9WVP/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "content_sha256": "d9b1a26983f39a6a42fda3c1ff6f6dc404c23c20e60e05e99b01a3b3e2c4108d",
-      "provider_event_id": "evt_B60G9WVP",
-      "provider_kickoff_at": "2026-12-05T15:00:00Z",
-      "market_status": "provider_reports_open",
-      "lines": [
-        {
-          "home_handicap": -1.5,
-          "odds": [
-            2.25,
-            1.69
-          ],
-          "published_at": "2026-12-05T13:54:54Z"
-        },
-        {
-          "home_handicap": -1.25,
-          "odds": [
-            1.99,
-            1.9
-          ],
-          "published_at": "2026-12-05T13:58:08Z"
-        },
-        {
-          "home_handicap": -1.0,
-          "odds": [
-            1.7,
-            2.23
-          ],
-          "published_at": "2026-12-05T13:58:08Z"
-        },
-        {
-          "home_handicap": -0.75,
-          "odds": [
-            1.53,
-            2.56
-          ],
-          "published_at": "2026-12-05T13:58:08Z"
-        }
-      ],
-      "opening_lines": [
-        {
-          "home_handicap": -1.0,
-          "odds": [
-            1.86,
-            2.02
-          ],
-          "published_at": "2026-11-29T22:58:45Z",
-          "captured_at": "2026-12-05T14:00:03.803906Z",
-          "provenance": "provider-reported opening; not independently certified"
-        }
-      ],
-      "line_selection": "closest_price_balance_not_provider_main",
-      "market_1x2": {
-        "bookmaker": "crown",
-        "market": "90min_1x2",
-        "odds": [
-          1.44,
-          4.65,
-          7.6
-        ],
-        "captured_at": "2026-12-05T14:00:03.361722Z",
-        "published_at": "2026-12-05T13:54:54Z",
-        "source": "infersports-crown",
-        "url": "https://api.infersports.dev/v1/events/evt_B60G9WVP/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-        "provider_event_id": "evt_B60G9WVP",
-        "snapshot_at": "2026-12-05T13:59:44Z",
-        "content_sha256": "d9b1a26983f39a6a42fda3c1ff6f6dc404c23c20e60e05e99b01a3b3e2c4108d",
-        "provider_kickoff_at": "2026-12-05T15:00:00Z"
-      },
-      "source_delay_seconds": 90,
-      "snapshot_age_seconds": 19.361722,
-      "freshness_evidence": "provider stale=false and fresh global feed health",
-      "provenance": "Third-party bookmaker attribution; unchanged prices not independently polled at bookmaker",
-      "opening_source": {
-        "url": "https://api.infersports.dev/v1/events/evt_B60G9WVP/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-        "content_sha256": "561e67b14f850e0659b665e820e5c72914dce359bbfab1af913bd1057b33fcac",
-        "captured_at": "2026-12-05T14:00:03.803906Z",
-        "provider_event_id": "evt_B60G9WVP",
-        "bookmaker": "crown"
-      },
-      "bookmaker_priority": [
-        "crown",
-        "macau",
-        "hkjc",
-        "sbobet"
-      ],
-      "earlier_bookmaker_rejections": []
-    },
-    "espn:401879215": {
-      "home_handicap": -1.0,
-      "odds": [
-        1.96,
-        1.93
-      ],
-      "published_at": "2026-12-05T13:58:29Z",
-      "bookmaker": "crown",
-      "market": "90min_asian_handicap",
-      "captured_at": "2026-12-05T14:00:04.257769Z",
-      "snapshot_at": "2026-12-05T13:59:54Z",
-      "source": "infersports-crown",
-      "url": "https://api.infersports.dev/v1/events/evt_NSJWE0GJ/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "content_sha256": "b25aea96e7b6098bed4793d3727f496c4911d3419d05dddb2bed22d8f410a683",
-      "provider_event_id": "evt_NSJWE0GJ",
-      "provider_kickoff_at": "2026-12-05T15:00:00Z",
-      "market_status": "provider_reports_open",
-      "lines": [
-        {
-          "home_handicap": -1.25,
-          "odds": [
-            2.23,
-            1.7
-          ],
-          "published_at": "2026-12-05T13:59:49Z"
-        },
-        {
-          "home_handicap": -1.0,
-          "odds": [
-            1.96,
-            1.93
-          ],
-          "published_at": "2026-12-05T13:58:29Z"
-        },
-        {
-          "home_handicap": -0.75,
-          "odds": [
-            1.7,
-            2.23
-          ],
-          "published_at": "2026-12-05T13:57:22Z"
-        },
-        {
-          "home_handicap": -0.5,
-          "odds": [
-            1.57,
-            2.47
-          ],
-          "published_at": "2026-12-05T13:57:22Z"
-        }
-      ],
-      "opening_lines": [
-        {
-          "home_handicap": -1.0,
-          "odds": [
-            2.07,
-            1.81
-          ],
-          "published_at": "2026-11-29T22:58:58Z",
-          "captured_at": "2026-12-05T14:00:04.688656Z",
-          "provenance": "provider-reported opening; not independently certified"
-        }
-      ],
-      "line_selection": "closest_price_balance_not_provider_main",
-      "market_1x2": {
-        "bookmaker": "crown",
-        "market": "90min_1x2",
-        "odds": [
-          1.57,
-          4.5,
-          5.4
-        ],
-        "captured_at": "2026-12-05T14:00:04.257769Z",
-        "published_at": "2026-12-05T13:57:22Z",
-        "source": "infersports-crown",
-        "url": "https://api.infersports.dev/v1/events/evt_NSJWE0GJ/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-        "provider_event_id": "evt_NSJWE0GJ",
-        "snapshot_at": "2026-12-05T13:59:54Z",
-        "content_sha256": "b25aea96e7b6098bed4793d3727f496c4911d3419d05dddb2bed22d8f410a683",
-        "provider_kickoff_at": "2026-12-05T15:00:00Z"
-      },
-      "source_delay_seconds": 90,
-      "snapshot_age_seconds": 10.257769,
-      "freshness_evidence": "provider stale=false and fresh global feed health",
-      "provenance": "Third-party bookmaker attribution; unchanged prices not independently polled at bookmaker",
-      "opening_source": {
-        "url": "https://api.infersports.dev/v1/events/evt_NSJWE0GJ/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-        "content_sha256": "0ff7c68f515ef8eab215c2ff07073d59727e50a75045ac1019959f7097361df5",
-        "captured_at": "2026-12-05T14:00:04.688656Z",
-        "provider_event_id": "evt_NSJWE0GJ",
-        "bookmaker": "crown"
-      },
-      "bookmaker_priority": [
-        "crown",
-        "macau",
-        "hkjc",
-        "sbobet"
-      ],
-      "earlier_bookmaker_rejections": []
-    },
-    "espn:401879216": {
-      "home_handicap": -1.25,
-      "odds": [
-        1.84,
-        2.05
-      ],
-      "published_at": "2026-12-05T13:51:15Z",
-      "bookmaker": "crown",
-      "market": "90min_asian_handicap",
-      "captured_at": "2026-12-05T14:00:05.185250Z",
-      "snapshot_at": "2026-12-05T13:59:09Z",
-      "source": "infersports-crown",
-      "url": "https://api.infersports.dev/v1/events/evt_VE4YHWS2/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "content_sha256": "50b4a927c6d03732391af4fedb7f96ec9e897bf3f04882c23647ab0822a709d0",
-      "provider_event_id": "evt_VE4YHWS2",
-      "provider_kickoff_at": "2026-12-05T15:00:00Z",
-      "market_status": "provider_reports_open",
-      "lines": [
-        {
-          "home_handicap": -1.75,
-          "odds": [
-            2.35,
-            1.63
-          ],
-          "published_at": "2026-12-05T13:53:42Z"
-        },
-        {
-          "home_handicap": -1.5,
-          "odds": [
-            2.07,
-            1.82
-          ],
-          "published_at": "2026-12-05T13:55:56Z"
-        },
-        {
-          "home_handicap": -1.25,
-          "odds": [
-            1.84,
-            2.05
-          ],
-          "published_at": "2026-12-05T13:51:15Z"
-        },
-        {
-          "home_handicap": -1.0,
-          "odds": [
-            1.56,
-            2.49
-          ],
-          "published_at": "2026-12-05T13:53:42Z"
-        }
-      ],
-      "opening_lines": [
-        {
-          "home_handicap": -1.25,
-          "odds": [
-            1.98,
-            1.9
-          ],
-          "published_at": "2026-11-29T22:48:55Z",
-          "captured_at": "2026-12-05T14:00:05.674683Z",
-          "provenance": "provider-reported opening; not independently certified"
-        }
-      ],
-      "line_selection": "closest_price_balance_not_provider_main",
-      "market_1x2": {
-        "bookmaker": "crown",
-        "market": "90min_1x2",
-        "odds": [
-          1.36,
-          5.1,
-          9.1
-        ],
-        "captured_at": "2026-12-05T14:00:05.185250Z",
-        "published_at": "2026-12-05T13:53:55Z",
-        "source": "infersports-crown",
-        "url": "https://api.infersports.dev/v1/events/evt_VE4YHWS2/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-        "provider_event_id": "evt_VE4YHWS2",
-        "snapshot_at": "2026-12-05T13:59:09Z",
-        "content_sha256": "50b4a927c6d03732391af4fedb7f96ec9e897bf3f04882c23647ab0822a709d0",
-        "provider_kickoff_at": "2026-12-05T15:00:00Z"
-      },
-      "source_delay_seconds": 90,
-      "snapshot_age_seconds": 56.18525,
-      "freshness_evidence": "provider stale=false and fresh global feed health",
-      "provenance": "Third-party bookmaker attribution; unchanged prices not independently polled at bookmaker",
-      "opening_source": {
-        "url": "https://api.infersports.dev/v1/events/evt_VE4YHWS2/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-        "content_sha256": "f6f9546f6525bdb5b033700e509dcba8850db2765652bfd286ac39e558e7d82c",
-        "captured_at": "2026-12-05T14:00:05.674683Z",
-        "provider_event_id": "evt_VE4YHWS2",
+        "url": "https://api.infersports.dev/v1/events/evt_B60G9QVP/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+        "content_sha256": "93abe388f492fea1f23b6dac71a3561e53b86f56a54ab88989f2f6267a3b8c1b",
+        "captured_at": "2026-12-05T14:30:02.888205Z",
+        "provider_event_id": "evt_B60G9QVP",
         "bookmaker": "crown"
       },
       "bookmaker_priority": [
@@ -407,78 +107,36 @@
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/bookmakers",
       "status": "ok",
-      "captured_at": "2026-12-05T14:00:00.782784Z",
+      "captured_at": "2026-12-05T14:30:00.899355Z",
       "content_sha256": "fc8e1504c438752e17d383cd25144da69e6631b05dc6bd6ba5350ca0c57bd394"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/health",
       "status": "ok",
-      "captured_at": "2026-12-05T14:00:01.266736Z",
-      "content_sha256": "332f395b4c3576029b198ff7530e602cdebdd6f5d4852fb07d540acd8580b917"
+      "captured_at": "2026-12-05T14:30:01.384693Z",
+      "content_sha256": "be67bddf19f9ee0ee2509a4d980ebf8148ce72c8c51030fd83f5ef352159a1ef"
     },
     {
       "name": "infersports-crown-ah",
       "url": "https://api.infersports.dev/v1/events?sport=football&league=lg_T9268DXK&status=scheduled&date=2026-12-05&limit=100",
       "status": "ok",
-      "captured_at": "2026-12-05T14:00:01.795594Z",
+      "captured_at": "2026-12-05T14:30:01.856044Z",
       "content_sha256": "7331c26a6edfba502aae2ea8933fe8b18c4abf3105c873411745da0106afb59f"
     },
     {
       "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_G53RFPY6/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "url": "https://api.infersports.dev/v1/events/evt_B60G9QVP/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
       "status": "ok",
-      "captured_at": "2026-12-05T14:00:02.306867Z",
-      "content_sha256": "8333f8d829dc2fd303649179b48c2161616acf6b835a0195d19cc5d41de638ee"
+      "captured_at": "2026-12-05T14:30:02.392348Z",
+      "content_sha256": "d4a839151ed0f258b15f89c2ac8df3c9c1a110f310381bf4cb11c12e5ca188a3"
     },
     {
       "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_G53RFPY6/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
+      "url": "https://api.infersports.dev/v1/events/evt_B60G9QVP/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
       "status": "ok",
-      "captured_at": "2026-12-05T14:00:02.833916Z",
-      "content_sha256": "9c24ebd535743a33dd77e8edd19d93468c532174f8f65d8257d8d2933a94852f"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_B60G9WVP/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-12-05T14:00:03.361722Z",
-      "content_sha256": "d9b1a26983f39a6a42fda3c1ff6f6dc404c23c20e60e05e99b01a3b3e2c4108d"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_B60G9WVP/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-12-05T14:00:03.803906Z",
-      "content_sha256": "561e67b14f850e0659b665e820e5c72914dce359bbfab1af913bd1057b33fcac"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_NSJWE0GJ/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-12-05T14:00:04.257769Z",
-      "content_sha256": "b25aea96e7b6098bed4793d3727f496c4911d3419d05dddb2bed22d8f410a683"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_NSJWE0GJ/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-12-05T14:00:04.688656Z",
-      "content_sha256": "0ff7c68f515ef8eab215c2ff07073d59727e50a75045ac1019959f7097361df5"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_VE4YHWS2/odds?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-12-05T14:00:05.185250Z",
-      "content_sha256": "50b4a927c6d03732391af4fedb7f96ec9e897bf3f04882c23647ab0822a709d0"
-    },
-    {
-      "name": "infersports-crown-ah",
-      "url": "https://api.infersports.dev/v1/events/evt_VE4YHWS2/opening?bookmakers=crown%2Cmacau%2Chkjc%2Csbobet&markets=asian_handicap%2C1x2&period=full_time&format=decimal",
-      "status": "ok",
-      "captured_at": "2026-12-05T14:00:05.674683Z",
-      "content_sha256": "f6f9546f6525bdb5b033700e509dcba8850db2765652bfd286ac39e558e7d82c"
+      "captured_at": "2026-12-05T14:30:02.888205Z",
+      "content_sha256": "93abe388f492fea1f23b6dac71a3561e53b86f56a54ab88989f2f6267a3b8c1b"
     }
   ],
   "problems": [],
@@ -489,9 +147,9 @@
   "primary_provider_health": {
     "status": "ok",
     "feed_live": true,
-    "as_of": "2026-12-05T13:59:52Z",
+    "as_of": "2026-12-05T14:29:52Z",
     "as_of_stale": false,
-    "checked_at": "2026-12-05T14:00:01.266736Z"
+    "checked_at": "2026-12-05T14:30:01.384693Z"
   },
   "fallback_matches": [],
   "unresolved_matches": [],
