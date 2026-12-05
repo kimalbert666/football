@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "evaluated_at": "2026-12-05T15:45:18.499126Z",
+  "evaluated_at": "2026-12-05T16:15:31.563556Z",
   "mode": "shadow",
   "candidate_weight": 0,
   "automatic_promotion": false,
@@ -24,10 +24,10 @@
     "log_loss_floor": 1e-15
   },
   "counts": {
-    "raw_snapshots": 172,
+    "raw_snapshots": 173,
     "effective_valid": 113,
-    "missing_baseline": 59,
-    "missing_baseline_groups": 11,
+    "missing_baseline": 60,
+    "missing_baseline_groups": 12,
     "redundant_snapshots": 0,
     "pending": 0,
     "settled": 113,
@@ -144,10 +144,10 @@
       "candidate_version": "dc-shadow-18bae91698fd",
       "experiment_id": "f4-forward-epl-crown-v1",
       "counts": {
-        "raw_snapshots": 104,
+        "raw_snapshots": 105,
         "effective_valid": 58,
-        "missing_baseline": 46,
-        "missing_baseline_groups": 5,
+        "missing_baseline": 47,
+        "missing_baseline_groups": 6,
         "redundant_snapshots": 0,
         "pending": 0,
         "settled": 58,
@@ -206,7 +206,7 @@
     "closed_windows": 171,
     "covered_windows": 113,
     "missing_windows": 58,
-    "missing_baseline_windows": 11,
+    "missing_baseline_windows": 9,
     "late_discovered_windows": 18,
     "unknown_discovery_windows": 0,
     "excluded_cancelled_or_postponed_fixtures": 0

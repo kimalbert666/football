@@ -1,21 +1,21 @@
 # f4 英超跟踪更新
 
-更新时间：2026-12-05 23:45（香港时间）。
+更新时间：2026-12-06 00:15（香港时间）。
 
 本次新增赛前记录 **0** 条，补充赛果／状态 **0** 条。累计有效赛前记录涉及 **58** 场比赛。
 
-本次没有已识别的英超比赛进入预定赛前记录窗口。
+**数据源有提醒，见下方“本次运行”；程序完成不等于输入齐全。**
 
 
-评估时间：2026-12-05T15:45:18.499126Z（UTC）。
+评估时间：2026-12-05T16:15:31.563556Z（UTC）。
 
 候选为冻结的旧 Dixon–Coles（DC）参数，仅作影子对照；候选权重为 **0**，不自动晋级、不自动下注。
 训练截止日期来自历史文件声明，训练资料尚未独立认证；已有结果不构成已认证优势，也不能证明校准有效。
 
 ## 样本与覆盖
 
-- 原始快照 172 条；按比赛、开球时间、窗口和实验固定首条有效市场基线后，有效记录 113 条。
-- 缺少市场基线的尝试 59 条，其中 11 组始终缺失；重复有效快照 0 条不重复计分。
+- 原始快照 173 条；按比赛、开球时间、窗口和实验固定首条有效市场基线后，有效记录 113 条。
+- 缺少市场基线的尝试 60 条，其中 12 组始终缺失；重复有效快照 0 条不重复计分。
 - 有效记录涉及 58 场不同比赛；已结算 113 条、候选与基线同场配对 113 条、待赛果 0 条。总体条数按赛前窗口统计，同一比赛两个窗口不算两场独立比赛。
 - 排除：改期后开球时间不匹配 0 条、取消 0 条、延期 0 条、球队身份不符 0 条。
 - 本地已发现目标赛程 103 场；在窗口关闭前已知的窗口 171 个，其中已留有效基线 113 个、缺失 58 个；窗口关闭后才发现 18 个，另列而不计入及时覆盖分母。
@@ -53,9 +53,9 @@ f2 点预测：0 场，胜平负方向命中率 —（无已结算样本）；�
 
 ## 本次运行
 
-- 核对时间：2026-12-05T15:45:18.499126Z（UTC）。
+- 核对时间：2026-12-05T16:15:31.563556Z（UTC）。
 - 范围：全英超，杯赛尚未接入。
-- 新记录 0 条，其中市场输入有效 0 条；赛果／状态修订 0 条。
+- 新记录 1 条，其中市场输入有效 0 条；赛果／状态修订 0 条。
 - 赛前窗口：T−180分与T−60分，各允许±20分；实际时间保存在每条记录中。
 - f4与原任务并行；候选权重为0，不自动下注、不自动读论文或改权重。
 - 当前候选：冻结的旧DC参数，仅用于前向对照；其历史训练资料尚未独立认证。
@@ -64,11 +64,23 @@ f2 点预测：0 场，胜平负方向命中率 —（无已结算样本）；�
 - 背景数据 context：ready。
 - 背景数据 first_observed_quotes：complete。
 - 赔率使用球探公开页面转载的皇冠90分钟胜平负报价；并非皇冠官方API，页面不提供独立受注状态，不能保证可成交。
+- 数据提醒：Crown source unavailable: RuntimeError: HTTPError HTTP 404
+- 数据提醒：f2 row 0 rejected: an explicit kickoff/decision time is required
+- 数据提醒：f2 row 1 rejected: an explicit kickoff/decision time is required
+- 数据提醒：f2 row 2 rejected: an explicit kickoff/decision time is required
+- 数据提醒：f2 row 3 rejected: an explicit kickoff/decision time is required
+- 数据提醒：f2 row 4 rejected: an explicit kickoff/decision time is required
+- 数据提醒：f2 row 5 rejected: unknown or ambiguous source teams
+- 数据提醒：f2 row 6 rejected: an explicit kickoff/decision time is required
+- 数据提醒：f2 row 7 rejected: an explicit kickoff/decision time is required
+- 数据提醒：f2 row 8 rejected: an explicit kickoff/decision time is required
+- 数据提醒：f2 row 9 rejected: an explicit kickoff/decision time is required
 
 ## 最近赛前记录
 
 | 比赛 | 窗口 | 市场参考：主／平／客 | f2比分点预测 | 状态 |
 |---|---|---|---|---|
+| Nottingham Forest — Brighton & Hove Albion | T-60m | 缺失 | 未取得可匹配预测 | 仅记录／无投注建议 |
 | Nottingham Forest — Brighton & Hove Albion | T-180m | 缺失 | 未取得可匹配预测 | 仅记录／无投注建议 |
 | Nottingham Forest — Brighton & Hove Albion | T-180m | 缺失 | 未取得可匹配预测 | 仅记录／无投注建议 |
 | Nottingham Forest — Brighton & Hove Albion | T-180m | 缺失 | 未取得可匹配预测 | 仅记录／无投注建议 |
@@ -76,14 +88,13 @@ f2 点预测：0 场，胜平负方向命中率 —（无已结算样本）；�
 | Aston Villa — Crystal Palace | T-60m | 缺失 | 未取得可匹配预测 | 仅记录／无投注建议 |
 | Leeds United — Ipswich Town | T-60m | 缺失 | 未取得可匹配预测 | 仅记录／无投注建议 |
 | Manchester United — Coventry City | T-60m | 缺失 | 未取得可匹配预测 | 仅记录／无投注建议 |
-| AFC Bournemouth — Hull City | T-60m | 缺失 | 未取得可匹配预测 | 仅记录／无投注建议 |
 
 
 ## 亚洲让球研究
 
 覆盖所有实际出现的合法让球档位；盘口示例不是筛选白名单。研究期只发月报和重要故障，试验方向后台保存。
 
-- 有效亚盘记录：188；涉及65场比赛。
+- 有效亚盘记录：189；涉及65场比赛。
 - T−15分钟已有赛果配对：59场。
 - 全赢、半赢、走盘、半输、全输分开；按赛前保存的价格结算。
 - 方向命中率以全赢或半赢计命中，走盘留在分母；同时报告全赢率、价格、收益和覆盖率。
@@ -98,10 +109,12 @@ f2 点预测：0 场，胜平负方向命中率 —（无已结算样本）；�
 
 | 窗口 | 亚盘及同公司胜平负齐全 | 仅亚盘 | 待采／重试 | 尝试无报价 | 未尝试漏窗 | 排除 |
 |---|---|---|---|---|---|---|
-| T-180m | 6 | 0 | 4 | 0 | 0 | 0 |
-| T-60m | 5 | 0 | 5 | 0 | 0 | 0 |
+| T-180m | 5 | 0 | 4 | 0 | 1 | 0 |
+| T-60m | 4 | 0 | 5 | 0 | 1 | 0 |
 | T-15m | 5 | 0 | 5 | 0 | 0 | 0 |
-- 本次所需比赛报价覆盖：complete；独立备用源补齐0场。
+- 本次所需比赛报价覆盖：complete；独立备用源补齐1场。
+- 香港赛马会独立接口：ok；返回英超赛事9场。
+- 亚盘数据提醒：espn:401879210: unique Crown source fixture not found
 
 以下盘口、水位与主客场统计累计至本次检查，不是当月或模型预测成绩。
 ### 盘口 × 水位 × 主客场（描述统计）
