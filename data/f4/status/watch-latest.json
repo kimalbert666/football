@@ -1,22 +1,15 @@
 {
-  "started_at": "2026-12-05T19:39:11.515587Z",
-  "run_id": "47560771419",
-  "captures": [
-    {
-      "requested_at": "2026-12-05T19:45:00.025955Z",
-      "target_at": "2026-12-05T19:45:00Z",
-      "delay_seconds": 0.025955,
-      "completed_at": "2026-12-05T19:45:04.648514Z"
-    }
-  ],
+  "started_at": "2026-12-05T21:24:34.800673Z",
+  "run_id": "47570966841",
+  "captures": [],
   "mode": "bounded_match_window_worker",
   "timing_guaranteed": false,
   "max_minutes": 300,
   "arm_minutes": 350,
-  "previous_worker_started_at": "2026-12-05T14:38:35.102278Z",
+  "previous_worker_started_at": "2026-12-05T19:39:11.515587Z",
   "continuation_requested": false,
-  "state": "complete_or_no_nearby_window",
-  "checked_at": "2026-12-05T19:46:06.214621Z",
+  "state": "planning",
+  "checked_at": "2026-12-05T21:24:35.369826Z",
   "next_window_at": "2026-12-06T11:00:00Z",
   "next_window_closes_at": "2026-12-06T11:20:00Z"
 }
