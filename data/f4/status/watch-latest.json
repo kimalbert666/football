@@ -38,9 +38,9 @@
   "max_minutes": 300,
   "arm_minutes": 350,
   "previous_worker_started_at": "2026-12-05T04:37:19.645740Z",
-  "continuation_requested": false,
-  "state": "checkpoint_before_handoff",
-  "checked_at": "2026-12-05T14:37:53.555404Z",
+  "continuation_requested": true,
+  "state": "duration_limit",
+  "checked_at": "2026-12-05T14:37:56.626423Z",
   "settlement_catchup_at": "2026-12-05T09:38:01.720880Z",
   "next_window_at": "2026-12-05T14:45:00Z"
 }
