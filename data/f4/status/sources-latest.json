@@ -1,19 +1,19 @@
 {
-  "captured_at": "2026-12-05T21:24:35.061500Z",
+  "captured_at": "2026-12-05T23:15:28.916101Z",
   "sources": [
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
-      "captured_at": "2026-12-05T21:24:34.980245Z",
-      "content_sha256": "78715c6c8bea185089162e4f02f404677ed2810d9ebd997039a148dce0c74cb3"
+      "captured_at": "2026-12-05T23:15:28.773603Z",
+      "content_sha256": "9831eff33bcd2d983f591702e671c6d703c1cf04267ee3abd1f4359d29bb114f"
     },
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
-      "captured_at": "2026-12-05T21:24:35.060661Z",
-      "content_sha256": "d3aab2588d02523d7cbd1b07b8dbcb3d41286681f918a8b9acf4523a73c6ecad"
+      "captured_at": "2026-12-05T23:15:28.915146Z",
+      "content_sha256": "850cfe5fdbf6490b61850effc44077aa24ae8c8415a8d6b5e3fa45d6875eac34"
     }
   ],
   "fixtures": [
@@ -135,8 +135,11 @@
       "home": "Brentford",
       "away": "Manchester City",
       "kickoff_at": "2026-12-05T20:00:00Z",
-      "status": "live",
-      "score": null,
+      "status": "completed",
+      "score": [
+        1,
+        1
+      ],
       "market": null,
       "problems": []
     },
