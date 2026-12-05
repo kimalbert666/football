@@ -162,6 +162,16 @@ def watch(root, *, max_minutes=F4_WATCH_MAX_MINUTES,
         status.update(state=state, checked_at=stamp(clock()))
         write(root / 'data/f4/status/watch-latest.json', status)
 
+    def plan_targets(now):
+        targets = fixture_targets(root, now)
+        if targets:
+            status.update(next_window_at=stamp(targets[0]['at']),
+                          next_window_closes_at=stamp(targets[0]['closes_at']))
+        else:
+            status.pop('next_window_at', None)
+            status.pop('next_window_closes_at', None)
+        return targets
+
     def early_capture_checkpoint(path):
         # Commit the AH snapshot before unrelated legacy requests can delay or
         # fail the rest of the capture. Injected test runners stay independent.
@@ -210,9 +220,9 @@ def watch(root, *, max_minutes=F4_WATCH_MAX_MINUTES,
                 save('failed')
                 persist(root)
                 raise
+    targets = plan_targets(clock())
     save('planning')
     persist(root)
-    targets = fixture_targets(root, clock())
     # Queued cron ticks can replace daily/monthly ticks while a worker is alive.
     # Catch up once when it cannot displace a window in the next ten minutes.
     settled = read(root / 'data/f4/status/last-settlement.json', {})
@@ -222,9 +232,9 @@ def watch(root, *, max_minutes=F4_WATCH_MAX_MINUTES,
         save('catching_up_settlement')
         run(root, 'daily', clock=clock)
         status['settlement_catchup_at'] = stamp(clock())
+        targets = plan_targets(clock())
         save('planning')
         persist(root)
-        targets = fixture_targets(root, clock())
     if not targets or targets[0]['at'] > clock() + timedelta(minutes=arm_minutes):
         save('no_nearby_unrecorded_window')
         return finish()
@@ -232,12 +242,11 @@ def watch(root, *, max_minutes=F4_WATCH_MAX_MINUTES,
     failures = 0
     while clock() < deadline:
         now = clock()
-        targets = fixture_targets(root, now)
+        targets = plan_targets(now)
         if not targets or targets[0]['at'] > now + timedelta(minutes=arm_minutes):
             save('complete_or_no_nearby_window')
             break
         next_at = targets[0]['at']
-        status['next_window_at'] = stamp(next_at)
         due = next_at <= now
         if due or now - last_refresh >= timedelta(minutes=30):
             # Re-fetch on each decision; cached fixtures only plan wake times.
@@ -252,6 +261,7 @@ def watch(root, *, max_minutes=F4_WATCH_MAX_MINUTES,
                         'target_at': stamp(targets[0]['nominal_at']),
                         'delay_seconds': (now - targets[0]['nominal_at']).total_seconds(),
                         'completed_at': stamp(clock())})
+                    plan_targets(clock())
                 save('waiting')
                 persist(root)
             except Exception as exc:
@@ -280,7 +290,7 @@ def watch(root, *, max_minutes=F4_WATCH_MAX_MINUTES,
         else:
             sleeper(min(60, (next_at - now).total_seconds(), (deadline - now).total_seconds()))
     if clock() >= deadline:
-        remaining = fixture_targets(root, clock())
+        remaining = plan_targets(clock())
         if max_minutes > 0 and remaining and remaining[0]['at'] <= clock() + timedelta(minutes=arm_minutes):
             save('checkpoint_before_handoff')
             persist(root)

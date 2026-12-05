@@ -28,6 +28,17 @@ def instant(value):
     return result.astimezone(timezone.utc)
 
 
+def nearby_capture_window(checkpoint, now):
+    try:
+        target = instant(checkpoint.get('next_window_at'))
+        closes = instant(checkpoint.get('next_window_closes_at'))
+    except ValueError:
+        return None
+    if target < closes and now < closes and target <= now + timedelta(minutes=90):
+        return target, closes
+    return None
+
+
 class Client:
     def __init__(self, repo, token, request=None):
         if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo):
@@ -111,7 +122,12 @@ def run(repo, token, *, now=None, request=None, run_id=None, event_name=None):
                 record.update(checkpoint_at=checked.isoformat(), age_seconds=age)
                 if age < 0:
                     raise ValueError('checkpoint timestamp is in the future')
-                if age <= max_age:
+                window = nearby_capture_window(checkpoint, now) if workflow == WORKERS[0][0] else None
+                if window:
+                    target, closes = window
+                    record.update(dispatch_reason='nearby_capture_window',
+                                  next_window_at=target.isoformat(), next_window_closes_at=closes.isoformat())
+                elif age <= max_age:
                     record['action'] = 'skip_fresh'
                     continue
             client.call('POST', '/actions/workflows/' + workflow + '/dispatches', {'ref': 'main', 'inputs': inputs})

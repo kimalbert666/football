@@ -110,6 +110,8 @@ def test_no_matches_nearby_exits_without_waiting_and_catches_up_once(setup):
     dispatch.assert_not_called()
     assert persist.call_count >= 2
     assert status['timing_guaranteed'] is False
+    assert status['next_window_at'] == '2026-10-10T10:45:00Z'
+    assert status['next_window_closes_at'] == '2026-10-10T10:50:00Z'
 
 
 @pytest.mark.parametrize('age_hours,expected_daily', [(19.99, False), (20, True)])
@@ -132,6 +134,8 @@ def test_worker_holds_runner_and_captures_target_without_cron(setup):
     assert status['state'] == 'complete_or_no_nearby_window'
     assert status['captures'][0]['target_at'] == '2026-10-10T10:45:00Z'
     assert status['captures'][0]['delay_seconds'] == 0
+    assert 'next_window_at' not in status
+    assert 'next_window_closes_at' not in status
     records = load_observations(root)
     assert len(records) == 1
     assert records[0]['observed_at'] == '2026-10-10T10:45:00Z'

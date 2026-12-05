@@ -12,8 +12,9 @@ NOW = datetime(2026, 11, 10, 1, 30, tzinfo=timezone.utc)
 
 
 class FakeAPI:
-    def __init__(self, age=None, active=False, fail_dispatch=False):
+    def __init__(self, age=None, active=False, fail_dispatch=False, next_window=None):
         self.age, self.active, self.fail_dispatch = age, active, fail_dispatch
+        self.next_window = next_window or {}
         self.calls, self.health = [], None
 
     def __call__(self, method, path, body):
@@ -27,6 +28,7 @@ class FakeAPI:
                 return None
             data = {'checked_at': (NOW-timedelta(seconds=self.age)).isoformat(),
                     'finished_at_utc': (NOW-timedelta(seconds=self.age)).isoformat()}
+            data.update(self.next_window)
             return {'content': base64.b64encode(json.dumps(data).encode()).decode(), 'sha': 'checkpoint'}
         if method == 'POST':
             if self.fail_dispatch:
@@ -66,6 +68,44 @@ class SchedulerTests(unittest.TestCase):
     def test_thresholds_are_independent_for_hourly_and_daily_workers(self):
         health = self.check(FakeAPI(76*60))
         self.assertEqual([r['action'] for r in health['workers']], ['dispatch_requested', 'skip_fresh'])
+
+    def test_open_window_within_ninety_minutes_overrides_freshness_only_for_f4(self):
+        for minutes in (-2, 90):
+            with self.subTest(minutes=minutes):
+                target = NOW + timedelta(minutes=minutes)
+                next_window = {'next_window_at': target.isoformat(),
+                               'next_window_closes_at': (target + timedelta(minutes=5)).isoformat()}
+                api = FakeAPI(age=60, next_window=next_window)
+                health = self.check(api)
+                capture, titan = health['workers']
+                self.assertEqual(capture['action'], 'dispatch_requested')
+                self.assertEqual(capture['dispatch_reason'], 'nearby_capture_window')
+                self.assertEqual(capture['next_window_at'], next_window['next_window_at'])
+                self.assertEqual(capture['next_window_closes_at'], next_window['next_window_closes_at'])
+                self.assertEqual(titan['action'], 'skip_fresh')
+                posts = [call for call in api.calls if call[0] == 'POST']
+                self.assertEqual(posts, [('POST', '/actions/workflows/f4-shadow.yml/dispatches',
+                                          {'ref': 'main', 'inputs': {'command': 'capture'}})])
+
+    def test_ineligible_or_unusable_window_leaves_normal_freshness_rule_in_place(self):
+        for target, closes in ((91, 96), (-5, 0), (30, 29), (30, 30), (30, None)):
+            with self.subTest(target=target, closes=closes):
+                next_window = {'next_window_at': (NOW + timedelta(minutes=target)).isoformat(),
+                               'next_window_closes_at': (
+                                   (NOW + timedelta(minutes=closes)).isoformat() if closes is not None else None)}
+                api = FakeAPI(age=60, next_window=next_window)
+                health = self.check(api)
+                self.assertEqual(health['workers'][0]['action'], 'skip_fresh')
+                self.assertFalse(any(call[0] == 'POST' for call in api.calls))
+
+    def test_active_worker_keeps_priority_over_a_nearby_window(self):
+        api = FakeAPI(age=60, active=True, next_window={
+            'next_window_at': NOW.isoformat(),
+            'next_window_closes_at': (NOW + timedelta(minutes=5)).isoformat(),
+        })
+        health = self.check(api)
+        self.assertEqual(health['workers'][0]['action'], 'skip_active')
+        self.assertFalse(any(call[0] == 'POST' for call in api.calls))
 
     def test_future_checkpoint_is_error_preserved_without_dispatch(self):
         api = FakeAPI(-1)
