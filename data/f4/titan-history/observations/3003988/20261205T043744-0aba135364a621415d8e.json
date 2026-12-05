@@ -1,0 +1,45 @@
+{
+  "captured_at_utc": "2026-12-05T04:38:26.857128+00:00",
+  "run_id": "47479595108",
+  "fixture": {
+    "provider_event_id": "3003988",
+    "home": "托特纳姆热刺",
+    "away": "阿森纳",
+    "kickoff_display": "2026-12-07 00:30",
+    "company_ids": [
+      "3"
+    ],
+    "canonical_match_id": "espn:401879209",
+    "home_id": "tottenham",
+    "away_id": "arsenal",
+    "independent_fixture_kickoff_at": "2026-12-06T16:30:00Z",
+    "mapping_source_evidence": {
+      "url": "https://bf.titan007.com/football/Next_20261206.htm",
+      "checked_at_utc": "2026-12-05T04:38:00.569778+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "captured_at_utc": "2026-12-05T04:38:02.111989+00:00",
+      "candidate_count": 3,
+      "content_sha256": "ef78ac63098417996a4efe7de6f87ef23596e0ff4f27758f48df825a31fe5987"
+    },
+    "independent_fixture_last_seen_at": "2026-12-04T11:40:47.315069Z",
+    "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+  },
+  "status": "summary_unavailable",
+  "histories": {},
+  "pages": [
+    {
+      "url": "https://vip.titan007.com/AsianOdds_n.aspx?id=3003988",
+      "checked_at_utc": "2026-12-05T04:38:19.007353+00:00",
+      "transport_ok": false,
+      "transport": "default_playwright_chromium",
+      "navigation_attempts": 1,
+      "http_status": 200,
+      "final_url": "https://vip.titan007.com/AsianOdds_n.aspx?id=3003988",
+      "captured_at_utc": "2026-12-05T04:38:23.948811+00:00",
+      "page_title": "托特纳姆热刺VS阿森纳(2026-2027赛季英超)-亚指指数-新球体育-球探体育",
+      "visible_row_count": 0,
+      "error": "expected_quote_table_unavailable"
+    }
+  ]
+}

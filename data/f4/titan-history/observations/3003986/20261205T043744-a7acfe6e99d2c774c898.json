@@ -1,0 +1,45 @@
+{
+  "captured_at_utc": "2026-12-05T04:38:26.856136+00:00",
+  "run_id": "47479595108",
+  "fixture": {
+    "provider_event_id": "3003986",
+    "home": "纽卡斯尔联",
+    "away": "桑德兰",
+    "kickoff_display": "2026-12-06 22:00",
+    "company_ids": [
+      "3"
+    ],
+    "canonical_match_id": "espn:401878748",
+    "home_id": "newcastle",
+    "away_id": "sunderland",
+    "independent_fixture_kickoff_at": "2026-12-06T14:00:00Z",
+    "mapping_source_evidence": {
+      "url": "https://bf.titan007.com/football/Next_20261206.htm",
+      "checked_at_utc": "2026-12-05T04:38:00.569778+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "captured_at_utc": "2026-12-05T04:38:02.111989+00:00",
+      "candidate_count": 3,
+      "content_sha256": "ef78ac63098417996a4efe7de6f87ef23596e0ff4f27758f48df825a31fe5987"
+    },
+    "independent_fixture_last_seen_at": "2026-12-04T11:40:47.315069Z",
+    "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+  },
+  "status": "summary_unavailable",
+  "histories": {},
+  "pages": [
+    {
+      "url": "https://vip.titan007.com/AsianOdds_n.aspx?id=3003986",
+      "checked_at_utc": "2026-12-05T04:38:04.976703+00:00",
+      "transport_ok": false,
+      "transport": "default_playwright_chromium",
+      "navigation_attempts": 1,
+      "http_status": 200,
+      "final_url": "https://vip.titan007.com/AsianOdds_n.aspx?id=3003986",
+      "captured_at_utc": "2026-12-05T04:38:14.283441+00:00",
+      "page_title": "纽卡斯尔联VS桑德兰(2026-2027赛季英超)-亚指指数-新球体育-球探体育",
+      "visible_row_count": 0,
+      "error": "expected_quote_table_unavailable"
+    }
+  ]
+}

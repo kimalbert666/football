@@ -1,0 +1,31 @@
+{
+  "captured_at_utc": "2026-12-05T04:38:26.858621+00:00",
+  "run_id": "47479595108",
+  "fixture": {
+    "provider_event_id": "3003984",
+    "home": "利兹联",
+    "away": "伊普斯维奇",
+    "kickoff_display": "2026-12-05 23:00",
+    "company_ids": [
+      "3"
+    ],
+    "canonical_match_id": "espn:401879211",
+    "home_id": "leeds",
+    "away_id": "ipswich",
+    "independent_fixture_kickoff_at": "2026-12-05T15:00:00Z",
+    "mapping_source_evidence": {
+      "url": "https://bf.titan007.com/football/Next_20261205.htm",
+      "checked_at_utc": "2026-12-05T04:37:57.948387+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "captured_at_utc": "2026-12-05T04:38:00.569211+00:00",
+      "candidate_count": 7,
+      "content_sha256": "152fb7fc9ea2eefdc210c1fe051ac8e9570e06ae74e3e7eb0e91d6b2c8abf016"
+    },
+    "independent_fixture_last_seen_at": "2026-12-04T23:52:47.249398Z",
+    "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+  },
+  "status": "skipped_after_source_restriction",
+  "histories": {},
+  "pages": []
+}

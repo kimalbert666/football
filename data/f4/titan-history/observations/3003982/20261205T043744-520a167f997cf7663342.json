@@ -1,0 +1,89 @@
+{
+  "captured_at_utc": "2026-12-05T04:38:26.857738+00:00",
+  "run_id": "47479595108",
+  "fixture": {
+    "provider_event_id": "3003982",
+    "home": "切尔西",
+    "away": "利物浦",
+    "kickoff_display": "2026-12-05 20:30",
+    "company_ids": [
+      "3"
+    ],
+    "canonical_match_id": "espn:401879213",
+    "home_id": "chelsea",
+    "away_id": "liverpool",
+    "independent_fixture_kickoff_at": "2026-12-05T12:30:00Z",
+    "mapping_source_evidence": {
+      "url": "https://bf.titan007.com/football/Next_20261205.htm",
+      "checked_at_utc": "2026-12-05T04:37:57.948387+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "captured_at_utc": "2026-12-05T04:38:00.569211+00:00",
+      "candidate_count": 7,
+      "content_sha256": "152fb7fc9ea2eefdc210c1fe051ac8e9570e06ae74e3e7eb0e91d6b2c8abf016"
+    },
+    "independent_fixture_last_seen_at": "2026-12-04T23:52:47.249398Z",
+    "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+  },
+  "status": "history_incomplete_or_failed",
+  "histories": {},
+  "pages": [
+    {
+      "url": "https://vip.titan007.com/AsianOdds_n.aspx?id=3003982",
+      "checked_at_utc": "2026-12-05T04:38:23.983831+00:00",
+      "transport_ok": true,
+      "transport": "default_playwright_chromium",
+      "navigation_attempts": 1,
+      "http_status": 200,
+      "final_url": "https://vip.titan007.com/AsianOdds_n.aspx?id=3003982",
+      "captured_at_utc": "2026-12-05T04:38:25.225719+00:00",
+      "page_title": "切尔西VS利物浦(2026-2027赛季英超)-亚指指数-新球体育-球探体育",
+      "visible_row_count": 19,
+      "projection_truncated": false
+    },
+    {
+      "url": "https://vip.titan007.com/changeDetail/handicap.aspx?id=3003982&companyID=3&l=0",
+      "checked_at_utc": "2026-12-05T04:38:25.275999+00:00",
+      "transport_ok": false,
+      "transport": "default_playwright_chromium",
+      "navigation_attempts": 1,
+      "http_status": 200,
+      "final_url": "https://vip.titan007.com/changeDetail/handicap.aspx?id=3003982&companyID=3&l=0",
+      "captured_at_utc": "2026-12-05T04:38:26.821519+00:00",
+      "page_title": "亚赔变化表",
+      "visible_row_count": 0,
+      "stop_reason": "history_login_required"
+    }
+  ],
+  "summary": {
+    "parse_ok": true,
+    "event_id": "3003982",
+    "companies": {
+      "3": {
+        "company_id": "3",
+        "company_label": "Crow*",
+        "history_url": "https://vip.titan007.com/changeDetail/handicap.aspx?id=3003982&companyID=3&l=0",
+        "opening": {
+          "home_water_raw": "0.94",
+          "away_water_raw": "0.94",
+          "home_profit_only_odds": null,
+          "away_profit_only_odds": null,
+          "home_decimal_odds": null,
+          "away_decimal_odds": null,
+          "handicap_display": "受让平手/半球",
+          "home_handicap": 0.25,
+          "displayed_full_datetime": "2026-11-30 06:35",
+          "quote_time_utc": null
+        }
+      }
+    },
+    "issues": [],
+    "research_only": true,
+    "formal_signal_eligible": false,
+    "bookmaker_original_opening_certified": false,
+    "complete_tick_history_certified": false,
+    "timezone_verified": false,
+    "odds_format_verified": false,
+    "document_title": "切尔西VS利物浦(2026-2027赛季英超)-亚指指数-新球体育-球探体育"
+  }
+}
