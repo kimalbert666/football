@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-05T14:45:00.205314Z",
+  "captured_at": "2026-12-05T14:45:11.631048Z",
   "sources": [
     {
       "name": "espn-calendar",
@@ -14,6 +14,20 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
       "captured_at": "2026-12-05T14:45:00.204630Z",
       "content_sha256": "4417390d19ee95c4c8f3c13b666c6fa5462567bd90ab7a593ad4fed1d803e3b4"
+    },
+    {
+      "name": "titan007-crown",
+      "url": "https://1x2.titan007.com/Company.js",
+      "status": "ok",
+      "captured_at": "2026-12-05T14:45:11.069311Z",
+      "content_sha256": "b0c3243dc741d72f16d713e75f8d126d05eaf23078d451a823ea2fe02f59ab2b"
+    },
+    {
+      "name": "titan007-crown",
+      "url": "https://1x2.titan007.com/index_vip.aspx",
+      "status": "error",
+      "http_status": 404,
+      "error": "HTTPError HTTP 404"
     }
   ],
   "fixtures": [
@@ -182,5 +196,7 @@
     },
     "reason": "Independent daily EPL calendar verified"
   },
-  "problems": []
+  "problems": [
+    "Crown source unavailable: RuntimeError: HTTPError HTTP 404"
+  ]
 }
