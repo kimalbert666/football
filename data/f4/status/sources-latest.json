@@ -1,19 +1,19 @@
 {
-  "captured_at": "2026-12-05T15:45:18.409452Z",
+  "captured_at": "2026-12-05T16:15:21.442888Z",
   "sources": [
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
-      "captured_at": "2026-12-05T15:45:18.323433Z",
-      "content_sha256": "b98d5d69c86481af7ff6e53515f8a7f1400170199cc329a39f4a19968398277d"
+      "captured_at": "2026-12-05T16:15:21.385177Z",
+      "content_sha256": "ac52f87f1f8436a78f8775bf11c2a9947a23032da22d53185c0835cabba094d4"
     },
     {
       "name": "espn-calendar",
       "status": "ok",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
-      "captured_at": "2026-12-05T15:45:18.408670Z",
-      "content_sha256": "ee875c0497393e934be2ba2c90f2da16ab2f0f9e066a5864ea1d25f6dbbaebbe"
+      "captured_at": "2026-12-05T16:15:21.442175Z",
+      "content_sha256": "d4a8fbbbfccd205dffad08c1f53d87918836f6c85b47ea17157a1700dce7a4c8"
     }
   ],
   "fixtures": [
@@ -32,21 +32,6 @@
         3,
         0
       ],
-      "market": null,
-      "problems": []
-    },
-    {
-      "match_id": "espn:401879210",
-      "source_event_id": "401879210",
-      "provider": "espn",
-      "league": "england-premier",
-      "home_id": "man-united",
-      "away_id": "coventry",
-      "home": "Manchester United",
-      "away": "Coventry City",
-      "kickoff_at": "2026-12-05T15:00:00Z",
-      "status": "live",
-      "score": null,
       "market": null,
       "problems": []
     },
@@ -91,6 +76,21 @@
       "away": "Hull City",
       "kickoff_at": "2026-12-05T15:00:00Z",
       "status": "live",
+      "score": null,
+      "market": null,
+      "problems": []
+    },
+    {
+      "match_id": "espn:401879210",
+      "source_event_id": "401879210",
+      "provider": "espn",
+      "league": "england-premier",
+      "home_id": "man-united",
+      "away_id": "coventry",
+      "home": "Manchester United",
+      "away": "Coventry City",
+      "kickoff_at": "2026-12-05T16:35:00Z",
+      "status": "scheduled",
       "score": null,
       "market": null,
       "problems": []

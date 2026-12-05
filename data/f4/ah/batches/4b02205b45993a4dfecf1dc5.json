@@ -1,0 +1,44 @@
+{
+  "kickoff_at": "2026-12-05T16:35:00Z",
+  "updated_at": "2026-12-05T16:15:24.310588Z",
+  "fixtures": [
+    {
+      "match_id": "espn:401879210",
+      "home": "Manchester United",
+      "away": "Coventry City",
+      "status": "recorded_research_only",
+      "observation_id": "e21f8cdf7603a07b31cf0808d313d388c71e9bdbe1b2f32c906e3d723da35ace",
+      "windows": {
+        "T-180m": {
+          "status": "missed_window",
+          "expected_at": "2026-12-05T13:35:00Z",
+          "closes_at": "2026-12-05T13:55:00Z",
+          "attempts": 0,
+          "observation_id": null,
+          "same_bookmaker_1x2_available": false
+        },
+        "T-60m": {
+          "status": "missed_window",
+          "expected_at": "2026-12-05T15:35:00Z",
+          "closes_at": "2026-12-05T15:45:00Z",
+          "attempts": 0,
+          "observation_id": null,
+          "same_bookmaker_1x2_available": false
+        },
+        "T-15m": {
+          "status": "recorded_research_only",
+          "expected_at": "2026-12-05T16:20:00Z",
+          "closes_at": "2026-12-05T16:25:00Z",
+          "attempts": 1,
+          "observation_id": "e21f8cdf7603a07b31cf0808d313d388c71e9bdbe1b2f32c906e3d723da35ace",
+          "same_bookmaker_1x2_available": true
+        }
+      }
+    }
+  ],
+  "experiment_id": "f4-epl-ah-research-v1",
+  "research_only": true,
+  "direction_notification_enabled": false,
+  "all_no_selection": false,
+  "reason": "No approved models; missing data is not a no-pick verdict"
+}
