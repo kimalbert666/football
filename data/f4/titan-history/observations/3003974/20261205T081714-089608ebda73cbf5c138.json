@@ -1,0 +1,45 @@
+{
+  "captured_at_utc": "2026-12-05T08:18:17.208098+00:00",
+  "run_id": "47498203545",
+  "fixture": {
+    "provider_event_id": "3003974",
+    "home": "赫尔城",
+    "away": "诺丁汉森林",
+    "kickoff_display": "2026-12-03 03:30",
+    "company_ids": [
+      "3"
+    ],
+    "canonical_match_id": "espn:401879220",
+    "home_id": "hull-city",
+    "away_id": "nottingham-forest",
+    "independent_fixture_kickoff_at": "2026-12-02T19:30:00Z",
+    "mapping_source_evidence": {
+      "url": "https://bf.titan007.com/football/Next_20261202.htm",
+      "checked_at_utc": "2026-12-05T08:17:22.268032+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "captured_at_utc": "2026-12-05T08:17:24.016335+00:00",
+      "candidate_count": 8,
+      "content_sha256": "8f9ac37fb6fdcaf5dba851cf0d503a735878cf20f8b290a50810aa8c3acfb33f"
+    },
+    "independent_fixture_last_seen_at": "2026-12-03T22:18:29.836908Z",
+    "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+  },
+  "status": "summary_unavailable",
+  "histories": {},
+  "pages": [
+    {
+      "url": "https://vip.titan007.com/AsianOdds_n.aspx?id=3003974",
+      "checked_at_utc": "2026-12-05T08:17:58.992756+00:00",
+      "transport_ok": false,
+      "transport": "default_playwright_chromium",
+      "navigation_attempts": 1,
+      "http_status": 200,
+      "final_url": "https://vip.titan007.com/AsianOdds_n.aspx?id=3003974",
+      "captured_at_utc": "2026-12-05T08:18:04.050783+00:00",
+      "page_title": "赫尔城VS诺丁汉森林(2026-2027赛季英超)-亚指指数-新球体育-球探体育",
+      "visible_row_count": 0,
+      "error": "expected_quote_table_unavailable"
+    }
+  ]
+}

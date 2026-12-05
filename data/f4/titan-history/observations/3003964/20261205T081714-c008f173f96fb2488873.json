@@ -1,0 +1,31 @@
+{
+  "captured_at_utc": "2026-12-05T08:18:17.209209+00:00",
+  "run_id": "47498203545",
+  "fixture": {
+    "provider_event_id": "3003964",
+    "home": "伊普斯维奇",
+    "away": "阿斯顿维拉",
+    "kickoff_display": "2026-11-29 01:30",
+    "company_ids": [
+      "3"
+    ],
+    "canonical_match_id": "espn:401878752",
+    "home_id": "ipswich",
+    "away_id": "aston-villa",
+    "independent_fixture_kickoff_at": "2026-11-28T17:30:00Z",
+    "mapping_source_evidence": {
+      "url": "https://bf.titan007.com/football/Next_20261128.htm",
+      "checked_at_utc": "2026-12-05T08:17:16.392187+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "captured_at_utc": "2026-12-05T08:17:17.700770+00:00",
+      "candidate_count": 3,
+      "content_sha256": "bbf050a1768d16ae361395a696040105d9bc2e4c67e4faf2dca2663f67990a14"
+    },
+    "independent_fixture_last_seen_at": "2026-11-29T03:55:37.974472Z",
+    "mapping_basis": "strict canonical sides and kickoff match to ESPN; odds timezone unverified"
+  },
+  "status": "skipped_after_source_restriction",
+  "histories": {},
+  "pages": []
+}
