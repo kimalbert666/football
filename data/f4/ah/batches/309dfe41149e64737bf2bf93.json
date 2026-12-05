@@ -1,13 +1,13 @@
 {
   "kickoff_at": "2026-12-05T20:00:00Z",
-  "updated_at": "2026-12-05T19:39:11.885241Z",
+  "updated_at": "2026-12-05T19:45:02.870278Z",
   "fixtures": [
     {
       "match_id": "espn:401879214",
       "home": "Brentford",
       "away": "Manchester City",
-      "status": "awaiting_window",
-      "observation_id": null,
+      "status": "recorded_research_only",
+      "observation_id": "5422a01a38978f8380427b6109e3faabf62400babcb07fdaac7f203f69221ecc",
       "windows": {
         "T-180m": {
           "status": "recorded_research_only",
@@ -26,12 +26,12 @@
           "same_bookmaker_1x2_available": true
         },
         "T-15m": {
-          "status": "awaiting_window",
+          "status": "recorded_research_only",
           "expected_at": "2026-12-05T19:45:00Z",
           "closes_at": "2026-12-05T19:50:00Z",
-          "attempts": 0,
-          "observation_id": null,
-          "same_bookmaker_1x2_available": false
+          "attempts": 1,
+          "observation_id": "5422a01a38978f8380427b6109e3faabf62400babcb07fdaac7f203f69221ecc",
+          "same_bookmaker_1x2_available": true
         }
       }
     }
