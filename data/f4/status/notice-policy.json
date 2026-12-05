@@ -8,9 +8,9 @@
       "code": "source_unavailable",
       "source": "f4-primary",
       "detail": "Crown source unavailable: RuntimeError: HTTPError HTTP 404",
-      "last_seen_at": "2026-12-05T09:30:09.045436Z",
-      "acknowledged_episode": 1,
-      "last_notified_at": "2026-09-28T09:56:32.893740Z",
+      "last_seen_at": "2026-12-05T09:37:56.641770Z",
+      "acknowledged_episode": 2,
+      "last_notified_at": "2026-12-05T09:37:56.641770Z",
       "recovered_at": "2026-09-28T09:56:32.893740Z"
     },
     "9dc1747c93d5868d2b0d8753": {
@@ -26,28 +26,11 @@
       "recovered_at": "2026-10-19T15:32:21.229231Z"
     }
   },
-  "pending": [
-    {
-      "type": "critical_incident",
-      "month": "2026-12",
-      "created_at": "2026-12-05T09:30:09.045436Z",
-      "incidents": [
-        {
-          "code": "source_unavailable",
-          "source": "f4-primary",
-          "detail": "Crown source unavailable: RuntimeError: HTTPError HTTP 404",
-          "key": "f5c4e13bbd491a564ea48f3a",
-          "episode": 2,
-          "first_seen_at": "2026-12-05T09:30:09.045436Z"
-        }
-      ],
-      "token": "286cf23940c3f723f37d15db9663f8f78205fa942bb0aecaa9d5ffb2980f6b38"
-    }
-  ],
+  "pending": [],
   "acknowledged_months": [
     "2026-09",
     "2026-10",
     "2026-11"
   ],
-  "updated_at": "2026-12-05T09:30:09.045436Z"
+  "updated_at": "2026-12-05T09:37:56.641770Z"
 }

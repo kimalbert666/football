@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T09:30:09.045436Z",
+  "checked_at": "2026-12-05T09:37:56.641770Z",
   "command": "capture",
   "mode": "shadow",
   "new_predictions": 1,
@@ -173,21 +173,21 @@
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
-        "captured_at": "2026-12-05T09:30:00.150715Z",
+        "captured_at": "2026-12-05T09:37:53.745820Z",
         "content_sha256": "217a471a90655707be4a74ed7e737da4a76e6f8912831dc39b250a8aa34a9bcd"
       },
       {
         "name": "espn-calendar",
         "status": "ok",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
-        "captured_at": "2026-12-05T09:30:00.266485Z",
+        "captured_at": "2026-12-05T09:37:53.837328Z",
         "content_sha256": "019155e8a101fe88e154af709e63580470409f611bb0b7ec317cb4791c1fd70e"
       },
       {
         "name": "titan007-crown",
         "url": "https://1x2.titan007.com/Company.js",
         "status": "ok",
-        "captured_at": "2026-12-05T09:30:06.544627Z",
+        "captured_at": "2026-12-05T09:37:55.193700Z",
         "content_sha256": "8ffeb7953dcf04220e3728ab3ec6f98d3ef3287d9cce9b54076b6e01962f1ed2"
       },
       {
@@ -214,8 +214,8 @@
   "automatic_promotion": false,
   "automatic_wagering": false,
   "asian_handicap": {
-    "new_valid": 1,
-    "new_attempts": 1,
+    "new_valid": 0,
+    "new_attempts": 0,
     "distinct_matches": 60,
     "paired_matches": 59,
     "problems": [],
