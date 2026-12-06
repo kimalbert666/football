@@ -2,9 +2,9 @@ name: F4 Shadow Monitor
 
 on:
   schedule:
-    # Hourly discovery; the bounded worker waits for exact capture windows.
-    # Reduce empty fork runs; runner availability and handoffs still matter.
-    - cron: '9 * * * *'
+    # Hong Kong 13:09 through 05:09. The worker waits for the actual fixture
+    # windows and can hand off outside these routine launch hours.
+    - cron: '9 5-21 * * *'
     # 07:43 Hong Kong: outcomes and fixture coverage, without training.
     - cron: '43 23 * * *'
     # First day 10:13 Hong Kong: previous month research report.

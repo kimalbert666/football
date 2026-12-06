@@ -114,6 +114,36 @@ class SchedulerTests(unittest.TestCase):
         self.assertTrue(all(r['action'] == 'error' for r in health['workers']))
         self.assertFalse(any(c[0] == 'POST' for c in api.calls))
 
+    def test_recent_idle_checkpoint_with_distant_window_does_not_wake_capture(self):
+        for state in ('no_nearby_unrecorded_window', 'complete_or_no_nearby_window'):
+            with self.subTest(state=state):
+                target = NOW + timedelta(minutes=351)
+                plan = {'state': state, 'arm_minutes': 350, 'next_window_at': target.isoformat(),
+                        'next_window_closes_at': (target + timedelta(minutes=20)).isoformat()}
+                api = FakeAPI(age=4 * 3600, next_window=plan)
+                capture, titan = self.check(api)['workers']
+                self.assertEqual(capture['action'], 'skip_distant_capture_window')
+                self.assertEqual(capture['next_window_at'], plan['next_window_at'])
+                self.assertEqual(titan['action'], 'skip_fresh')
+                self.assertFalse(any(call[0] == 'POST' for call in api.calls))
+
+    def test_unknown_or_stale_plan_and_in_range_target_preserve_capture_recovery(self):
+        for age, state, arm, target_mins, closes_mins in (
+            (4 * 3600 + 1, 'no_nearby_unrecorded_window', 350, 351, 371),
+            (120 * 60, 'waiting', 350, 351, 371),
+            (120 * 60, 'no_nearby_unrecorded_window', True, 351, 371),
+            (120 * 60, 'no_nearby_unrecorded_window', 351, 352, 372),
+            (120 * 60, 'no_nearby_unrecorded_window', 350, 351, 350),
+            (120 * 60, 'no_nearby_unrecorded_window', 350, 350, 370),
+        ):
+            with self.subTest(age=age, state=state, arm=arm, target_mins=target_mins, closes_mins=closes_mins):
+                plan = {'state': state, 'arm_minutes': arm,
+                        'next_window_at': (NOW + timedelta(minutes=target_mins)).isoformat(),
+                        'next_window_closes_at': (NOW + timedelta(minutes=closes_mins)).isoformat()}
+                capture, titan = self.check(FakeAPI(age=age, next_window=plan))['workers']
+                self.assertEqual(capture['action'], 'dispatch_requested')
+                self.assertEqual(titan['action'], 'skip_fresh')
+
     def test_failed_dispatch_is_recorded_and_not_retried(self):
         api = FakeAPI(None, fail_dispatch=True)
         health = self.check(api)

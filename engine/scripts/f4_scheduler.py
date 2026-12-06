@@ -28,15 +28,23 @@ def instant(value):
     return result.astimezone(timezone.utc)
 
 
-def nearby_capture_window(checkpoint, now):
+def capture_window(checkpoint):
     try:
         target = instant(checkpoint.get('next_window_at'))
         closes = instant(checkpoint.get('next_window_closes_at'))
     except ValueError:
         return None
-    if target < closes and now < closes and target <= now + timedelta(minutes=90):
+    if target < closes:
         return target, closes
     return None
+
+
+def idle_window_is_distant(checkpoint, age, target, now):
+    arm = checkpoint.get('arm_minutes')
+    return (checkpoint.get('state') in ('no_nearby_unrecorded_window', 'complete_or_no_nearby_window')
+            and age <= 4 * 3600
+            and type(arm) in (int, float) and 1 <= arm <= 350
+            and target > now + timedelta(minutes=arm))
 
 
 class Client:
@@ -122,12 +130,17 @@ def run(repo, token, *, now=None, request=None, run_id=None, event_name=None):
                 record.update(checkpoint_at=checked.isoformat(), age_seconds=age)
                 if age < 0:
                     raise ValueError('checkpoint timestamp is in the future')
-                window = nearby_capture_window(checkpoint, now) if workflow == WORKERS[0][0] else None
+                window = capture_window(checkpoint) if workflow == WORKERS[0][0] else None
                 if window:
                     target, closes = window
-                    record.update(dispatch_reason='nearby_capture_window',
-                                  next_window_at=target.isoformat(), next_window_closes_at=closes.isoformat())
-                elif age <= max_age:
+                    if now < closes and target <= now + timedelta(minutes=90):
+                        record.update(dispatch_reason='nearby_capture_window',
+                                      next_window_at=target.isoformat(), next_window_closes_at=closes.isoformat())
+                    elif idle_window_is_distant(checkpoint, age, target, now):
+                        record.update(action='skip_distant_capture_window',
+                                      next_window_at=target.isoformat(), next_window_closes_at=closes.isoformat())
+                        continue
+                if age <= max_age and 'dispatch_reason' not in record:
                     record['action'] = 'skip_fresh'
                     continue
             client.call('POST', '/actions/workflows/' + workflow + '/dispatches', {'ref': 'main', 'inputs': inputs})
