@@ -1,14 +1,14 @@
 {
   "schema_version": "f4-ah-titan-opening-v1",
   "status": "insufficient_data",
-  "created_at": "2026-12-05T08:22:02.641540+00:00",
+  "created_at": "2026-12-06T15:22:20.889572+00:00",
   "weight": 0,
   "auto_promote": false,
   "input_rows": 20,
   "accepted_matches": 20,
   "rejected_rows": [],
   "duplicate_snapshots_removed": 0,
-  "data_sha256": "a6d2316bd7bffac457a833a6be6cf39d8adc1b6fb79367886dfd8874300f897f",
+  "data_sha256": "4c9769b032c3a5532bee539d0ff992729078643326667b7baa20ba5e5b64a413",
   "minimum_samples": {
     "train": 120,
     "validation": 40,
@@ -171,9 +171,9 @@
     "target_contract": "the original T15 quote and settlement from the paired row",
     "opening_movement_conversion": false
   },
-  "evaluated_at": "2026-12-05T08:22:02.641540Z",
+  "evaluated_at": "2026-12-06T15:22:20.889572Z",
   "research_month": "2026-12",
-  "dataset_path": "data/f4/ah/titan-research/datasets/14b58b217ea4a810e8e96252072b83585d39c825585ba30d13e583ff9e28483d.json",
-  "dataset_sha256": "14b58b217ea4a810e8e96252072b83585d39c825585ba30d13e583ff9e28483d",
+  "dataset_path": "data/f4/ah/titan-research/datasets/1807aa0060121200268ecdd80be97d63dd0fc3de6bc02cc53cb7a1d540cdbc63.json",
+  "dataset_sha256": "1807aa0060121200268ecdd80be97d63dd0fc3de6bc02cc53cb7a1d540cdbc63",
   "automatic_promotion": false
 }

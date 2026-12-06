@@ -1,7 +1,7 @@
 {
   "version": "f4-ah-titan-opening-v1",
   "experiment_id": "f4-epl-ah-research-v1",
-  "evaluated_at": "2026-12-05T08:22:02.641540Z",
+  "evaluated_at": "2026-12-06T15:22:20.889572Z",
   "indexed_opening_archives": 114,
   "archive_rejections": [
     {
@@ -589,15 +589,17 @@
       "reason": "opening archive not reconciled"
     }
   ],
-  "paired_t15_matches": 59,
+  "paired_t15_matches": 66,
   "eligible_completed_matches": 20,
   "pending_result_match_ids": [],
   "t15_opening_availability": {
-    "no reconciled Titan opening archive for fixture": 29,
+    "no reconciled Titan opening archive for fixture": 37,
     "Titan opening unavailable at decision time": 10,
     "available_before_decision": 20
   },
-  "pairing_issues": {},
+  "pairing_issues": {
+    "outcome_identity_changed": 1
+  },
   "rejected": [
     {
       "match_id": "espn:401879268",
@@ -754,14 +756,42 @@
     {
       "match_id": "espn:401879230",
       "reason": "no reconciled Titan opening archive for fixture"
+    },
+    {
+      "match_id": "espn:401879213",
+      "reason": "no reconciled Titan opening archive for fixture"
+    },
+    {
+      "match_id": "espn:401879211",
+      "reason": "no reconciled Titan opening archive for fixture"
+    },
+    {
+      "match_id": "espn:401879215",
+      "reason": "no reconciled Titan opening archive for fixture"
+    },
+    {
+      "match_id": "espn:401879216",
+      "reason": "no reconciled Titan opening archive for fixture"
+    },
+    {
+      "match_id": "espn:401879210",
+      "reason": "no reconciled Titan opening archive for fixture"
+    },
+    {
+      "match_id": "espn:401878747",
+      "reason": "no reconciled Titan opening archive for fixture"
+    },
+    {
+      "match_id": "espn:401879214",
+      "reason": "no reconciled Titan opening archive for fixture"
     }
   ],
-  "dataset_sha256": "14b58b217ea4a810e8e96252072b83585d39c825585ba30d13e583ff9e28483d",
-  "dataset_path": "data/f4/ah/titan-research/datasets/14b58b217ea4a810e8e96252072b83585d39c825585ba30d13e583ff9e28483d.json",
+  "dataset_sha256": "1807aa0060121200268ecdd80be97d63dd0fc3de6bc02cc53cb7a1d540cdbc63",
+  "dataset_path": "data/f4/ah/titan-research/datasets/1807aa0060121200268ecdd80be97d63dd0fc3de6bc02cc53cb7a1d540cdbc63.json",
   "model_status": "insufficient_data",
-  "model_evaluated_at": "2026-12-05T08:22:02.641540Z",
-  "model_dataset_sha256": "14b58b217ea4a810e8e96252072b83585d39c825585ba30d13e583ff9e28483d",
-  "model_dataset_path": "data/f4/ah/titan-research/datasets/14b58b217ea4a810e8e96252072b83585d39c825585ba30d13e583ff9e28483d.json",
+  "model_evaluated_at": "2026-12-06T15:22:20.889572Z",
+  "model_dataset_sha256": "1807aa0060121200268ecdd80be97d63dd0fc3de6bc02cc53cb7a1d540cdbc63",
+  "model_dataset_path": "data/f4/ah/titan-research/datasets/1807aa0060121200268ecdd80be97d63dd0fc3de6bc02cc53cb7a1d540cdbc63.json",
   "candidate_counts": {
     "M1": {
       "train": 1,

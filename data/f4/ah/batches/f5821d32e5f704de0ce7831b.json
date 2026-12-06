@@ -1,6 +1,6 @@
 {
   "kickoff_at": "2026-12-06T16:30:00Z",
-  "updated_at": "2026-12-05T23:15:29.026502Z",
+  "updated_at": "2026-12-06T15:21:11.317633Z",
   "fixtures": [
     {
       "match_id": "espn:401879209",
@@ -10,7 +10,7 @@
       "observation_id": null,
       "windows": {
         "T-180m": {
-          "status": "awaiting_window",
+          "status": "missed_window",
           "expected_at": "2026-12-06T13:30:00Z",
           "closes_at": "2026-12-06T13:50:00Z",
           "attempts": 0,
@@ -18,12 +18,12 @@
           "same_bookmaker_1x2_available": false
         },
         "T-60m": {
-          "status": "awaiting_window",
+          "status": "recorded_research_only",
           "expected_at": "2026-12-06T15:30:00Z",
           "closes_at": "2026-12-06T15:40:00Z",
-          "attempts": 0,
-          "observation_id": null,
-          "same_bookmaker_1x2_available": false
+          "attempts": 1,
+          "observation_id": "56d873e2255d286f6224f5139480baaf9b59d920d91608be868ff3117661d582",
+          "same_bookmaker_1x2_available": true
         },
         "T-15m": {
           "status": "awaiting_window",
